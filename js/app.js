@@ -65,7 +65,7 @@
   };
   var S = {
     lang: store.get("lang", "tr"),
-    depth: store.get("depth", "ders"),
+    depth: store.get("depth2", "genel"),
     read: store.get("read", {}),
     closed: store.get("closed", false),
     thread: null,
@@ -515,7 +515,7 @@
     applyCollapse();
   }
   document.querySelectorAll("[data-lang]").forEach(function (b) { b.onclick = function () { S.lang = b.getAttribute("data-lang"); store.set("lang", S.lang); applyI18n(); renderThreadKeys(); route(false); }; });
-  document.querySelectorAll("[data-depth]").forEach(function (b) { b.onclick = function () { S.depth = b.getAttribute("data-depth"); store.set("depth", S.depth); applyI18n(); route(false); }; });
+  document.querySelectorAll("[data-depth]").forEach(function (b) { b.onclick = function () { S.depth = b.getAttribute("data-depth"); store.set("depth2", S.depth); applyI18n(); route(false); }; });
   var searchT;
   $("search").addEventListener("input", function () {
     var v = this.value; clearTimeout(searchT);
