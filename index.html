@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HIST 101 · Modern Türkiye Tarihi I · Kronoloji</title>
+<meta name="description" content="HIST 101 History of Modern Turkey I: 1768–1923 kronolojisi, olaylar arası neden-sonuç bağlantıları, TR/EN.">
+<link rel="stylesheet" href="css/style.css?v=4">
+</head>
+<body>
+<a class="skip" href="#view">İçeriğe geç</a>
+<div class="shell">
+  <aside class="rail" id="rail" aria-label="Konular">
+    <div class="rail-head">
+      <a class="brand" href="#/"><span class="code">HIST 101</span><span class="name" data-i18n="courseTitle"></span></a>
+      <button class="icon-btn rail-close" id="railClose" type="button" aria-label="Menüyü kapat"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+    </div>
+    <label class="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      <input id="search" type="search" autocomplete="off" data-i18n-ph="searchPh">
+    </label>
+    <nav>
+      <h2 class="rail-label" data-i18n="topics"></h2>
+      <ol class="topic-list" id="topicList"></ol>
+      <h2 class="rail-label" data-i18n="views"></h2>
+      <ul class="view-list">
+        <li><a href="#/" data-route="home"><span data-i18n="chronology"></span></a></li>
+        <li><a href="#/overview" data-route="overview"><span data-i18n="overviewNav"></span></a></li>
+        <li><a href="#/sultans" data-route="sultans"><span data-i18n="sultans"></span></a></li>
+        <li><a href="#/threads" data-route="threads"><span data-i18n="threads"></span></a></li>
+        <li><a href="#/all" data-route="all"><span data-i18n="allEvents"></span></a></li>
+      </ul>
+    </nav>
+    <p class="rail-foot" data-i18n="railFoot"></p>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+
+  <main class="main">
+    <header class="bar">
+      <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Konular"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      <div class="crumb" id="crumb"></div>
+      <div class="bar-tools">
+        <div class="seg" role="group" aria-label="Kapsam">
+          <button type="button" data-depth="ders"><span class="long" data-i18n="depthCourse"></span><span class="short" data-i18n="depthCourseShort"></span></button>
+          <button type="button" data-depth="genel" data-i18n="depthGeneral"></button>
+        </div>
+        <div class="seg" role="group" aria-label="Dil / Language">
+          <button type="button" data-lang="tr">TR</button>
+          <button type="button" data-lang="en">EN</button>
+        </div>
+      </div>
+    </header>
+    <nav class="topic-bar" id="topicBar" aria-label="Konular"></nav>
+
+    <section class="strip" id="strip" aria-label="Kronoloji şeridi">
+      <div class="strip-tools">
+        <div class="tool-group">
+          <button class="tool" id="zoomOut" type="button" data-i18n-title="zoomOut"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
+          <button class="tool" id="zoomIn" type="button" data-i18n-title="zoomIn"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg></button>
+          <button class="tool wide" id="zoomFit" type="button"><svg viewBox="0 0 24 24"><path d="M4 9V5h4M20 9V5h-4M4 15v4h4M20 15v4h-4"/></svg><span data-i18n="fitAll"></span></button>
+        </div>
+        <div class="thread-keys" id="threadKeys" aria-label="Temalar"></div>
+        <button class="tool wide collapse" id="collapse" type="button" aria-expanded="true"><span data-i18n="hideStrip"></span><svg viewBox="0 0 24 24"><path d="M6 15l6-6 6 6"/></svg></button>
+      </div>
+      <div class="strip-body" id="stripBody">
+        <div class="strip-scroll" id="stripScroll" tabindex="0" data-i18n-aria="stripAria"><svg id="tl" xmlns="http://www.w3.org/2000/svg"></svg></div>
+        <p class="strip-hint" data-i18n="stripHint"></p>
+      </div>
+    </section>
+
+    <section class="view" id="view" tabindex="-1" aria-live="polite"></section>
+  </main>
+</div>
+<script src="data/hist101.js?v=4"></script>
+<script src="js/app.js?v=4"></script>
+</body>
+</html>

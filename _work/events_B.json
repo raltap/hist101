@@ -1,0 +1,1960 @@
+[
+ {
+  "id": "1829-fez-dress-code",
+  "year": 1829,
+  "end": null,
+  "date_label": {
+   "en": "1829",
+   "tr": "1829"
+  },
+  "title": {
+   "en": "Dress reform and the fez",
+   "tr": "Kıyafet reformu ve fes"
+  },
+  "week": 4,
+  "threads": [
+   "army",
+   "society"
+  ],
+  "importance": 2,
+  "summary": {
+   "en": "Mahmud II ordered new dress for soldiers and officials. The turban and robe gave way to the fez and European-style coats. Only the ulema and non-Muslim religious leaders kept special dress.",
+   "tr": "II. Mahmud asker ve memurlar için yeni kıyafet düzenledi. Sarık ve cüppenin yerini fes ve Avrupa kesimi ceketler aldı. Yalnızca ulema ve gayrimüslim din adamları kendi kıyafetlerini korudu."
+  },
+  "why": {
+   "en": "Dress was a political tool. Soldiers with new weapons needed practical clothes, and the new army looked like its European models. A uniform also removed old group signs: Janissary headgear, guild dress, even rank shown by the turban. The fez became a sign of one class of state servants. Everyone now looked like the sultan's servant first. This is why it came right after 1826: the symbols of the old order had to go with the old army.",
+   "tr": "Kıyafet siyasi bir araçtı. Yeni silahlı askerin pratik giysiye ihtiyacı vardı ve yeni ordu Avrupalı örneklerine benziyordu. Üniforma, eski grup işaretlerini de sildi: Yeniçeri başlığı, esnaf kıyafeti, sarıkla gösterilen rütbe. Fes, devlet hizmetlilerinin ortak işareti oldu. Herkes önce padişahın hizmetlisi gibi görünüyordu. Bu yüzden 1826'nın hemen ardından geldi: eski düzenin simgeleri eski ordu ile birlikte gitmeliydi."
+  },
+  "consequence": {
+   "en": "The fez became a symbol of the Ottoman civil and military class for about a century. It was banned only in the Republic.",
+   "tr": "Fes yaklaşık bir asır Osmanlı sivil ve askeri sınıfının simgesi oldu. Ancak Cumhuriyet'te yasaklandı."
+  },
+  "caused_by": [
+   "1826-auspicious-incident"
+  ],
+  "led_to": [
+   "1839-gulhane"
+  ],
+  "link_notes": {
+   "1826-auspicious-incident": {
+    "en": "New army, new look.",
+    "tr": "Yeni ordu, yeni görünüm."
+   },
+   "1839-gulhane": {
+    "en": "Part of the same state-building program.",
+    "tr": "Aynı devlet kurma programının parçası."
+   }
+  },
+  "terms": [
+   {
+    "term": "fes",
+    "en": "brimless felt cap that became the official headwear",
+    "tr": "resmi başlık olan kenarsız keçe takke"
+   }
+  ],
+  "people": [
+   "Mahmud II"
+  ],
+  "exam_angle": {
+   "en": "Explain how dress reform served centralization, not just imitation of Europe.",
+   "tr": "Kıyafet reformunun yalnızca Avrupa'yı taklit değil, merkezileşmeye de hizmet ettiğini açıklayın."
+  },
+  "image_query": "fez Ottoman Mahmud II portrait",
+  "sources": [
+   "transcript 2024.11.05",
+   "slides: 3rd week (dress code)"
+  ]
+ },
+ {
+  "id": "1831-takvim-census",
+  "year": 1831,
+  "end": null,
+  "date_label": {
+   "en": "1831",
+   "tr": "1831"
+  },
+  "title": {
+   "en": "First official gazette and first census",
+   "tr": "İlk resmi gazete ve ilk nüfus sayımı"
+  },
+  "week": 4,
+  "threads": [
+   "center",
+   "army"
+  ],
+  "importance": 2,
+  "summary": {
+   "en": "In 1831 the state began Takvim-i Vekayi, the first official newspaper. In the same years it counted the male population for the first time.",
+   "tr": "1831'de devlet ilk resmi gazete olan Takvim-i Vekayi'yi çıkardı. Aynı yıllarda erkek nüfus ilk kez sayıldı."
+  },
+  "why": {
+   "en": "Both tools served one aim: a state that knows and informs. The census counted men aged about 14 to 40, because only they could serve and pay tax. The gazette announced reforms to the public, because so many changes at once could cause fear and rebellion. Official explanation became part of government. Researchers still use the gazette to follow bureaucratic change. Note the logic: you cannot build a new army without knowing how many men you have.",
+   "tr": "İki araç da aynı amaca hizmet etti: bilen ve bilgilendiren bir devlet. Sayım, asker olabilen ve vergi veren 14-40 yaş arası erkekleri saydı. Gazete reformları halka duyurdu, çünkü bu kadar çok değişiklik korku ve isyan doğurabilirdi. Resmi açıklama yönetimin parçası oldu. Araştırmacılar bugün de gazeteyi bürokratik değişimi izlemek için kullanır. Mantığa dikkat: kaç erkeğiniz olduğunu bilmeden yeni ordu kuramazsınız."
+  },
+  "consequence": {
+   "en": "The state could now plan conscription and tax from data. Non-Muslim men were counted but not drafted, which later caused tension.",
+   "tr": "Devlet askerliği ve vergiyi veriye dayanarak planlayabildi. Gayrimüslim erkekler sayıldı ama askere alınmadı; bu sonradan gerilim yarattı."
+  },
+  "caused_by": [
+   "1826-auspicious-incident"
+  ],
+  "led_to": [
+   "1843-conscription-law"
+  ],
+  "link_notes": {
+   "1826-auspicious-incident": {
+    "en": "The new army needed men to be counted.",
+    "tr": "Yeni ordu için erkeklerin sayılması gerekti."
+   },
+   "1843-conscription-law": {
+    "en": "Counting made regular conscription possible.",
+    "tr": "Sayım düzenli askerliği mümkün kıldı."
+   }
+  },
+  "terms": [
+   {
+    "term": "Takvim-i Vekayi",
+    "en": "the official Ottoman gazette (1831)",
+    "tr": "resmi Osmanlı gazetesi (1831)"
+   },
+   {
+    "term": "tahrir",
+    "en": "survey or census of population",
+    "tr": "nüfus sayımı"
+   }
+  ],
+  "people": [
+   "Mahmud II"
+  ],
+  "exam_angle": {
+   "en": "Link the census and the gazette to army-building and centralization.",
+   "tr": "Sayım ve gazeteyi ordu kurma ve merkezileşmeyle ilişkilendirin."
+  },
+  "image_query": "Takvim-i Vekayi 1831",
+  "sources": [
+   "transcript 2024.10.31",
+   "transcript 2024.11.05",
+   "slides: 3rd week"
+  ]
+ },
+ {
+  "id": "1836-ministries-councils",
+  "year": 1836,
+  "end": 1838,
+  "date_label": {
+   "en": "1836-1838",
+   "tr": "1836-1838"
+  },
+  "title": {
+   "en": "Ministries and councils: bureaucratic centralization",
+   "tr": "Nezaretler ve meclisler: bürokratik merkezileşme"
+  },
+  "week": 4,
+  "threads": [
+   "center",
+   "consult"
+  ],
+  "importance": 3,
+  "summary": {
+   "en": "From 1836 Mahmud II built ministries (nezaret) such as Interior and Foreign Affairs. He also created councils like the Supreme Council for Judicial Ordinances (1838).",
+   "tr": "1836'dan itibaren II. Mahmud Dahiliye ve Hariciye gibi nezaretler kurdu. 1838'de Meclis-i Vala-yı Ahkam-ı Adliye gibi meclisler de oluşturdu."
+  },
+  "why": {
+   "en": "The key point is the job description. Each ministry got a written regulation (nizamname), so offices had defined tasks and people could ask what the state owed them. This was a new idea: the state commits itself to services. Mahmud II was an absolute ruler, yet he delegated power to offices and councils and expected rules to be followed. This was only possible after the opposition, above all the Janissaries, had been broken. Do not memorize the names. Explain what the offices did and why they were needed: a new army, tax and trade all needed trained officials and fixed rules.",
+   "tr": "Anahtar nokta görev tanımıdır. Her nezaret yazılı bir nizamname aldı; böylece dairelerin tanımlı görevleri oldu ve insanlar devletin kendilerine ne borçlu olduğunu sorabildi. Bu yeni bir fikirdi: devlet hizmet vermeyi taahhüt ediyor. II. Mahmud mutlak hükümdardı, ama yetkiyi dairelere ve meclislere devretti ve kurallara uyulmasını bekledi. Bu ancak muhalefet, özellikle Yeniçeriler, kırıldıktan sonra mümkündü. İsimleri ezberlemeyin. Dairelerin ne yaptığını ve neden gerektiğini açıklayın: yeni ordu, vergi ve ticaret eğitimli memurlara ve sabit kurallara ihtiyaç duyuyordu."
+  },
+  "consequence": {
+   "en": "Power moved from the sultan's person to the Sublime Porte. This is the base of the Tanzimat bureaucracy and of the later rule of the pashas.",
+   "tr": "Güç padişahın şahsından Babıali'ye kaydı. Bu, Tanzimat bürokrasisinin ve sonraki paşalar egemenliğinin temelidir."
+  },
+  "caused_by": [
+   "1826-auspicious-incident",
+   "1808-sened-i-ittifak"
+  ],
+  "led_to": [
+   "1839-gulhane",
+   "concept-tanzimat-bureaucracy"
+  ],
+  "link_notes": {
+   "1826-auspicious-incident": {
+    "en": "Opposition was gone, so delegation was safe.",
+    "tr": "Muhalefet bitmişti; yetki devri güvenliydi."
+   },
+   "1808-sened-i-ittifak": {
+    "en": "An earlier, failed attempt to bind rulers and elites by written rules.",
+    "tr": "Yöneticileri ve elitleri yazılı kurallara bağlamaya yönelik daha eski, başarısız bir girişim."
+   },
+   "1839-gulhane": {
+    "en": "The edict promised the rule of law that these offices would run.",
+    "tr": "Ferman, bu dairelerin yürüteceği hukuk düzenini vaat etti."
+   },
+   "concept-tanzimat-bureaucracy": {
+    "en": "Ministries grew into the Tanzimat bureaucracy.",
+    "tr": "Nezaretler Tanzimat bürokrasisine dönüştü."
+   }
+  },
+  "terms": [
+   {
+    "term": "nezaret",
+    "en": "ministry",
+    "tr": "bakanlık"
+   },
+   {
+    "term": "nizamname",
+    "en": "regulation giving an office its tasks",
+    "tr": "bir daireye görevlerini veren yönetmelik"
+   },
+   {
+    "term": "Babıali",
+    "en": "Sublime Porte, seat of the government",
+    "tr": "hükümetin merkezi"
+   }
+  ],
+  "people": [
+   "Mahmud II"
+  ],
+  "exam_angle": {
+   "en": "Why did Mahmud II delegate power to ministries and councils, and why only after 1826?",
+   "tr": "II. Mahmud neden yetkiyi nezaretlere ve meclislere devretti ve neden ancak 1826'dan sonra?"
+  },
+  "image_query": "Sublime Porte Bab-ı Ali Istanbul",
+  "sources": [
+   "transcript 2024.10.31",
+   "transcript 2024.11.05",
+   "transcript 2024.11.12",
+   "slides: 3rd week (administrative reforms)"
+  ]
+ },
+ {
+  "id": "1826-evkaf-ministry",
+  "year": 1826,
+  "end": null,
+  "date_label": {
+   "en": "1826",
+   "tr": "1826"
+  },
+  "title": {
+   "en": "Evkaf Ministry: state control of pious foundations",
+   "tr": "Evkaf Nezareti: vakıfların devlet denetimine alınması"
+  },
+  "week": 4,
+  "threads": [
+   "center",
+   "faith"
+  ],
+  "importance": 2,
+  "summary": {
+   "en": "After 1826 Mahmud II placed the pious foundations (vakıf) under a new ministry, Evkaf-ı Hümayun Nezareti. Sufi lodges also came under state control.",
+   "tr": "1826'dan sonra II. Mahmud vakıfları yeni kurulan Evkaf-ı Hümayun Nezareti'ne bağladı. Tekkeler de devlet denetimine girdi."
+  },
+  "why": {
+   "en": "Foundations held huge wealth and ran mosques, schools and charity. The ulema managed them, and the state did not even know their income. Mahmud argued from religion: his decrees (from 1812) said that mosques were falling down, foundations were in the hands of thieves or weak managers, and children were not learning their faith. So control was presented as protecting Islam. In effect it weakened the ulema as an independent economic power, just after the Janissaries and their Bektashi lodges had been broken. Money and education both began to move to the state.",
+   "tr": "Vakıflar büyük servete sahipti; cami, medrese ve hayır işlerini yürütüyordu. Bunları ulema yönetiyordu ve devlet gelirlerini bile bilmiyordu. Mahmud meseleyi din üzerinden savundu: 1812'den itibaren fermanlarında camilerin yıkıldığını, vakıfların hırsızların veya yetersiz yöneticilerin elinde olduğunu, çocukların dinini öğrenmediğini yazdı. Denetim, İslam'ı korumak olarak sunuldu. Sonuçta ulema bağımsız bir ekonomik güç olmaktan çıktı; Yeniçeriler ve Bektaşi tekkeleri de az önce kırılmıştı. Para ve eğitim devlete kaymaya başladı."
+  },
+  "consequence": {
+   "en": "The ulema lost an independent financial base. This opened the way for state schools and ministries in the 1830s-40s.",
+   "tr": "Ulema bağımsız mali dayanağını yitirdi. Bu, 1830-40'larda devlet okullarının ve nezaretlerin önünü açtı."
+  },
+  "caused_by": [
+   "1826-auspicious-incident"
+  ],
+  "led_to": [
+   "1836-ministries-councils",
+   "1845-education-council"
+  ],
+  "link_notes": {
+   "1826-auspicious-incident": {
+    "en": "Removing armed opposition allowed the next step against the ulema's wealth.",
+    "tr": "Silahlı muhalefetin kalkması, ulemanın serveti üzerine bir sonraki adımı mümkün kıldı."
+   },
+   "1836-ministries-councils": {
+    "en": "The ministry model was used for foundations too.",
+    "tr": "Nezaret modeli vakıflara da uygulandı."
+   },
+   "1845-education-council": {
+    "en": "Control of foundation income led to state control of education.",
+    "tr": "Vakıf gelirlerinin denetimi eğitimin de devlet denetimine geçmesine yol açtı."
+   }
+  },
+  "terms": [
+   {
+    "term": "vakıf",
+    "en": "pious endowment financing mosques, schools and charity",
+    "tr": "cami, okul ve hayrı finanse eden vakıf"
+   },
+   {
+    "term": "ulema",
+    "en": "the learned class of religious scholars",
+    "tr": "din bilginleri sınıfı"
+   }
+  ],
+  "people": [
+   "Mahmud II"
+  ],
+  "exam_angle": {
+   "en": "How did Mahmud II use religious arguments to justify centralization?",
+   "tr": "II. Mahmud merkezileşmeyi haklı çıkarmak için dini argümanları nasıl kullandı?"
+  },
+  "image_query": "Evkaf Ministry Istanbul Ottoman waqf",
+  "sources": [
+   "transcript 2024.11.12",
+   "slides: 3rd week (administrative reforms)"
+  ]
+ },
+ {
+  "id": "concept-eastern-question",
+  "year": 1774,
+  "end": 1914,
+  "date_label": {
+   "en": "1774-1914",
+   "tr": "1774-1914"
+  },
+  "title": {
+   "en": "The Eastern Question",
+   "tr": "Şark Meselesi"
+  },
+  "week": 4,
+  "threads": [
+   "equal",
+   "army"
+  ],
+  "importance": 2,
+  "summary": {
+   "en": "The Eastern Question is the name for the European powers' struggle over the weak Ottoman Empire. Its borders and its non-Muslim subjects became a topic of European diplomacy.",
+   "tr": "Şark Meselesi, Avrupalı güçlerin zayıflayan Osmanlı üzerindeki mücadelesidir. Osmanlı'nın sınırları ve gayrimüslim tebaası Avrupa diplomasisinin konusu oldu."
+  },
+  "why": {
+   "en": "Russia pushed south to the Mediterranean, because sea trade had replaced the old land routes. The Ottoman army was weak just when Russia attacked, as the Janissaries were destroyed in 1826 and the new army was not ready. Britain and France did not want Russia on the straits, so they sometimes defended the empire. Then Mehmed Ali's army reached Kütahya in 1832-33, and Egypt became a European question too. The result: Ottoman reform was never only internal. Reforms were announced to Europe, as in 1839, to show the empire was a safe, lawful partner. Russia presented itself as protector of Orthodox subjects, so the status of non-Muslims had to be settled.",
+   "tr": "Rusya, deniz ticareti eski kara yollarının yerini aldığı için güneye, Akdeniz'e yöneldi. Rusya saldırdığında Osmanlı ordusu zayıftı; Yeniçeriler 1826'da yok edilmiş, yeni ordu henüz hazır değildi. İngiltere ve Fransa Rusya'nın boğazlara inmesini istemediğinden bazen imparatorluğu savundu. Sonra Mehmed Ali'nin ordusu 1832-33'te Kütahya'ya geldi ve Mısır da Avrupa meselesi oldu. Sonuç: Osmanlı reformu hiçbir zaman yalnızca iç mesele olmadı. Reformlar 1839'da olduğu gibi Avrupa'ya ilan edildi; amaç imparatorluğun güvenli ve hukuka bağlı bir ortak olduğunu göstermekti. Rusya kendini Ortodoks tebaanın hamisi gösterdi; bu yüzden gayrimüslimlerin statüsü çözülmeliydi."
+  },
+  "consequence": {
+   "en": "European powers gained a say in Ottoman policy: Paris 1856, Berlin 1878 and later the debt administration.",
+   "tr": "Avrupalı güçler Osmanlı politikasında söz sahibi oldu: 1856 Paris, 1878 Berlin ve sonra Düyun-ı Umumiye."
+  },
+  "caused_by": [
+   "1774-kucuk-kaynarca",
+   "1798-napoleon-egypt",
+   "1829-edirne-treaty"
+  ],
+  "led_to": [
+   "1831-mehmed-ali-crisis",
+   "1853-crimean-war",
+   "1856-islahat-edict"
+  ],
+  "link_notes": {
+   "1774-kucuk-kaynarca": {
+    "en": "Russia's claim to speak for Orthodox subjects begins here.",
+    "tr": "Rusya'nın Ortodokslar adına konuşma iddiası buradan başlar."
+   },
+   "1798-napoleon-egypt": {
+    "en": "Egypt became a European concern.",
+    "tr": "Mısır bir Avrupa meselesi oldu."
+   },
+   "1829-edirne-treaty": {
+    "en": "Russian advance deep into Ottoman land in 1828-29.",
+    "tr": "Rusya'nın 1828-29'da Osmanlı topraklarına derin ilerleyişi."
+   },
+   "1831-mehmed-ali-crisis": {
+    "en": "The Egyptian threat drew the Powers in.",
+    "tr": "Mısır tehdidi güçleri sürece çekti."
+   },
+   "1853-crimean-war": {
+    "en": "The question turned into open war.",
+    "tr": "Mesele açık savaşa dönüştü."
+   },
+   "1856-islahat-edict": {
+    "en": "Equality was partly a reply to Great-Power pressure.",
+    "tr": "Eşitlik kısmen Büyük Güç baskısına yanıttı."
+   }
+  },
+  "terms": [
+   {
+    "term": "Şark Meselesi",
+    "en": "Eastern Question",
+    "tr": "Şark Meselesi"
+   },
+   {
+    "term": "hamilik",
+    "en": "claim to protect a community",
+    "tr": "bir cemaati koruma iddiası"
+   }
+  ],
+  "people": [
+   "Mahmud II"
+  ],
+  "exam_angle": {
+   "en": "Show how Great-Power rivalry shaped Ottoman reform timing and content.",
+   "tr": "Büyük Güç rekabetinin Osmanlı reformunun zamanını ve içeriğini nasıl biçimlendirdiğini gösterin."
+  },
+  "image_query": "Eastern Question map Ottoman Empire 19th century",
+  "sources": [
+   "slides: 3rd week (Eastern Question)",
+   "transcript 2024.10.31",
+   "transcript 2024.11.05"
+  ]
+ },
+ {
+  "id": "1840-london-convention",
+  "year": 1840,
+  "end": 1841,
+  "date_label": {
+   "en": "1840-1841",
+   "tr": "1840-1841"
+  },
+  "title": {
+   "en": "Great Powers end the Egyptian crisis",
+   "tr": "Büyük Güçler Mısır bunalımını bitirir"
+  },
+  "week": 4,
+  "threads": [
+   "army",
+   "equal"
+  ],
+  "importance": 2,
+  "summary": {
+   "en": "In 1839 Mahmud II sent an army against Mehmed Ali and died before he heard of the defeat at Nizip. In 1840 Britain, Austria, Prussia and Russia forced Mehmed Ali out of Syria. He kept Egypt as a hereditary governor (later Khedive).",
+   "tr": "1839'da II. Mahmud Mehmed Ali'ye karşı ordu gönderdi ve Nizip yenilgisini duymadan öldü. 1840'ta İngiltere, Avusturya, Prusya ve Rusya Mehmed Ali'yi Suriye'den çıkardı. Mehmed Ali, Mısır'ı kalıtsal vali olarak (sonra Hidiv) elinde tuttu."
+  },
+  "why": {
+   "en": "The Ottoman army, even rebuilt, could not beat its own governor. Survival depended on European help, and Britain wanted the empire intact against Russia and France. Mustafa Reşid Paşa knew this from his years as ambassador in Paris and London. He needed to show Europe that the empire was worth saving. That is why the Gülhane edict was read in front of diplomats in November 1839, between the defeat and the settlement. Reform and foreign backing were one strategy.",
+   "tr": "Yeniden kurulmuş olsa bile Osmanlı ordusu kendi valisini yenemedi. Hayatta kalmak Avrupa yardımına bağlıydı; İngiltere imparatorluğun Rusya ve Fransa karşısında ayakta kalmasını istiyordu. Mustafa Reşid Paşa bunu Paris ve Londra'daki elçilik yıllarından biliyordu. Avrupa'ya imparatorluğun kurtarılmaya değer olduğunu göstermesi gerekiyordu. Bu yüzden Gülhane fermanı, yenilgi ile çözüm arasında, Kasım 1839'da diplomatlar önünde okundu. Reform ve dış destek tek stratejiydi."
+  },
+  "consequence": {
+   "en": "The Ottomans were saved by Europe, not by their army. Egypt became autonomous but still Ottoman.",
+   "tr": "Osmanlı'yı ordusu değil Avrupa kurtardı. Mısır özerk ama Osmanlı'ya bağlı kaldı."
+  },
+  "caused_by": [
+   "1831-mehmed-ali-crisis",
+   "1839-gulhane"
+  ],
+  "led_to": [
+   "1853-crimean-war"
+  ],
+  "link_notes": {
+   "1831-mehmed-ali-crisis": {
+    "en": "Second round of the same conflict.",
+    "tr": "Aynı çatışmanın ikinci turu."
+   },
+   "1839-gulhane": {
+    "en": "The edict was announced during this crisis.",
+    "tr": "Ferman bu bunalım sırasında ilan edildi."
+   },
+   "1853-crimean-war": {
+    "en": "The pattern of European rescue continued.",
+    "tr": "Avrupa kurtarma kalıbı sürdü."
+   }
+  },
+  "terms": [
+   {
+    "term": "Hidivlik",
+    "en": "Khedivate, autonomous Egypt under Mehmed Ali's family",
+    "tr": "Mehmed Ali ailesinin yönettiği özerk Mısır"
+   }
+  ],
+  "people": [
+   "Mehmed Ali Paşa",
+   "Mahmud II",
+   "Mustafa Reşid Paşa"
+  ],
+  "exam_angle": {
+   "en": "Explain why the Egyptian crisis pushed the Porte to announce reform to Europe.",
+   "tr": "Mısır bunalımının Babıali'yi reformu Avrupa'ya ilan etmeye neden ittiğini açıklayın."
+  },
+  "image_query": "Battle of Nezib 1839 Ottoman",
+  "sources": [
+   "slides: 3rd week (Mehmed Ali threat)",
+   "general"
+  ]
+ },
+ {
+  "id": "1839-gulhane",
+  "year": 1839,
+  "end": null,
+  "date_label": {
+   "en": "3 November 1839",
+   "tr": "3 Kasım 1839"
+  },
+  "title": {
+   "en": "Gülhane Edict (Tanzimat Edict)",
+   "tr": "Gülhane Hatt-ı Hümayunu (Tanzimat Fermanı)"
+  },
+  "week": 4,
+  "threads": [
+   "faith",
+   "center",
+   "equal"
+  ],
+  "importance": 3,
+  "summary": {
+   "en": "Mustafa Reşid Paşa read the edict in the Gülhane garden before the new sultan Abdülmecid, ulema, bureaucrats and foreign diplomats. It promised security of life, honor and property, fair taxes, fair conscription and trial before punishment.",
+   "tr": "Mustafa Reşid Paşa fermanı Gülhane bahçesinde yeni padişah Abdülmecid, ulema, bürokratlar ve yabancı diplomatlar önünde okudu. Can, ırz ve mal güvenliği, adil vergi, adil askerlik ve yargılamadan ceza verilmemesini vaat etti."
+  },
+  "why": {
+   "en": "Read it as a revival text, not a Westernization text. The edict says the empire grew strong while the Quran and sharia were obeyed and became weak after they were neglected, so it asks for a return to the old order (tecdid). Mehmed Ali's threat and Europe's view explain the timing. The audience was international: the message was that the empire is a lawful state worth saving. Mustafa Reşid also wanted to protect reformers. The sultan's death had left a power struggle, and in the Ottoman tradition a fallen official could be executed and his property confiscated (müsadere). The promise of no execution without trial and no confiscation shielded the bureaucrats themselves. Note what it does not say: it does not give equality between Muslims and non-Muslims. That came in 1856.",
+   "tr": "Metni Batılılaşma değil, ihya (yenilenme) metni olarak okuyun. Ferman, imparatorluğun Kur'an ve şeriata uyulduğu sürece güçlendiğini, ihmal edilince zayıfladığını söyler; yani eski düzene dönüş (tecdid) ister. Zamanlamayı Mehmed Ali tehdidi ve Avrupa'nın bakışı açıklar. Dinleyici uluslararasıydı: mesaj, imparatorluğun kurtarılmaya değer, hukuka bağlı bir devlet olduğuydu. Mustafa Reşid ayrıca reformcuları korumak istiyordu. Padişahın ölümü iktidar mücadelesi bırakmıştı ve Osmanlı geleneğinde düşen bir görevli idam edilip malı müsadere edilebilirdi. Yargısız infaz ve müsadere olmayacağı sözü bürokratların kendisini korudu. Neyi söylemediğine dikkat: Müslim ve gayrimüslim arasında eşitlik vermez. O, 1856'da geldi."
+  },
+  "consequence": {
+   "en": "It started the Tanzimat era and the rule of the Sublime Porte. In the first years people resisted, and tax collection even suffered. Many promises (taxes, conscription) were only met later through laws.",
+   "tr": "Tanzimat dönemini ve Babıali egemenliğini başlattı. İlk yıllarda direnç oldu, vergi toplama bile aksadı. Vaatlerin çoğu (vergi, askerlik) ancak sonraki kanunlarla yerine getirildi."
+  },
+  "caused_by": [
+   "1826-auspicious-incident",
+   "1831-mehmed-ali-crisis",
+   "1838-balta-limani",
+   "1793-nizam-i-cedid"
+  ],
+  "led_to": [
+   "1843-conscription-law",
+   "1856-islahat-edict",
+   "1858-land-code",
+   "concept-tanzimat-as-revival"
+  ],
+  "link_notes": {
+   "1826-auspicious-incident": {
+    "en": "Slides: Tanzimat should be dated from 1826.",
+    "tr": "Slaytlar: Tanzimat 1826'dan başlatılmalı."
+   },
+   "1831-mehmed-ali-crisis": {
+    "en": "Reform as an answer to Mehmed Ali's threat.",
+    "tr": "Mehmed Ali tehdidine yanıt olarak reform."
+   },
+   "1838-balta-limani": {
+    "en": "Free trade deal made legal and fiscal order urgent.",
+    "tr": "Serbest ticaret anlaşması hukuki ve mali düzeni acil kıldı."
+   },
+   "1793-nizam-i-cedid": {
+    "en": "Continuity with Selim III's program.",
+    "tr": "III. Selim programıyla süreklilik."
+   },
+   "1843-conscription-law": {
+    "en": "Fair conscription was one promise.",
+    "tr": "Adil askerlik vaatlerden biriydi."
+   },
+   "1856-islahat-edict": {
+    "en": "The second edict added equality.",
+    "tr": "İkinci ferman eşitliği ekledi."
+   },
+   "1858-land-code": {
+    "en": "Property security led to land law.",
+    "tr": "Mal güvenliği toprak hukukuna yol açtı."
+   },
+   "concept-tanzimat-as-revival": {
+    "en": "The religious framing explained.",
+    "tr": "Dini çerçevenin açıklaması."
+   }
+  },
+  "terms": [
+   {
+    "term": "Hatt-ı Hümayun",
+    "en": "imperial rescript issued by the sultan",
+    "tr": "padişahın çıkardığı ferman"
+   },
+   {
+    "term": "tecdid",
+    "en": "renewal, return to the original order",
+    "tr": "yenilenme, asıl düzene dönüş"
+   },
+   {
+    "term": "müsadere",
+    "en": "confiscation of an official's property by the state",
+    "tr": "görevlinin malının devletçe zapt edilmesi"
+   },
+   {
+    "term": "iltizam",
+    "en": "tax farming",
+    "tr": "vergi kiralama"
+   }
+  ],
+  "people": [
+   "Mustafa Reşid Paşa",
+   "Abdülmecid",
+   "Sadık Rıfat Paşa"
+  ],
+  "exam_angle": {
+   "en": "Argue whether the Gülhane edict was Westernization or revival, and who the audience was.",
+   "tr": "Gülhane fermanının Batılılaşma mı ihya mı olduğunu ve hedef kitlenin kim olduğunu tartışın."
+  },
+  "image_query": "Gülhane Hatt-ı Hümayunu 1839 reading Reşid Pasha",
+  "sources": [
+   "slides: 3rd week",
+   "slides: 4th week",
+   "transcript 2024.11.05",
+   "transcript 2024.11.12",
+   "transcript 2024.11.14",
+   "transcript 2024.11.19"
+  ]
+ },
+ {
+  "id": "concept-tanzimat-as-revival",
+  "year": 1839,
+  "end": 1856,
+  "date_label": {
+   "en": "1839-1856",
+   "tr": "1839-1856"
+  },
+  "title": {
+   "en": "Tanzimat framed as religious revival",
+   "tr": "Tanzimat'ın dinî ihya olarak sunulması"
+  },
+  "week": 4,
+  "threads": [
+   "faith",
+   "center"
+  ],
+  "importance": 3,
+  "summary": {
+   "en": "Tanzimat leaders did not describe their reforms as copying Europe. They presented them as renewal (tecdid) of Islamic order, justice and the sultan's religious duty.",
+   "tr": "Tanzimat önderleri reformlarını Avrupa'yı taklit olarak anlatmadı. Bunları İslami düzenin, adaletin ve padişahın dinî görevinin yenilenmesi olarak sundular."
+  },
+  "why": {
+   "en": "There are three reasons. First, legitimacy: a change that looks like a return to sharia is harder to oppose, and the ulema and the public had just seen the old army destroyed. Second, Mahmud II was himself seen as pious. He ordered five daily prayers in the mosque, made school compulsory so that children would learn their religion, and said foundations neglected the faith. Third, there was no simple West that Ottomans just followed. Europe was also changing fast, with law, bureaucracy and public opinion, so all states had to adapt. Mustafa Reşid saw this in Paris and London. Note too that Islam has no church, so Ottoman reform did not fight a clergy as the French Revolution fought the Church. Reform was argued inside religious language.",
+   "tr": "Üç neden var. Birincisi meşruiyet: şeriata dönüş gibi görünen bir değişikliğe karşı çıkmak daha zordur; ulema ve halk eski ordunun yok edilişini yeni görmüştü. İkincisi, II. Mahmud kendisi dindar görülüyordu. Beş vakit namazı camide zorunlu kıldı, çocukların dinini öğrenmesi için okulu mecburi yaptı ve vakıfların dini ihmal ettiğini söyledi. Üçüncüsü, Osmanlı'nın basitçe izlediği tek bir Batı yoktu. Avrupa da hukuk, bürokrasi ve kamuoyuyla hızla değişiyordu; bütün devletler uyum sağlamak zorundaydı. Mustafa Reşid bunu Paris ve Londra'da gördü. Ayrıca İslam'da kilise yoktur; bu yüzden Osmanlı reformu, Fransız Devrimi'nin Kilise'ye karşı yaptığı gibi bir ruhban sınıfıyla savaşmadı. Reform dini dil içinde savunuldu."
+  },
+  "consequence": {
+   "en": "Reform won consent at first, but the gap between this language and the later equality (1856) and codes (1858-69) fed opposition and the Young Ottomans.",
+   "tr": "Reform başta onay topladı; ama bu dil ile sonraki eşitlik (1856) ve kanunlar (1858-69) arasındaki fark muhalefeti ve Yeni Osmanlıları besledi."
+  },
+  "caused_by": [
+   "1826-evkaf-ministry",
+   "1839-gulhane"
+  ],
+  "led_to": [
+   "1865-young-ottomans",
+   "1856-islahat-edict"
+  ],
+  "link_notes": {
+   "1826-evkaf-ministry": {
+    "en": "Religious justification used already in the foundation reform.",
+    "tr": "Dini gerekçe vakıf reformunda da kullanılmıştı."
+   },
+   "1839-gulhane": {
+    "en": "The key text of the argument.",
+    "tr": "Savın temel metni."
+   },
+   "1865-young-ottomans": {
+    "en": "Critics said the later reforms broke this promise.",
+    "tr": "Eleştirmenler sonraki reformların bu sözü bozduğunu söyledi."
+   },
+   "1856-islahat-edict": {
+    "en": "The test of the revival framing.",
+    "tr": "İhya çerçevesinin sınandığı nokta."
+   }
+  },
+  "terms": [
+   {
+    "term": "tecdid",
+    "en": "renewal",
+    "tr": "yenilenme"
+   },
+   {
+    "term": "şeriat",
+    "en": "Islamic law and way of life, understood through interpretation",
+    "tr": "yoruma dayalı İslam hukuku ve yaşam düzeni"
+   }
+  ],
+  "people": [
+   "Mahmud II",
+   "Mustafa Reşid Paşa"
+  ],
+  "exam_angle": {
+   "en": "Why were Tanzimat reforms framed as revival instead of Westernization?",
+   "tr": "Tanzimat reformları neden Batılılaşma yerine ihya olarak sunuldu?"
+  },
+  "image_query": "Mahmud II Mustafa Reşid Pasha portrait",
+  "sources": [
+   "slides: 3rd week (Tecdid, Islamic revival)",
+   "transcript 2024.11.05",
+   "transcript 2024.11.07",
+   "transcript 2024.11.12"
+  ]
+ },
+ {
+  "id": "1843-conscription-law",
+  "year": 1843,
+  "end": null,
+  "date_label": {
+   "en": "1843",
+   "tr": "1843"
+  },
+  "title": {
+   "en": "Conscription law",
+   "tr": "Askerlik Kanunu"
+  },
+  "week": 4,
+  "threads": [
+   "army",
+   "equal"
+  ],
+  "importance": 2,
+  "summary": {
+   "en": "The 1843 law made military service regular. Muslim men were chosen by lot for a fixed term in the active army and then reserve. Non-Muslims stayed exempt and paid a tax instead.",
+   "tr": "1843 kanunu askerliği düzenli hale getirdi. Müslüman erkekler kurayla seçilip belirli bir süre muvazzaf askerlik, sonra yedeklik yaptı. Gayrimüslimler muaf kaldı, bunun yerine vergi ödedi."
+  },
+  "why": {
+   "en": "Before this the new army took men with no clear limit: slides say about 12 years, and of 160,000 conscripts between 1826 and 1839 only about 1,600 survived to retire. Disease, bad supply, desertion and self-mutilation hurt villages and the rural economy. The Gülhane edict promised fair conscription, so the state had to replace arbitrary recruitment with a rule. This is army first again: the army was the reason for the reforms, and the law shows the Tanzimat idea that even the state must follow written rules. Non-Muslim exemption was a quiet privilege (they kept their sons and learned crafts), but it also meant they were not full citizens, which is why 1856 touched it.",
+   "tr": "Bundan önce yeni ordu insanları belirgin bir sınır olmadan alıyordu: slaytlara göre yaklaşık 12 yıl, 1826-1839 arasındaki 160.000 askerden yalnızca yaklaşık 1.600'ü terhis olabildi. Hastalık, kötü iaşe, firar ve kendini sakatlama köylere ve kırsal ekonomiye zarar verdi. Gülhane fermanı adil askerlik vaat etmişti; devlet keyfi toplamanın yerine kural koymak zorundaydı. Yine önce ordu: reformların sebebi ordudu ve kanun, devletin de yazılı kurala uyması fikrini gösterir. Gayrimüslim muafiyeti sessiz bir ayrıcalıktı (oğullarını yanlarında tutup sanat öğrendiler), ama tam yurttaş olmadıkları anlamına da geliyordu; 1856 bu yüzden bu konuya dokundu."
+  },
+  "consequence": {
+   "en": "Military service became predictable but remained hated. Non-Muslims could pay bedel-i askeri after 1856 instead of serving.",
+   "tr": "Askerlik öngörülebilir oldu ama sevilmedi. 1856'dan sonra gayrimüslimler askerlik yerine bedel-i askeri ödeyebildi."
+  },
+  "caused_by": [
+   "1839-gulhane",
+   "1831-takvim-census"
+  ],
+  "led_to": [
+   "1856-islahat-edict"
+  ],
+  "link_notes": {
+   "1839-gulhane": {
+    "en": "Fair conscription was promised.",
+    "tr": "Adil askerlik vaat edilmişti."
+   },
+   "1831-takvim-census": {
+    "en": "Counting men made the draft by lot possible.",
+    "tr": "Erkekleri saymak kurayla askerliği mümkün kıldı."
+   },
+   "1856-islahat-edict": {
+    "en": "Non-Muslim service and bedel were settled there.",
+    "tr": "Gayrimüslim askerliği ve bedel orada düzenlendi."
+   }
+  },
+  "terms": [
+   {
+    "term": "kur'a",
+    "en": "drawing of lots for service",
+    "tr": "askerlik için kura çekimi"
+   },
+   {
+    "term": "bedel-i askeri",
+    "en": "payment in place of military service",
+    "tr": "askerlik yerine ödenen bedel"
+   }
+  ],
+  "people": [
+   "Abdülmecid"
+  ],
+  "exam_angle": {
+   "en": "How did conscription link the army, the rural economy and the question of equality?",
+   "tr": "Askerlik, ordu, kırsal ekonomi ve eşitlik sorununu nasıl birbirine bağlar?"
+  },
+  "image_query": "Ottoman soldiers Nizam-ı Cedid Tanzimat conscription",
+  "sources": [
+   "slides: 3rd week (cost of conscription)",
+   "transcript 2024.10.31",
+   "transcript 2024.11.07",
+   "general"
+  ]
+ },
+ {
+  "id": "concept-tanzimat-bureaucracy",
+  "year": 1839,
+  "end": 1871,
+  "date_label": {
+   "en": "1839-1871",
+   "tr": "1839-1871"
+  },
+  "title": {
+   "en": "Tanzimat bureaucracy and the pashas of the Porte",
+   "tr": "Tanzimat bürokrasisi ve Babıali paşaları"
+  },
+  "week": 5,
+  "threads": [
+   "center",
+   "society"
+  ],
+  "importance": 3,
+  "summary": {
+   "en": "After 1839 real power moved from the sultan and palace to the Sublime Porte. Mustafa Reşid, Âli and Fuad Paşa ran the state. The number of scribes grew from about 2,000 (1790) to 35,000 (1880).",
+   "tr": "1839'dan sonra gerçek güç padişahtan ve saraydan Babıali'ye geçti. Devleti Mustafa Reşid, Âli ve Fuad Paşalar yönetti. Kâtip sayısı yaklaşık 2.000'den (1790) 35.000'e (1880) çıktı."
+  },
+  "why": {
+   "en": "The sultans of this age (Abdülmecid, Abdülaziz) stayed away from daily politics, in a Westernized court, so the new bureaucracy filled the gap. Reform needed trained clerks who could read regulations and run ministries, so schools like the rüşdiye and the Mülkiye (1859) were created. A faction fight shaped the 1840s: Reşid, with Sadık Rıfat Paşa, against older pashas such as Hüsrev and Akif, who were tried for corruption. After 1856 Âli and Fuad ruled so firmly that critics called it bureaucratic despotism. The same state that promised law was ruled by a closed circle with no representation. This inner contradiction is the base of the Young Ottoman critique and the move towards a constitution.",
+   "tr": "Bu dönemin padişahları (Abdülmecid, Abdülaziz) Batılılaşmış bir sarayda günlük siyasetten uzak durdu; boşluğu yeni bürokrasi doldurdu. Reform, nizamnameleri okuyup nezaretleri yürütebilecek eğitimli memurlar gerektiriyordu; bu yüzden rüşdiyeler ve Mülkiye (1859) kuruldu. 1840'ları hizipler belirledi: Sadık Rıfat Paşa ile birlikte Reşid, Hüsrev ve Akif gibi eski paşalara karşıydı; bunlar yolsuzluktan yargılandı. 1856'dan sonra Âli ve Fuad o kadar sıkı yönetti ki eleştirmenler buna bürokratik despotizm dedi. Hukuk vaat eden devleti, temsili olmayan kapalı bir çevre yönetiyordu. Bu iç çelişki, Yeni Osmanlı eleştirisinin ve anayasa arayışının temelidir."
+  },
+  "consequence": {
+   "en": "Civil bureaucracy became the main modern institution. It ran the state until Abdülhamid II returned to personal rule in 1876-78.",
+   "tr": "Sivil bürokrasi ana modern kurum oldu. II. Abdülhamid 1876-78'de kişisel yönetime dönene kadar devleti yönetti."
+  },
+  "caused_by": [
+   "1836-ministries-councils",
+   "1839-gulhane"
+  ],
+  "led_to": [
+   "1865-young-ottomans",
+   "1876-first-constitution"
+  ],
+  "link_notes": {
+   "1836-ministries-councils": {
+    "en": "Mahmud II's offices become a ruling class.",
+    "tr": "II. Mahmud'un daireleri yönetici sınıfa dönüştü."
+   },
+   "1839-gulhane": {
+    "en": "The edict gave this class security and power.",
+    "tr": "Ferman bu sınıfa güvenlik ve güç verdi."
+   },
+   "1865-young-ottomans": {
+    "en": "Critics attacked bureaucratic rule.",
+    "tr": "Eleştirmenler bürokratik yönetime saldırdı."
+   },
+   "1876-first-constitution": {
+    "en": "Constitution as answer to unchecked pashas.",
+    "tr": "Anayasa, denetimsiz paşalara yanıt olarak."
+   }
+  },
+  "terms": [
+   {
+    "term": "Babıali",
+    "en": "the Sublime Porte, the central government",
+    "tr": "merkezi hükümet"
+   },
+   {
+    "term": "Mülkiye Mektebi",
+    "en": "school for civil servants (1859)",
+    "tr": "memur yetiştiren okul (1859)"
+   },
+   {
+    "term": "rüşdiye",
+    "en": "state secondary school",
+    "tr": "devlet ortaokulu"
+   }
+  ],
+  "people": [
+   "Mustafa Reşid Paşa",
+   "Âli Paşa",
+   "Fuad Paşa",
+   "Sadık Rıfat Paşa",
+   "Abdülmecid",
+   "Abdülaziz"
+  ],
+  "exam_angle": {
+   "en": "Explain how the rise of the bureaucracy changed who ruled, and why that created opposition.",
+   "tr": "Bürokrasinin yükselişinin yönetenleri nasıl değiştirdiğini ve neden muhalefet doğurduğunu açıklayın."
+  },
+  "image_query": "Âli Pasha Fuad Pasha Mustafa Reşid portraits",
+  "sources": [
+   "slides: 4th week (bureaucracy and factions)",
+   "transcript 2024.11.14"
+  ]
+ },
+ {
+  "id": "1845-education-council",
+  "year": 1845,
+  "end": 1848,
+  "date_label": {
+   "en": "January-March 1845",
+   "tr": "Ocak-Mart 1845"
+  },
+  "title": {
+   "en": "Temporary Council of Education and school system",
+   "tr": "Meclis-i Muvakkat-ı Maarif ve okul sistemi"
+  },
+  "week": 5,
+  "threads": [
+   "society",
+   "center"
+  ],
+  "importance": 3,
+  "summary": {
+   "en": "In January 1845 Abdülmecid scolded the Porte: nothing had been done apart from the military. A temporary council wrote a report in March calling for three levels of schools: primary, rüşdiye and later a university. A permanent council followed, and a teachers' school opened in 1848.",
+   "tr": "Ocak 1845'te Abdülmecid Babıali'yi azarladı: askerlik dışında hiçbir şey yapılmamıştı. Geçici bir meclis Mart'ta üç kademeli okul sistemi istedi: sübyan, rüşdiye ve sonra üniversite. Ardından kalıcı bir meclis kuruldu ve 1848'de öğretmen okulu açıldı."
+  },
+  "why": {
+   "en": "The council argued that reforms stalled because there were no educated people to carry them out. Madrasas were not designed to train civil servants, so they are not failures; they had a different aim. The new idea was a class system by age with a fixed start and end, unlike madrasa study where ages mixed. Teachers were the next bottleneck, so the Darülmuallimin of 1848 gave pocket money, food and clothes in return for service wherever appointed. Education was also a state policy: the report said it was too important to leave to others, so the state took control over the curriculum. Compare Europe: Prussia 1763 and Denmark 1814 had compulsory schooling, Britain only in 1880, so the Ottomans were not far behind.",
+   "tr": "Meclis, reformların uygulayacak eğitimli insan olmadığı için durduğunu savundu. Medreseler memur yetiştirmek için tasarlanmamıştı; başarısız değil, amaçları farklıydı. Yeni fikir, yaşa göre sınıf sistemi ve belirli başlangıç ile bitişti; medresede yaşlar karışıktı. Sıradaki darboğaz öğretmendi; 1848 Darülmuallimin, atandığı yerde çalışma karşılığında harçlık, yemek ve giyim verdi. Eğitim devlet politikası oldu: eğitim başkalarına bırakılmayacak kadar önemliydi ve müfredat devlet denetimine girdi. Avrupa ile kıyaslayın: Prusya 1763'te, Danimarka 1814'te zorunlu eğitime geçti, İngiltere 1880'de; Osmanlı çok geride değildi."
+  },
+  "consequence": {
+   "en": "The state became the main educator. This led to the Maarif Ministry (1857-58) and the Education Regulation of 1869. Schools for girls were also opened.",
+   "tr": "Devlet ana eğitimci oldu. Bu, Maarif Nezareti'ne (1857-58) ve 1869 Maarif-i Umumiye Nizamnamesi'ne yol açtı. Kız okulları da açıldı."
+  },
+  "caused_by": [
+   "1836-ministries-councils",
+   "1826-evkaf-ministry"
+  ],
+  "led_to": [
+   "1869-education-regulation"
+  ],
+  "link_notes": {
+   "1836-ministries-councils": {
+    "en": "New offices needed new kinds of officials.",
+    "tr": "Yeni daireler yeni tür memurlar gerektirdi."
+   },
+   "1826-evkaf-ministry": {
+    "en": "State took the money that once paid madrasas.",
+    "tr": "Medreseleri finanse eden para devlete geçti."
+   },
+   "1869-education-regulation": {
+    "en": "The 1845 plan became law in 1869.",
+    "tr": "1845 planı 1869'da kanun oldu."
+   }
+  },
+  "terms": [
+   {
+    "term": "rüşdiye",
+    "en": "state secondary school",
+    "tr": "devlet ortaokulu"
+   },
+   {
+    "term": "Darülmuallimin",
+    "en": "teachers' training school (1848)",
+    "tr": "öğretmen okulu (1848)"
+   },
+   {
+    "term": "Meclis-i Muvakkat-ı Maarif",
+    "en": "temporary council of education",
+    "tr": "geçici eğitim meclisi"
+   }
+  ],
+  "people": [
+   "Abdülmecid"
+  ],
+  "exam_angle": {
+   "en": "Why did the Tanzimat state take over education, and why does that not mean madrasas failed?",
+   "tr": "Tanzimat devleti eğitimi neden devraldı ve bu neden medreselerin başarısız olduğu anlamına gelmez?"
+  },
+  "image_query": "Darülmuallimin Istanbul 1848 teachers school",
+  "sources": [
+   "transcript 2024.11.07",
+   "transcript 2024.11.12",
+   "transcript 2024.11.14",
+   "transcript 2024.11.19"
+  ]
+ },
+ {
+  "id": "1853-crimean-war",
+  "year": 1853,
+  "end": 1856,
+  "date_label": {
+   "en": "1853-1856",
+   "tr": "1853-1856"
+  },
+  "title": {
+   "en": "Crimean War",
+   "tr": "Kırım Savaşı"
+  },
+  "week": 5,
+  "threads": [
+   "equal",
+   "army",
+   "money"
+  ],
+  "importance": 3,
+  "summary": {
+   "en": "Russia and the Ottomans fought over the protection of the holy places and of Orthodox subjects. France and Britain, with Savoy, joined the Ottomans in 1854. The Paris Treaty ended the war in 1856.",
+   "tr": "Rusya ile Osmanlı kutsal yerlerin ve Ortodoks tebaanın korunması konusunda savaştı. Fransa ve İngiltere, Savoy ile birlikte 1854'te Osmanlı'nın yanında savaşa girdi. Savaşı 1856 Paris Antlaşması bitirdi."
+  },
+  "why": {
+   "en": "Behind it was France as protector of Catholics against Russia as protector of Orthodox subjects. Russia hoped to use that claim to enter Ottoman politics. Britain and France came because they did not want Russia on the straits. This was the first big industrial-age war, with telegraph communication and a famous nurse, Florence Nightingale. For the empire it meant three things. First, foreign troops filled Istanbul, and people saw Europeans up close. Second, the state took its first foreign loans in 1854, which leads to the 1875 bankruptcy. Third, to keep its allies and remove the Russian excuse, the Porte had to deal with non-Muslim status, which gave the 1856 edict.",
+   "tr": "Arkasında Katoliklerin hamisi Fransa ile Ortodoksların hamisi Rusya vardı. Rusya bu iddiayla Osmanlı siyasetine girmeyi umdu. İngiltere ve Fransa, Rusya'nın boğazlara inmesini istemedikleri için geldi. Bu, telgraf haberleşmesi ve ünlü hemşire Florence Nightingale ile sanayi çağının ilk büyük savaşıydı. İmparatorluk için üç sonucu oldu. Birincisi, İstanbul yabancı askerle doldu ve insanlar Avrupalıları yakından gördü. İkincisi, devlet 1854'te ilk dış borçlarını aldı; 1875 iflasına giden yol buradan başlar. Üçüncüsü, müttefikleri tutmak ve Rus bahanesini ortadan kaldırmak için Babıali gayrimüslimlerin statüsünü ele almak zorunda kaldı; bunun sonucu 1856 fermanıdır."
+  },
+  "consequence": {
+   "en": "The Ottomans were declared part of the European concert of states and their integrity was guaranteed. Foreign schools, banks and loans grew.",
+   "tr": "Osmanlı Avrupa devletler topluluğunun parçası ilan edildi ve toprak bütünlüğü güvence altına alındı. Yabancı okullar, bankalar ve borçlar arttı."
+  },
+  "caused_by": [
+   "concept-eastern-question",
+   "1840-london-convention"
+  ],
+  "led_to": [
+   "1856-islahat-edict",
+   "1875-bankruptcy"
+  ],
+  "link_notes": {
+   "concept-eastern-question": {
+    "en": "Russian pressure and Great Power rivalry.",
+    "tr": "Rus baskısı ve Büyük Güç rekabeti."
+   },
+   "1840-london-convention": {
+    "en": "European rescue pattern repeated.",
+    "tr": "Avrupa kurtarma kalıbı tekrar etti."
+   },
+   "1856-islahat-edict": {
+    "en": "The war forced the equality edict.",
+    "tr": "Savaş eşitlik fermanını zorunlu kıldı."
+   },
+   "1875-bankruptcy": {
+    "en": "War loans began the debt chain.",
+    "tr": "Savaş borçları borç zincirini başlattı."
+   }
+  },
+  "terms": [
+   {
+    "term": "Paris Antlaşması",
+    "en": "1856 treaty that ended the war and admitted the empire to the European concert",
+    "tr": "savaşı bitiren ve imparatorluğu Avrupa topluluğuna kabul eden 1856 antlaşması"
+   }
+  ],
+  "people": [
+   "Abdülmecid",
+   "Âli Paşa"
+  ],
+  "exam_angle": {
+   "en": "How did the Crimean War link Great Power politics, equality for non-Muslims and Ottoman debt?",
+   "tr": "Kırım Savaşı Büyük Güç siyasetini, gayrimüslimlere eşitliği ve Osmanlı borcunu nasıl birbirine bağlar?"
+  },
+  "image_query": "Crimean War Roger Fenton Balaklava",
+  "sources": [
+   "slides: 4th week (Crimean War)",
+   "transcript 2024.11.07",
+   "transcript 2024.11.14"
+  ]
+ },
+ {
+  "id": "1856-islahat-edict",
+  "year": 1856,
+  "end": null,
+  "date_label": {
+   "en": "18 February 1856",
+   "tr": "18 Şubat 1856"
+  },
+  "title": {
+   "en": "Reform Edict (Islahat Fermanı)",
+   "tr": "Islahat Fermanı"
+  },
+  "week": 5,
+  "threads": [
+   "equal",
+   "faith"
+  ],
+  "importance": 3,
+  "summary": {
+   "en": "The Porte announced the edict in a ceremony before ulema, patriarchs, heads of non-Muslim communities and diplomats. It promised equality (müsavat) for all subjects. The poll tax (cizye) ended and non-Muslims could join state schools and, on paper, the army.",
+   "tr": "Babıali fermanı ulema, patrikler, gayrimüslim cemaat başkanları ve diplomatlar önünde bir törenle ilan etti. Tüm tebaaya eşitlik (müsavat) vaat edildi. Cizye kalktı; gayrimüslimler devlet okullarına ve kâğıt üzerinde orduya girebilecekti."
+  },
+  "why": {
+   "en": "Two forces. First, Great-Power pressure: the empire joined the European concert in Paris, and Europeans asked how it could be a partner if it divided people by religion. Russia also used the Orthodox card, so the Porte took the issue away from it. Second, a change in the economy: foreign merchants wanted to know the commercial law and had turned to non-Muslim partners. The old order gave Muslims state jobs and army duty, and non-Muslims their own communal law and exemption, so the system worked because it was unequal. This edict ended that. Equality in law is the start of the end of the sharia-based order, which the codes of 1858-69 continued. Do not confuse it with 1839, which promised justice to all but not equality. Practical results: an army fee for non-Muslims (bedel-i askeri), mixed councils, and a right for each community to open its own schools. Missionary and foreign schools grew in these years.",
+   "tr": "İki güç. Birincisi Büyük Güç baskısı: imparatorluk Paris'te Avrupa topluluğuna girdi ve Avrupalılar insanları dine göre ayıran bir devletin nasıl ortak olacağını sordu. Rusya da Ortodoks kartını oynuyordu; Babıali bu konuyu elinden aldı. İkincisi ekonomideki değişim: yabancı tüccarlar ticaret hukukunu bilmek istiyordu ve gayrimüslim ortaklara yönelmişti. Eski düzende Müslümanlara devlet memuriyeti ve askerlik, gayrimüslimlere kendi cemaat hukuku ve muafiyet düşüyordu; sistem eşitsiz olduğu için işliyordu. Bu ferman bunu bitirdi. Hukukta eşitlik, şeriata dayalı düzenin sonunun başlangıcıdır; 1858-69 kanunları bunu sürdürdü. 1839 ile karıştırmayın: o herkese adalet vaat etti ama eşitlik vermedi. Pratik sonuçlar: gayrimüslimler için bedel-i askeri, karma meclisler ve her cemaatin kendi okulunu açma hakkı. Misyoner ve yabancı okullar bu yıllarda çoğaldı."
+  },
+  "consequence": {
+   "en": "Equality created reactions from both Muslims (who lost privileges) and non-Muslims (who saw the mixed council as a threat to their communal schools). It led to the community regulations of the 1860s and the question of who is Ottoman.",
+   "tr": "Eşitlik hem Müslümanlarda (ayrıcalık kaybı) hem gayrimüslimlerde (karma meclis cemaat okullarına tehdit sayıldı) tepki doğurdu. 1860'lardaki cemaat nizamnamelerine ve kimin Osmanlı olduğu sorusuna yol açtı."
+  },
+  "caused_by": [
+   "1839-gulhane",
+   "1853-crimean-war",
+   "1838-balta-limani"
+  ],
+  "led_to": [
+   "1858-land-code",
+   "1860-millet-regulations",
+   "1869-nationality-law",
+   "1865-young-ottomans"
+  ],
+  "link_notes": {
+   "1839-gulhane": {
+    "en": "Justice for all, now extended to equality.",
+    "tr": "Herkese adalet, şimdi eşitliğe genişletildi."
+   },
+   "1853-crimean-war": {
+    "en": "Allies required it.",
+    "tr": "Müttefikler bunu şart koştu."
+   },
+   "1838-balta-limani": {
+    "en": "Foreign trade needed clear, equal commercial law.",
+    "tr": "Dış ticaret açık ve eşit ticaret hukuku gerektirdi."
+   },
+   "1858-land-code": {
+    "en": "Legal equality led to the 1858 codes.",
+    "tr": "Hukuki eşitlik 1858 kanunlarına yol açtı."
+   },
+   "1860-millet-regulations": {
+    "en": "Communities wrote their own regulations.",
+    "tr": "Cemaatler kendi nizamnamelerini yazdı."
+   },
+   "1869-nationality-law": {
+    "en": "Who counts as Ottoman citizen.",
+    "tr": "Kimin Osmanlı yurttaşı sayılacağı."
+   },
+   "1865-young-ottomans": {
+    "en": "Muslim critics resented the equality imposed by Europe.",
+    "tr": "Müslüman eleştirmenler Avrupa'nın dayattığı eşitliğe tepki gösterdi."
+   }
+  },
+  "terms": [
+   {
+    "term": "müsavat",
+    "en": "equality",
+    "tr": "eşitlik"
+   },
+   {
+    "term": "cizye",
+    "en": "poll tax on non-Muslims",
+    "tr": "gayrimüslimlere özgü baş vergisi"
+   },
+   {
+    "term": "bedel-i askeri",
+    "en": "fee paid instead of military service",
+    "tr": "askerlik yerine ödenen bedel"
+   }
+  ],
+  "people": [
+   "Âli Paşa",
+   "Fuad Paşa",
+   "Abdülmecid"
+  ],
+  "exam_angle": {
+   "en": "Compare 1839 and 1856: why did equality come only in 1856?",
+   "tr": "1839 ile 1856'yı karşılaştırın: eşitlik neden ancak 1856'da geldi?"
+  },
+  "image_query": "Islahat Fermanı 1856 Ottoman reform edict",
+  "sources": [
+   "slides: 4th week (legal reforms, Reform Edict)",
+   "transcript 2024.11.07",
+   "transcript 2024.11.14",
+   "transcript 2024.11.19"
+  ]
+ },
+ {
+  "id": "1860-millet-regulations",
+  "year": 1860,
+  "end": 1864,
+  "date_label": {
+   "en": "1860-1864",
+   "tr": "1860-1864"
+  },
+  "title": {
+   "en": "Non-Muslim community regulations",
+   "tr": "Gayrimüslim cemaat nizamnameleri"
+  },
+  "week": 5,
+  "threads": [
+   "equal",
+   "society"
+  ],
+  "importance": 2,
+  "summary": {
+   "en": "After 1856 the Greek Orthodox (1860-62), Gregorian Armenians (1863) and Jews (1864) wrote regulations for their own communities. These gave lay members a voice next to the clergy.",
+   "tr": "1856'dan sonra Rum Ortodoks (1860-62), Gregoryen Ermeni (1863) ve Yahudi (1864) cemaatleri kendi nizamnamelerini yazdı. Bunlar din adamlarının yanında cemaat üyelerine de söz hakkı verdi."
+  },
+  "why": {
+   "en": "The 1856 edict asked each community to review its privileges and propose reforms 'required by progress', so the Porte asked for written rules. Educated merchants in each community wanted to limit the power of clergy, and the Porte approved because it wanted communities organized and accountable. Slides call these community constitutions. They are a step towards constitutional thinking, but they set up representation by religion, not equal citizenship. That is the tension of Ottomanism: one state, many communities with own law, language and school.",
+   "tr": "1856 fermanı her cemaatten ayrıcalıklarını gözden geçirmesini ve 'ilerlemenin gerektirdiği' reformları önermesini istedi; Babıali yazılı kurallar istedi. Her cemaatte eğitimli tüccarlar din adamlarının gücünü sınırlamak istedi; Babıali cemaatleri düzenli ve hesap verir görmek istediği için onayladı. Slaytlar bunlara cemaat anayasaları der. Anayasal düşünceye bir adımdır, ama din temelli temsil kurar, eşit yurttaşlık değil. Osmanlıcılığın gerilimi budur: tek devlet, kendi hukuku, dili ve okulu olan çok cemaat."
+  },
+  "consequence": {
+   "en": "Communities became better organized, which later helped national movements as well as Ottomanism.",
+   "tr": "Cemaatler daha iyi örgütlendi; bu sonradan hem Osmanlıcılığa hem milliyetçi hareketlere yaradı."
+  },
+  "caused_by": [
+   "1856-islahat-edict"
+  ],
+  "led_to": [
+   "1869-nationality-law"
+  ],
+  "link_notes": {
+   "1856-islahat-edict": {
+    "en": "The edict asked communities to reform themselves.",
+    "tr": "Ferman cemaatlerden kendilerini reform etmelerini istedi."
+   },
+   "1869-nationality-law": {
+    "en": "Next question: citizenship beyond community.",
+    "tr": "Sıradaki soru: cemaatin ötesinde yurttaşlık."
+   }
+  },
+  "terms": [
+   {
+    "term": "millet",
+    "en": "religious community with its own legal status",
+    "tr": "kendi hukuki statüsü olan dinî cemaat"
+   }
+  ],
+  "people": [],
+  "exam_angle": {
+   "en": "Do community regulations support equality or deepen religious divisions?",
+   "tr": "Cemaat nizamnameleri eşitliği mi destekler yoksa dinî ayrılıkları mı derinleştirir?"
+  },
+  "image_query": "Armenian National Constitution 1863",
+  "sources": [
+   "slides: 4th week (Constitution(s))",
+   "transcript 2024.11.14"
+  ]
+ },
+ {
+  "id": "1858-land-code",
+  "year": 1858,
+  "end": null,
+  "date_label": {
+   "en": "1858",
+   "tr": "1858"
+  },
+  "title": {
+   "en": "Land Code",
+   "tr": "Arazi Kanunnamesi"
+  },
+  "week": 5,
+  "threads": [
+   "money",
+   "center"
+  ],
+  "importance": 3,
+  "summary": {
+   "en": "The 1858 Land Code set rules for land categories and registration. It created title deeds (tapu) so that cultivators held land with a recorded right that could be passed to heirs.",
+   "tr": "1858 Arazi Kanunnamesi toprak türlerini ve tescili düzenledi. Tapu senedini getirdi; böylece çiftçi toprağı kayıtlı ve mirasçılarına geçebilen bir hakla elinde tuttu."
+  },
+  "why": {
+   "en": "The old theory was that land belongs to the sultan, so a farmer could use it but not own it. This stopped accumulation of wealth, which is also why the empire had no landed aristocracy like Europe. The Tanzimat promised security of property (1839) and the end of confiscation (müsadere), which was formally abolished after 1856. A modern state wanted registered land to tax, a market in land and secure rights that Europeans could trust. The code was a mix: Ottoman rules kept, but with registration. Reality was messy. Villagers feared that registering meant tax or conscription, and so some let the village headman (muhtar) or a notable register everything in his name. Later his heirs claimed ownership, and this helped create large landlords in some provinces. The gap between legal intent and village practice is a useful exam point.",
+   "tr": "Eski kurama göre toprak padişahındı; çiftçi kullanabilir ama sahip olamazdı. Bu servet birikimini önledi; Avrupa'daki gibi toprak aristokrasisi bu yüzden oluşmadı. Tanzimat mal güvenliğini (1839) ve müsaderenin sonunu vaat etti; müsadere 1856'dan sonra resmen kaldırıldı. Modern devlet vergilenecek kayıtlı toprak, toprak piyasası ve Avrupalıların güveneceği sağlam haklar istiyordu. Kanun karmaydı: Osmanlı kuralları korundu ama tescil eklendi. Gerçek dağınıktı. Köylüler tescilin vergi veya askerlik getireceğinden korktu; bazen herkes arazisini muhtarın veya ileri gelenin üzerine yazdırdı. Sonra onun mirasçıları sahiplik iddia etti; bu, bazı bölgelerde büyük toprak sahiplerinin oluşmasına yardım etti. Hukuki niyet ile köy pratiği arasındaki fark iyi bir sınav noktasıdır."
+  },
+  "consequence": {
+   "en": "Land became registrable and heritable, and private ownership developed. In the Arab provinces and the east, notables gained large estates.",
+   "tr": "Toprak tescil edilebilir ve miras bırakılabilir hale geldi; özel mülkiyet gelişti. Arap vilayetlerinde ve doğuda ileri gelenler büyük arazi edindi."
+  },
+  "caused_by": [
+   "1839-gulhane",
+   "1856-islahat-edict"
+  ],
+  "led_to": [
+   "1864-vilayet-law",
+   "1875-bankruptcy"
+  ],
+  "link_notes": {
+   "1839-gulhane": {
+    "en": "Security of property promised.",
+    "tr": "Mal güvenliği vaat edilmişti."
+   },
+   "1856-islahat-edict": {
+    "en": "Part of the legal wave right after 1856.",
+    "tr": "1856'dan hemen sonraki hukuk dalgasının parçası."
+   },
+   "1864-vilayet-law": {
+    "en": "State needed provincial machinery to register and tax land.",
+    "tr": "Devletin toprağı kaydedip vergilemek için taşra düzenine ihtiyacı vardı."
+   },
+   "1875-bankruptcy": {
+    "en": "Tax revenue from registered land was meant to repay debt.",
+    "tr": "Kayıtlı topraktan vergi gelirleri borcu ödemeye yönelikti."
+   }
+  },
+  "terms": [
+   {
+    "term": "tapu",
+    "en": "title deed",
+    "tr": "tapu senedi"
+   },
+   {
+    "term": "miri",
+    "en": "state-owned land used by cultivators",
+    "tr": "çiftçinin kullandığı devlet toprağı"
+   },
+   {
+    "term": "müsadere",
+    "en": "confiscation of property by the state",
+    "tr": "devletçe mal zapt etme"
+   }
+  ],
+  "people": [],
+  "exam_angle": {
+   "en": "Why did the Ottomans have no landed aristocracy, and how did the Land Code change this?",
+   "tr": "Osmanlı'da neden toprak aristokrasisi yoktu ve Arazi Kanunnamesi bunu nasıl değiştirdi?"
+  },
+  "image_query": "Ottoman title deed tapu 19th century",
+  "sources": [
+   "transcript 2024.11.14",
+   "transcript 2024.11.19",
+   "general"
+  ]
+ },
+ {
+  "id": "1858-penal-code",
+  "year": 1858,
+  "end": null,
+  "date_label": {
+   "en": "1858",
+   "tr": "1858"
+  },
+  "title": {
+   "en": "Penal Code and the codification of law",
+   "tr": "Ceza Kanunnamesi ve hukukun kanunlaşması"
+  },
+  "week": 11,
+  "threads": [
+   "society",
+   "center"
+  ],
+  "importance": 2,
+  "summary": {
+   "en": "The 1858 Penal Code was taken largely from the French model. Crimes and fixed punishments were written in numbered articles.",
+   "tr": "1858 Ceza Kanunnamesi büyük ölçüde Fransız örneğinden alındı. Suçlar ve sabit cezalar numaralı maddelerde yazıldı."
+  },
+  "why": {
+   "en": "The key idea is codification. In the old system the kadi studied each case, used precedent and interpretation, and could adjust the answer to the person. Sharia was open to interpretation, not a closed list. Under a code, the judge applies a written article: steal baklava or gold, theft is theft. This fits the bureaucratic state, which wants predictable, written rules, and the foreign merchants, who asked for written law. It was a major shift: the state, not scholars, became the author of law. Note the year: this is the same legal wave as the 1858 land law and the 1856 edict, and the 1868 Mecelle was an attempt to codify Islamic civil law in the same style.",
+   "tr": "Anahtar fikir kanunlaştırmadır. Eski sistemde kadı her davayı inceler, emsal ve yoruma başvurur, cevabı kişiye göre ayarlayabilirdi. Şeriat yoruma açıktı, kapalı bir liste değildi. Kanunda hakim yazılı maddeyi uygular: baklava da çalsanız altın da, hırsızlık hırsızlıktır. Bu, öngörülebilir ve yazılı kural isteyen bürokratik devlete ve yazılı hukuk isteyen yabancı tüccara uyar. Büyük bir kaymaydı: hukukun yazarı artık âlimler değil devletti. Yıla dikkat: 1858 Arazi Kanunu ve 1856 fermanıyla aynı hukuk dalgası; 1868 Mecelle de İslam medeni hukukunu aynı biçimde kanunlaştırma girişimiydi."
+  },
+  "consequence": {
+   "en": "Judges worked from state codes, which prepared the secular court system. Critics saw it as the end of sharia as the main law.",
+   "tr": "Hakimler devlet kanunlarıyla çalıştı; bu laik mahkeme sisteminin zeminini hazırladı. Eleştirmenler bunu şeriatın ana hukuk olmaktan çıkışı saydı."
+  },
+  "caused_by": [
+   "1856-islahat-edict",
+   "1839-gulhane"
+  ],
+  "led_to": [
+   "1864-nizamiye-courts",
+   "1868-mecelle"
+  ],
+  "link_notes": {
+   "1856-islahat-edict": {
+    "en": "Equality before law needed one law for all.",
+    "tr": "Hukukta eşitlik herkes için tek kanun gerektirdi."
+   },
+   "1839-gulhane": {
+    "en": "Rule of law and no punishment without trial.",
+    "tr": "Hukukun üstünlüğü ve yargılamadan ceza verilmemesi."
+   },
+   "1864-nizamiye-courts": {
+    "en": "New codes needed new courts.",
+    "tr": "Yeni kanunlar yeni mahkemeler gerektirdi."
+   },
+   "1868-mecelle": {
+    "en": "Islamic answer to the same need.",
+    "tr": "Aynı ihtiyaca İslami yanıt."
+   }
+  },
+  "terms": [
+   {
+    "term": "kanunlaştırma",
+    "en": "codification, writing law as numbered articles",
+    "tr": "hukukun madde madde yazılması"
+   },
+   {
+    "term": "kadı",
+    "en": "judge who applied sharia and custom case by case",
+    "tr": "şeriat ve örfü olay bazında uygulayan hakim"
+   }
+  ],
+  "people": [],
+  "exam_angle": {
+   "en": "What changes when sharia practice is replaced by codes?",
+   "tr": "Şeriat pratiği yerine kanun gelince ne değişir?"
+  },
+  "image_query": "Ottoman penal code 1858 Ceza Kanunnamesi",
+  "sources": [
+   "transcript 2024.11.14",
+   "general"
+  ]
+ },
+ {
+  "id": "1864-vilayet-law",
+  "year": 1864,
+  "end": 1867,
+  "date_label": {
+   "en": "1864-1867",
+   "tr": "1864-1867"
+  },
+  "title": {
+   "en": "Vilayet Law",
+   "tr": "Vilayet Nizamnamesi"
+  },
+  "week": 11,
+  "threads": [
+   "center",
+   "equal",
+   "society"
+  ],
+  "importance": 2,
+  "summary": {
+   "en": "The 1864 law first created the vilayet (province) system in the Danube region under Midhat Paşa. It was extended to the empire in 1867. Provinces were divided into sancak and kaza with administrative councils that had elected and non-Muslim members.",
+   "tr": "1864 Vilayet Nizamnamesi, Midhat Paşa yönetimindeki Tuna bölgesinde vilayet sistemini kurdu. 1867'de imparatorluğa yayıldı. Vilayetler sancak ve kazalara bölündü; seçilmiş ve gayrimüslim üyelerin bulunduğu idare meclisleri oluşturuldu."
+  },
+  "why": {
+   "en": "Gülhane promised fair taxes and the end of local tax farmers, but the center had no provincial machinery to do this. After the Land Code and the Crimean War debt, the state needed to count, tax and rule every region directly. The French model was copied: a governor with clear powers and a pyramid of councils. For Muslims and non-Muslims the councils gave a first small experience of representation. It also fit Great-Power wishes for non-Muslim participation. The provincial reform was centralization in a new form. Compare with Mahmud II: the same aim, to end the independence of local power, but by administration rather than by massacre.",
+   "tr": "Gülhane adil vergi ve mültezimlerin sonunu vaat etmişti, ama merkezin bunu yapacak taşra aygıtı yoktu. Arazi Kanunu ve Kırım Savaşı borcundan sonra devletin her bölgeyi doğrudan sayması, vergilendirmesi ve yönetmesi gerekiyordu. Fransız modeli alındı: yetkileri belli bir vali ve kademeli meclisler. Meclisler Müslüman ve gayrimüslimlere ilk küçük temsil deneyimini verdi. Gayrimüslim katılımı isteyen Büyük Güç beklentisine de uyuyordu. Vilayet reformu yeni biçimde merkezileşmeydi. II. Mahmud ile karşılaştırın: amaç aynı, yerel gücün bağımsızlığını bitirmek; yöntem katliam değil idareydi."
+  },
+  "consequence": {
+   "en": "It gave the empire a lasting provincial structure and trained governors like Midhat Paşa, later a leader of the 1876 constitution.",
+   "tr": "İmparatorluğa kalıcı bir taşra yapısı verdi ve Midhat Paşa gibi valileri yetiştirdi; Midhat sonra 1876 anayasasının önderlerinden oldu."
+  },
+  "caused_by": [
+   "1858-land-code",
+   "1856-islahat-edict"
+  ],
+  "led_to": [
+   "1864-nizamiye-courts",
+   "1876-first-constitution"
+  ],
+  "link_notes": {
+   "1858-land-code": {
+    "en": "Provinces needed an organization to register and tax land.",
+    "tr": "Taşranın toprağı kaydedip vergilemek için örgüte ihtiyacı vardı."
+   },
+   "1856-islahat-edict": {
+    "en": "Mixed councils for non-Muslim participation.",
+    "tr": "Gayrimüslim katılımı için karma meclisler."
+   },
+   "1864-nizamiye-courts": {
+    "en": "Provincial courts were part of the same system.",
+    "tr": "Taşra mahkemeleri aynı sistemin parçasıydı."
+   },
+   "1876-first-constitution": {
+    "en": "Provincial councils prepared constitutional ideas.",
+    "tr": "Taşra meclisleri anayasal fikirleri hazırladı."
+   }
+  },
+  "terms": [
+   {
+    "term": "vilayet",
+    "en": "province",
+    "tr": "il"
+   },
+   {
+    "term": "idare meclisi",
+    "en": "provincial administrative council",
+    "tr": "taşra idare meclisi"
+   }
+  ],
+  "people": [
+   "Midhat Paşa",
+   "Fuad Paşa",
+   "Âli Paşa"
+  ],
+  "exam_angle": {
+   "en": "How did the Vilayet Law continue Mahmud II's centralization by other means?",
+   "tr": "Vilayet Nizamnamesi II. Mahmud'un merkezileşmesini başka yollarla nasıl sürdürdü?"
+  },
+  "image_query": "Midhat Pasha Tuna Vilayeti",
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "1864-nizamiye-courts",
+  "year": 1864,
+  "end": 1879,
+  "date_label": {
+   "en": "1860s-1879",
+   "tr": "1860'lar-1879"
+  },
+  "title": {
+   "en": "Nizamiye courts",
+   "tr": "Nizamiye mahkemeleri"
+  },
+  "week": 11,
+  "threads": [
+   "society",
+   "equal",
+   "center"
+  ],
+  "importance": 3,
+  "summary": {
+   "en": "From the 1860s the empire built a new state court system, the Nizamiye courts, next to the sharia courts and community courts. It had first-instance, appeal and cassation levels. Muslims and non-Muslims could appear before the same courts. A complete law of organization came in 1879.",
+   "tr": "1860'lardan itibaren imparatorluk, şer'i mahkemelerin ve cemaat mahkemelerinin yanında yeni bir devlet mahkemeleri sistemi, Nizamiye mahkemelerini kurdu. İlk derece, istinaf ve temyiz kademeleri vardı. Müslümanlar ve gayrimüslimler aynı mahkemelerde yargılanabildi. Tam bir teşkilat kanunu 1879'da çıktı."
+  },
+  "why": {
+   "en": "It grew from earlier commercial courts and councils in the Tanzimat. Three needs pushed it. The 1856 edict promised legal equality, but sharia courts gave Muslims the upper hand over non-Muslims. Foreign merchants and states wanted predictable, written commercial and penal law, so the new codes needed judges who applied them. And a centralizing state wanted legal power in its own hands, not scattered among kadis and communities. For the Week 11 reading (Rubin), the point is that the Nizamiye was not just a copy of Europe: it was the Ottoman way to build a state that makes law, with local judges. Sharia courts kept family and inheritance law, so the system became dual. The Mecelle was written to give Nizamiye judges Islamic civil law in code form.",
+   "tr": "Tanzimat'taki ticaret mahkemeleri ve meclislerden gelişti. Üç ihtiyaç onu itti. 1856 fermanı hukuki eşitlik vaat etti, ama şer'i mahkemeler Müslümana gayrimüslim karşısında üstünlük veriyordu. Yabancı tüccarlar ve devletler öngörülebilir, yazılı ticaret ve ceza hukuku istedi; yeni kanunlar onları uygulayacak hakimler gerektirdi. Merkezileşen devlet hukuk gücünü kadılar ve cemaatler arasında dağınık bırakmak istemedi. 11. hafta okuması (Rubin) için önemli nokta: Nizamiye Avrupa'nın kopyası değildi; yerel hakimlerle kanun koyan bir devlet kurmanın Osmanlı yoluydu. Aile ve miras hukuku şer'i mahkemelerde kaldı; sistem ikili oldu. Mecelle, Nizamiye hakimlerine İslam medeni hukukunu kanun biçiminde vermek için yazıldı."
+  },
+  "consequence": {
+   "en": "Law moved from scholars to the state. Dual courts remained until the Republic's reforms of 1924-26.",
+   "tr": "Hukuk âlimlerden devlete geçti. İkili mahkeme düzeni Cumhuriyet'in 1924-26 reformlarına kadar sürdü."
+  },
+  "caused_by": [
+   "1858-penal-code",
+   "1856-islahat-edict",
+   "1864-vilayet-law"
+  ],
+  "led_to": [
+   "1868-mecelle",
+   "1876-first-constitution"
+  ],
+  "link_notes": {
+   "1858-penal-code": {
+    "en": "New codes need courts that apply them.",
+    "tr": "Yeni kanunları uygulayacak mahkemeler gerekti."
+   },
+   "1856-islahat-edict": {
+    "en": "Equality before law.",
+    "tr": "Hukukta eşitlik."
+   },
+   "1864-vilayet-law": {
+    "en": "Provincial structure carried the courts.",
+    "tr": "Taşra yapısı mahkemeleri taşıdı."
+   },
+   "1868-mecelle": {
+    "en": "Civil law book for Nizamiye judges.",
+    "tr": "Nizamiye hakimleri için medeni hukuk kitabı."
+   },
+   "1876-first-constitution": {
+    "en": "Independent judges were part of the constitutional demand.",
+    "tr": "Bağımsız hakimler anayasal talebin parçasıydı."
+   }
+  },
+  "terms": [
+   {
+    "term": "Nizamiye",
+    "en": "new state court system with codes",
+    "tr": "kanunlara dayanan yeni devlet mahkemeleri"
+   },
+   {
+    "term": "şer'iyye mahkemesi",
+    "en": "sharia court run by a kadi",
+    "tr": "kadının yönettiği şeriat mahkemesi"
+   }
+  ],
+  "people": [
+   "Ahmed Cevdet Paşa"
+  ],
+  "exam_angle": {
+   "en": "Show how the Nizamiye courts combined equality, codification and state-building.",
+   "tr": "Nizamiye mahkemelerinin eşitliği, kanunlaştırmayı ve devlet kurmayı nasıl birleştirdiğini gösterin."
+  },
+  "image_query": "Ottoman Nizamiye court 19th century",
+  "sources": [
+   "general",
+   "transcript 2024.11.14"
+  ]
+ },
+ {
+  "id": "1868-mecelle",
+  "year": 1868,
+  "end": 1876,
+  "date_label": {
+   "en": "1868-1876",
+   "tr": "1868-1876"
+  },
+  "title": {
+   "en": "Mecelle (Mecelle-i Ahkam-ı Adliyye)",
+   "tr": "Mecelle (Mecelle-i Ahkâm-ı Adliyye)"
+  },
+  "week": 11,
+  "threads": [
+   "faith",
+   "society",
+   "center"
+  ],
+  "importance": 3,
+  "summary": {
+   "en": "A commission under Ahmed Cevdet Paşa wrote the Mecelle between 1868 and 1876. It put Hanafi rules of civil and commercial law in numbered articles in plain Ottoman Turkish.",
+   "tr": "Ahmed Cevdet Paşa başkanlığındaki bir komisyon 1868-1876 arasında Mecelle'yi yazdı. Hanefî mezhebinin medeni ve ticari hukuk kurallarını sade Osmanlı Türkçesiyle madde madde düzenledi."
+  },
+  "why": {
+   "en": "The question was how to get a civil code. One way was to copy the French code, which some Tanzimat leaders wanted. Cevdet argued for an Islamic code instead. The result was a compromise that kept the content from Islamic law, but changed the form: a written, numbered statute issued by the state, applied by Nizamiye judges. This is the key point. Sharia was normally a body of interpretation by jurists, not a closed text. The Mecelle fixed one reading from the Hanafi school as state law, so the state, not the scholars, decided what sharia meant. The same act that kept Islam in law also gave the state control of it. This ties to the Tanzimat's religious framing: it modernized in Islamic language.",
+   "tr": "Soru, medeni kanunun nasıl elde edileceğiydi. Bir yol Fransız kanununu almaktı; bazı Tanzimat önderleri bunu istedi. Cevdet bunun yerine İslami bir kanun savundu. Sonuç bir uzlaşmaydı: içerik İslam hukukundan kaldı, ama biçim değişti: devletin çıkardığı, Nizamiye hakimlerinin uyguladığı yazılı ve numaralı kanun. Esas nokta budur. Şeriat normalde fakihlerin yorumlarından oluşan bir bütündü, kapalı bir metin değil. Mecelle Hanefî mezhebinden bir okumayı devlet kanunu olarak sabitledi; yani şeriatın ne demek olduğuna âlimler değil devlet karar verdi. İslam'ı hukukta tutan aynı işlem devlete onun denetimini de verdi. Bu, Tanzimat'ın dinî çerçevesine bağlanır: modernleşme İslami dilde yapıldı."
+  },
+  "consequence": {
+   "en": "It was used in courts until the Republic and gave later Middle Eastern codes a base. It set the pattern of the state controlling Islamic law.",
+   "tr": "Cumhuriyet'e kadar mahkemelerde kullanıldı ve sonraki Orta Doğu kanunlarına temel oldu. Devletin İslam hukuku üzerinde denetim kurma örneğini yarattı."
+  },
+  "caused_by": [
+   "1858-penal-code",
+   "1864-nizamiye-courts"
+  ],
+  "led_to": [
+   "1876-first-constitution"
+  ],
+  "link_notes": {
+   "1858-penal-code": {
+    "en": "French-style codes opened the question of an Islamic code.",
+    "tr": "Fransız tarzı kanunlar İslami kanun sorusunu açtı."
+   },
+   "1864-nizamiye-courts": {
+    "en": "Judges needed a civil code to apply.",
+    "tr": "Hakimlerin uygulayacağı medeni kanun gerekti."
+   },
+   "1876-first-constitution": {
+    "en": "Same years, same state-led legalism.",
+    "tr": "Aynı yıllar, aynı devlet öncülüğünde hukukçuluk."
+   }
+  },
+  "terms": [
+   {
+    "term": "Mecelle",
+    "en": "Ottoman civil code based on Hanafi law",
+    "tr": "Hanefî hukuka dayanan Osmanlı medeni kanunu"
+   },
+   {
+    "term": "kodifikasyon",
+    "en": "writing law as a fixed code",
+    "tr": "hukukun sabit kanun olarak yazılması"
+   }
+  ],
+  "people": [
+   "Ahmed Cevdet Paşa"
+  ],
+  "exam_angle": {
+   "en": "Was the Mecelle a defense of sharia or a way of state control over it?",
+   "tr": "Mecelle şeriatın savunusu muydu yoksa devletin onu denetleme yolu muydu?"
+  },
+  "image_query": "Mecelle-i Ahkam-i Adliyye Ahmed Cevdet Pasha",
+  "sources": [
+   "transcript 2024.11.14 (codification)",
+   "general"
+  ]
+ },
+ {
+  "id": "1859-kuleli-plot",
+  "year": 1859,
+  "end": null,
+  "date_label": {
+   "en": "1859",
+   "tr": "1859"
+  },
+  "title": {
+   "en": "Kuleli Incident",
+   "tr": "Kuleli Vakası"
+  },
+  "week": 5,
+  "threads": [
+   "consult",
+   "faith"
+  ],
+  "importance": 2,
+  "summary": {
+   "en": "A group of officers, bureaucrats and migrant Muslims plotted to replace the dynasty with a council. Şeyh Ahmed Efendi led it. It was discovered in 1859 and the plotters were exiled.",
+   "tr": "Subaylar, memurlar ve göçmen Müslümanlardan oluşan bir grup, hanedanı bir meclisle değiştirmeyi planladı. Önderi Şeyh Ahmed Efendi'ydi. Plan 1859'da ortaya çıktı ve katılanlar sürgün edildi."
+  },
+  "why": {
+   "en": "The plotters felt that the Tanzimat was favoring non-Muslims, and that the sultan and the Porte had given in to Europe. Their leader had fought in the Crimean War with 3,000 volunteers and was disappointed by Ottoman policy. The slides give the key phrase: against Tanzimat through Tanzimat. They used the language of reform itself, justice, consultation and religion, to oppose its results. It is an early sign of the opposition that grew into the Young Ottomans. Note the mix of the plotters: bureaucrats, army and Muslim migrants, so the opposition was not simply conservative.",
+   "tr": "Komploculara göre Tanzimat gayrimüslimleri kayırıyor, padişah ve Babıali Avrupa'ya boyun eğiyordu. Liderleri Kırım Savaşı'nda 3.000 gönüllüyle savaşmış ve Osmanlı politikasından hayal kırıklığına uğramıştı. Slaytların anahtar ifadesi: Tanzimat'a karşı Tanzimat'la. Sonuçlarına karşı çıkmak için reformun kendi dilini, yani adaleti, meşveret ve dini kullandılar. Yeni Osmanlılara dönüşen muhalefetin erken belirtisidir. Katılanların karışımına dikkat: bürokratlar, ordu ve Müslüman göçmenler; yani muhalefet sadece muhafazakar değildi."
+  },
+  "consequence": {
+   "en": "It showed the Porte that opposition existed inside the system and fed the later critique of bureaucratic despotism.",
+   "tr": "Babıali'ye sistemin içinde muhalefet olduğunu gösterdi ve sonraki bürokratik despotizm eleştirisini besledi."
+  },
+  "caused_by": [
+   "1856-islahat-edict",
+   "1853-crimean-war"
+  ],
+  "led_to": [
+   "1865-young-ottomans"
+  ],
+  "link_notes": {
+   "1856-islahat-edict": {
+    "en": "Equality caused resentment among Muslims.",
+    "tr": "Eşitlik Müslümanlar arasında hoşnutsuzluk yarattı."
+   },
+   "1853-crimean-war": {
+    "en": "Veterans and Muslim migrants joined.",
+    "tr": "Gaziler ve Müslüman göçmenler katıldı."
+   },
+   "1865-young-ottomans": {
+    "en": "Next, organized critique with newspapers.",
+    "tr": "Sıradaki aşama: gazetelerle örgütlü eleştiri."
+   }
+  },
+  "terms": [
+   {
+    "term": "Kuleli Vakası",
+    "en": "1859 conspiracy against the dynasty and Tanzimat",
+    "tr": "hanedana ve Tanzimat'a karşı 1859 komplosu"
+   }
+  ],
+  "people": [
+   "Şeyh Ahmed Efendi"
+  ],
+  "exam_angle": {
+   "en": "What does against Tanzimat through Tanzimat mean in the case of the Kuleli plot?",
+   "tr": "Kuleli Vakası örneğinde Tanzimat'a karşı Tanzimat'la ne anlama gelir?"
+  },
+  "image_query": "Kuleli Barracks Istanbul 1859",
+  "sources": [
+   "slides: 4th week (Kuleli Plot)"
+  ]
+ },
+ {
+  "id": "1860-lebanon-civil-strife",
+  "year": 1860,
+  "end": null,
+  "date_label": {
+   "en": "1841-1861",
+   "tr": "1841-1861"
+  },
+  "title": {
+   "en": "Lebanon and other crises: rebels invoke Tanzimat",
+   "tr": "Lübnan ve diğer bunalımlar: isyancılar Tanzimat'a başvuruyor"
+  },
+  "week": 5,
+  "threads": [
+   "equal",
+   "nation"
+  ],
+  "importance": 2,
+  "summary": {
+   "en": "Tanzimat was tested in Lebanon (1841-44, 1859-61), Crete (1866-69) and Wallachia and Moldavia. In each case the Powers watched, and rebels used Tanzimat promises in their own claims.",
+   "tr": "Tanzimat Lübnan'da (1841-44, 1859-61), Girit'te (1866-69) ve Eflak-Boğdan'da sınandı. Her seferinde Büyük Güçler izledi ve isyancılar kendi taleplerinde Tanzimat vaatlerini kullandı."
+  },
+  "why": {
+   "en": "In Lebanon, Druze-Maronite clashes mixed local land and tax tension with missionary work and the rivalry between Istanbul and Cairo. In 1860 France intervened. The big point from the slides: in all cases, rebels invoked Tanzimat. The promises of justice and equality worked as a measuring stick. Where they were not kept, a rebellion could argue it was loyal to the sultan's own edict. The Powers could also say they were only defending those promises. So the reforms, meant to strengthen the state, gave outsiders and rebels a legal language to challenge it. This is why reform and nationalism developed together in the Balkans.",
+   "tr": "Lübnan'da Dürzi-Maruni çatışmaları yerel toprak ve vergi gerilimini misyoner faaliyetiyle ve İstanbul-Kahire rekabetiyle birleştirdi. 1860'ta Fransa müdahale etti. Slaytlardaki ana nokta: her olayda isyancılar Tanzimat'a başvurdu. Adalet ve eşitlik vaatleri bir ölçü çubuğu işlevi gördü. Tutulmadıkları yerde isyan, padişahın kendi fermanına bağlı olduğunu savunabilirdi. Büyük Güçler de yalnızca bu vaatleri savunduğunu söyleyebilirdi. Yani devleti güçlendirmesi gereken reformlar, dışarıdakilere ve isyancılara devlete meydan okuyacak hukuki bir dil verdi. Balkanlarda reform ve milliyetçilik bu yüzden birlikte gelişti."
+  },
+  "consequence": {
+   "en": "Provinces became arenas of international diplomacy. The Powers set up special regimes, e.g. a privileged governorate for Mount Lebanon.",
+   "tr": "Taşra uluslararası diplomasinin sahası oldu. Büyük Güçler Cebel-i Lübnan'daki imtiyazlı mutasarrıflık gibi özel rejimler kurdu."
+  },
+  "caused_by": [
+   "1856-islahat-edict",
+   "concept-eastern-question"
+  ],
+  "led_to": [
+   "1878-berlin-treaty",
+   "1912-balkan-wars"
+  ],
+  "link_notes": {
+   "1856-islahat-edict": {
+    "en": "Promises of equality raised expectations.",
+    "tr": "Eşitlik vaatleri beklentileri yükseltti."
+   },
+   "concept-eastern-question": {
+    "en": "Local crises became European affairs.",
+    "tr": "Yerel bunalımlar Avrupa meselesi oldu."
+   },
+   "1878-berlin-treaty": {
+    "en": "Later outcome of the same pattern.",
+    "tr": "Aynı kalıbın sonraki sonucu."
+   },
+   "1912-balkan-wars": {
+    "en": "Long-term path of separation.",
+    "tr": "Ayrılığın uzun vadeli yolu."
+   }
+  },
+  "terms": [
+   {
+    "term": "mutasarrıflık",
+    "en": "governorate of a sancak, used for Mount Lebanon after 1861",
+    "tr": "1861'den sonra Cebel-i Lübnan için kullanılan sancak yönetimi"
+   }
+  ],
+  "people": [],
+  "exam_angle": {
+   "en": "Why did rebels invoke the Tanzimat, and what did that mean for the Ottoman state?",
+   "tr": "İsyancılar neden Tanzimat'a başvurdu ve bu Osmanlı devleti için ne anlama geliyordu?"
+  },
+  "image_query": "Mount Lebanon 1860 Druze Maronite",
+  "sources": [
+   "slides: 4th week (War and Civil Strife)",
+   "general"
+  ]
+ },
+ {
+  "id": "1875-bankruptcy",
+  "year": 1875,
+  "end": null,
+  "date_label": {
+   "en": "October 1875",
+   "tr": "Ekim 1875"
+  },
+  "title": {
+   "en": "Ottoman bankruptcy (Ramadan Decree)",
+   "tr": "Osmanlı iflası (Ramazan Kararnamesi)"
+  },
+  "week": 5,
+  "threads": [
+   "money",
+   "center"
+  ],
+  "importance": 3,
+  "summary": {
+   "en": "In 1875 the Porte stopped paying half of the interest on its foreign debt. It was the first of the Ottoman defaults. The first foreign loan had been taken in 1854 during the Crimean War.",
+   "tr": "1875'te Babıali dış borç faizlerinin yarısını ödemeyi durdurdu. Osmanlı'nın ilk iflasıydı. İlk dış borç 1854'te Kırım Savaşı sırasında alınmıştı."
+  },
+  "why": {
+   "en": "Take the chain of cause. Reform costs money: a large army, ministries, schools, palaces (Dolmabahçe cost about 5 million gold coins). Tax revenue did not grow as fast, because tax collection was weak and the 1838 trade treaty cut customs. Coin debasement had already shown trouble: slides give 18 kuruş to the pound in 1808 and 104 in 1839. So the state turned to European banks. Loans were easy at first, then interest and debt grew. When Balkan revolts came in 1875, the state could not pay. European creditors then gained control of Ottoman revenue. The bankruptcy shows that the Tanzimat modernized the state without building the economy to pay for it.",
+   "tr": "Neden-sonuç zincirini izleyin. Reform paraya mal olur: büyük ordu, nezaretler, okullar, saraylar (Dolmabahçe yaklaşık 5 milyon altın). Vergi geliri aynı hızda artmadı; tahsilat zayıftı ve 1838 ticaret antlaşması gümrüğü düşürdü. Sikke tağşişi sorunu zaten gösteriyordu: slaytlara göre sterlin 1808'de 18 kuruş, 1839'da 104 kuruş. Devlet Avrupa bankalarına yöneldi. Borç başta kolaydı, sonra faiz ve borç büyüdü. 1875'te Balkan isyanları gelince devlet ödeyemedi. Avrupalı alacaklılar Osmanlı gelirleri üzerinde denetim kazandı. İflas, Tanzimat'ın devleti modernleştirdiğini ama bunu ödeyecek ekonomiyi kurmadığını gösterir."
+  },
+  "consequence": {
+   "en": "It fed the 1876 crisis, the Russo-Ottoman war and the Public Debt Administration of 1881, which gave creditors direct control of revenue.",
+   "tr": "1876 bunalımını, Osmanlı-Rus Savaşı'nı ve gelirlerin alacaklılara bırakıldığı 1881 Düyun-ı Umumiye'yi besledi."
+  },
+  "caused_by": [
+   "1853-crimean-war",
+   "1838-balta-limani",
+   "1858-land-code"
+  ],
+  "led_to": [
+   "1876-first-constitution",
+   "1881-public-debt-administration"
+  ],
+  "link_notes": {
+   "1853-crimean-war": {
+    "en": "First foreign loans in 1854.",
+    "tr": "İlk dış borçlar 1854'te."
+   },
+   "1838-balta-limani": {
+    "en": "Trade treaty reduced customs income and local industry.",
+    "tr": "Ticaret antlaşması gümrük gelirini ve yerel sanayiyi azalttı."
+   },
+   "1858-land-code": {
+    "en": "Revenue hopes from registered land.",
+    "tr": "Kayıtlı topraktan gelir umudu."
+   },
+   "1876-first-constitution": {
+    "en": "The financial crisis was part of the 1876 crisis.",
+    "tr": "Mali bunalım 1876 bunalımının parçasıydı."
+   },
+   "1881-public-debt-administration": {
+    "en": "Creditors took over revenue.",
+    "tr": "Alacaklılar gelirleri devraldı."
+   }
+  },
+  "terms": [
+   {
+    "term": "Düyun-ı Umumiye",
+    "en": "Public Debt Administration",
+    "tr": "Genel Borçlar İdaresi"
+   },
+   {
+    "term": "tağşiş",
+    "en": "debasement of coins",
+    "tr": "sikke ayarını düşürme"
+   }
+  ],
+  "people": [
+   "Abdülaziz"
+  ],
+  "exam_angle": {
+   "en": "How did the cost of reform lead to bankruptcy, and how did it affect Ottoman independence?",
+   "tr": "Reformun maliyeti iflasa nasıl yol açtı ve Osmanlı bağımsızlığını nasıl etkiledi?"
+  },
+  "image_query": "Ottoman bankruptcy 1875 Mahmud Nedim debt",
+  "sources": [
+   "slides: 3rd week (Economy)",
+   "slides: 4th week (Dolmabahçe)",
+   "general"
+  ]
+ },
+ {
+  "id": "1869-education-regulation",
+  "year": 1869,
+  "end": null,
+  "date_label": {
+   "en": "1869",
+   "tr": "1869"
+  },
+  "title": {
+   "en": "Education Regulation (Maarif-i Umumiye Nizamnamesi)",
+   "tr": "Maarif-i Umumiye Nizamnamesi"
+  },
+  "week": 11,
+  "threads": [
+   "society",
+   "center"
+  ],
+  "importance": 3,
+  "summary": {
+   "en": "The 1869 regulation, with more than 500 articles, set up a national school system. Primary school was compulsory (girls from age 6, boys from 7). Schools were divided into those run by the state and those run by foundations or non-Muslim communities.",
+   "tr": "500'den fazla maddelik 1869 nizamnamesi ulusal bir okul sistemi kurdu. İlköğretim zorunluydu (kızlar 6, erkekler 7 yaşında başlar). Okullar devlete ait olanlar ve vakıf veya gayrimüslim cemaatlerce yürütülenler olarak ayrıldı."
+  },
+  "why": {
+   "en": "This completes the logic of 1845. The state first took over the foundations, then made the school plan, and now wrote the full system into law. For the first time the state decided what, how and who teaches, even for private and community schools. Madrasas in the great Ottoman centuries were supported by the state but not controlled; the ulema decided what to teach. Now a modern state wanted control, as every nation state does. The regulation also reflects the Great Powers' world: foreign and missionary schools could open freely after 1856, so the state needed a legal frame to check them. Observe the date relative to the Mecelle and Nizamiye: the same period saw law, school and court brought under the state.",
+   "tr": "Bu, 1845'in mantığını tamamlar. Devlet önce vakıfları devraldı, sonra okul planını yaptı, şimdi tüm sistemi kanuna yazdı. Devlet ilk kez neyin, nasıl ve kimin tarafından öğretileceğine, özel ve cemaat okullarında bile, karar verdi. Osmanlı'nın büyük çağlarında medreseleri devlet destekledi ama denetlemedi; ulema neyi öğreteceğine kendi karar verirdi. Şimdi modern devlet, her ulus devlet gibi denetim istedi. Yönetmelik Büyük Güçler dünyasını da yansıtır: yabancı ve misyoner okulları 1856'dan sonra serbestçe açılabiliyordu; devletin onları denetleyecek hukuki çerçeveye ihtiyacı vardı. Mecelle ve Nizamiye'ye göre tarihe bakın: aynı dönemde hukuk, okul ve mahkeme devlet denetimine alındı."
+  },
+  "consequence": {
+   "en": "Schooling grew under state plan, though funds were thin. Girls' schools and teacher schools expanded.",
+   "tr": "Okullaşma devlet planıyla büyüdü, ama kaynak azdı. Kız okulları ve öğretmen okulları çoğaldı."
+  },
+  "caused_by": [
+   "1845-education-council",
+   "1856-islahat-edict"
+  ],
+  "led_to": [
+   "1876-first-constitution"
+  ],
+  "link_notes": {
+   "1845-education-council": {
+    "en": "The 1845 plan became law.",
+    "tr": "1845 planı kanun oldu."
+   },
+   "1856-islahat-edict": {
+    "en": "Foreign and community schools became legal and needed regulation.",
+    "tr": "Yabancı ve cemaat okulları yasal oldu ve düzenleme gerektirdi."
+   },
+   "1876-first-constitution": {
+    "en": "Compulsory primary education was also written into the constitution.",
+    "tr": "Zorunlu ilköğretim anayasada da yer aldı."
+   }
+  },
+  "terms": [
+   {
+    "term": "Maarif-i Umumiye Nizamnamesi",
+    "en": "1869 general education regulation",
+    "tr": "1869 genel eğitim nizamnamesi"
+   },
+   {
+    "term": "mektep",
+    "en": "modern school, as against madrasa",
+    "tr": "medreseden farklı olarak modern okul"
+   }
+  ],
+  "people": [
+   "Ahmed Cevdet Paşa"
+  ],
+  "exam_angle": {
+   "en": "Why did the Ottoman state decide that education must be state-controlled?",
+   "tr": "Osmanlı devleti eğitimin neden devlet denetiminde olması gerektiğine karar verdi?"
+  },
+  "image_query": "Maarif-i Umumiye Nizamnamesi 1869 Ottoman school",
+  "sources": [
+   "transcript 2024.11.19"
+  ]
+ },
+ {
+  "id": "concept-sadik-rifat-pasa",
+  "year": 1837,
+  "end": 1857,
+  "date_label": {
+   "en": "1837-1857",
+   "tr": "1837-1857"
+  },
+  "title": {
+   "en": "Sadık Rıfat Paşa: security of life and property as the base of reform",
+   "tr": "Sadık Rıfat Paşa: reformun temeli olarak can ve mal güvenliği"
+  },
+  "week": 5,
+  "threads": [
+   "center",
+   "faith"
+  ],
+  "importance": 2,
+  "summary": {
+   "en": "Sadık Rıfat Paşa (d. 1857) was a diplomat and statesman, an ally of Mustafa Reşid Paşa. His writings on Europe argued that strength comes from law and secure rights, and that the empire should reform in that way.",
+   "tr": "Sadık Rıfat Paşa (ö. 1857), Mustafa Reşid Paşa'nın müttefiki bir diplomat ve devlet adamıydı. Avrupa'ya dair yazıları gücün hukuktan ve güvenceli haklardan geldiğini, imparatorluğun da bu yoldan reform yapması gerektiğini savundu."
+  },
+  "why": {
+   "en": "He is the week 5 primary source author, so read his text for the pattern below. As a diplomat he saw Europe and argued that order, prosperity and population grow when people's life and property are safe from the ruler's arbitrary hand. This is the intellectual base of the Gülhane promises. He belonged to the Reşid circle against older pashas in the 1840s fights. The reasoning also helps the revival thesis: the aim was less to imitate foreign customs than to restore a justice the empire had once known. When you read the source, look for what he names as the cause of decay and what remedy he offers (law, security, councils), then compare it with Gülhane's wording. Use it to support the claim that Tanzimat thought came from inside Ottoman bureaucratic ideas as well as from Europe.",
+   "tr": "O, 5. haftanın birincil kaynak yazarıdır; metnini aşağıdaki kalıp için okuyun. Diplomat olarak Avrupa'yı gördü ve insanların canı ve malı hükümdarın keyfi elinden güvende olunca düzenin, refahın ve nüfusun arttığını savundu. Gülhane vaatlerinin fikri temeli budur. 1840'lardaki çekişmelerde Reşid çevresinde, eski paşalara karşı yer aldı. Bu akıl yürütme ihya tezine de yardım eder: amaç yabancı adetleri taklit etmekten çok, imparatorluğun eskiden bildiği bir adaleti geri getirmekti. Kaynağı okurken gerilemenin sebebi olarak neyi saydığına ve ne çare önerdiğine (hukuk, güvenlik, meclisler) bakın, sonra Gülhane'nin ifadesiyle karşılaştırın. Tanzimat düşüncesinin Avrupa kadar Osmanlı bürokratik fikirlerinden de geldiği savını desteklemek için kullanın."
+  },
+  "consequence": {
+   "en": "His ideas shaped the Reşid circle's program and the language of security and justice in Tanzimat texts.",
+   "tr": "Fikirleri Reşid çevresinin programını ve Tanzimat metinlerindeki güvenlik ve adalet dilini biçimlendirdi."
+  },
+  "caused_by": [
+   "1836-ministries-councils"
+  ],
+  "led_to": [
+   "1839-gulhane",
+   "concept-tanzimat-as-revival"
+  ],
+  "link_notes": {
+   "1836-ministries-councils": {
+    "en": "Bureaucratic culture of the 1830s.",
+    "tr": "1830'ların bürokratik kültürü."
+   },
+   "1839-gulhane": {
+    "en": "His ideas and the edict's promises match.",
+    "tr": "Fikirleri ve fermanın vaatleri örtüşür."
+   },
+   "concept-tanzimat-as-revival": {
+    "en": "Supports the idea of reform as renewal.",
+    "tr": "Reformun yenilenme olduğu fikrini destekler."
+   }
+  },
+  "terms": [
+   {
+    "term": "ırz, can ve mal",
+    "en": "honor, life and property",
+    "tr": "namus, can ve mal"
+   }
+  ],
+  "people": [
+   "Sadık Rıfat Paşa",
+   "Mustafa Reşid Paşa"
+  ],
+  "exam_angle": {
+   "en": "Using Sadık Rıfat Paşa, explain how Ottoman statesmen understood the cause of decline and the cure.",
+   "tr": "Sadık Rıfat Paşa'yı kullanarak Osmanlı devlet adamlarının gerilemenin sebebini ve çaresini nasıl anladığını açıklayın."
+  },
+  "image_query": "Sadık Rıfat Paşa portrait",
+  "sources": [
+   "slides: 4th week (Mustafa Reşid with Sadık Rıfat)",
+   "general"
+  ]
+ }
+]

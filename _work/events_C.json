@@ -1,0 +1,646 @@
+[
+{
+"id": "concept-ottomanism",
+"year": 1856,
+"end": 1876,
+"date_label": {"en": "1856-1876 (peak)", "tr": "1856-1876 (zirve)"},
+"title": {"en": "Ottomanism: one citizenship under one Ottoman identity", "tr": "Osmanlıcılık: tek Osmanlı kimliği altında ortak yurttaşlık"},
+"week": 6,
+"threads": ["equal", "nation", "consult"],
+"importance": 3,
+"summary": {"en": "Ottomanism was the project of a shared citizenship for all subjects, whatever their religion. It was not an official policy before 1876. Until then the state used separate, ad hoc measures: the 1856 Edict, the 1869 Nationality Law and the community constitutions of 1862-64.", "tr": "Osmanlıcılık, dinleri ne olursa olsun tüm tebaa için ortak bir yurttaşlık kurma projesiydi. 1876'ya kadar resmi bir politika değildi. O zamana dek devlet günü kurtaran, dağınık adımlar attı: 1856 Fermanı, 1869 Tâbiiyet Kanunu ve 1862-64 cemaat nizamnameleri."},
+"why": {"en": "Ottomanism was born from pressure, not from a plan. After the Greek revolt and the Crimean War the Great Powers used the Christians' rights as a reason to interfere. The state answered with equality on paper, to keep the empire together and keep Europe out. But equality stayed unfinished. Non-Muslims paid an exemption fee instead of serving in the army, courts were unequal, and there was no representation. This is why Young Ottomans such as Namık Kemal attacked the policy: for them real equality needed a parliament, not a favour from the Porte. Ottomanism became a constitutional promise only in 1876 (Article 8), exactly when the empire was losing control of the Balkans.", "tr": "Osmanlıcılık bir plandan değil, baskıdan doğdu. Yunan isyanı ve Kırım Savaşı'ndan sonra Büyük Güçler Hıristiyanların haklarını müdahale gerekçesi yaptı. Devlet, imparatorluğu bir arada tutmak ve Avrupa'yı uzak tutmak için kâğıt üzerinde eşitlikle karşılık verdi. Ama eşitlik yarım kaldı. Gayrimüslimler askerlik yerine bedel ödedi, mahkemeler eşit değildi, temsil yoktu. Namık Kemal gibi Yeni Osmanlılar bu yüzden politikayı eleştirdi: onlara göre gerçek eşitlik Bâb-ı Âli'nin lütfuyla değil, meclisle olurdu. Osmanlıcılık ancak 1876'da (madde 8) anayasal bir vaat oldu; yani imparatorluk Balkanlar'daki denetimini kaybederken."},
+"consequence": {"en": "Ottomanism did not stop nationalism. It gave Muslims and non-Muslims the language of citizenship, and later movements such as the CUP reused it.", "tr": "Osmanlıcılık milliyetçiliği durdurmadı. Müslüman ve gayrimüslimlere yurttaşlık dilini verdi; İttihat ve Terakki gibi sonraki hareketler bu dili yeniden kullandı."},
+"caused_by": ["1839-gulhane", "1856-islahat-edict"],
+"led_to": ["1869-nationality-law", "1876-first-constitution"],
+"link_notes": {
+"1839-gulhane": {"en": "Gülhane promised equal justice for all subjects, the first step.", "tr": "Gülhane tüm tebaaya eşit adalet vaat etti, ilk adım buydu."},
+"1856-islahat-edict": {"en": "The 1856 Edict made equality an international matter.", "tr": "1856 Fermanı eşitliği uluslararası bir konu yaptı."},
+"1869-nationality-law": {"en": "The law defined who counts as an Ottoman subject.", "tr": "Kanun, kimin Osmanlı tebaası sayılacağını tanımladı."},
+"1876-first-constitution": {"en": "The Constitution turned 'all are Ottomans' into a legal rule.", "tr": "Anayasa 'hepsi Osmanlıdır' ilkesini hukuki kural yaptı."}
+},
+"terms": [
+{"term": "Müsâvât", "en": "equality (in law? in wealth? in status?)", "tr": "eşitlik (hukukta mı, servette mi, statüde mi?)"},
+{"term": "Rights vs privileges", "en": "equal rights for individuals, or special group privileges", "tr": "bireyler için eşit haklar mı, gruplara özel imtiyazlar mı"}
+],
+"people": ["Namık Kemal", "Âli Paşa", "Fuad Paşa"],
+"exam_angle": {"en": "Explain why Ottomanism was a reaction to Great Power pressure, and why it failed to satisfy both Muslims and non-Muslims.", "tr": "Osmanlıcılığın neden Büyük Güç baskısına bir tepki olduğunu ve neden Müslümanları da gayrimüslimleri de tatmin etmediğini açıklayın."},
+"image_query": "Ottoman Empire subjects 1860s Muslims Christians illustration",
+"sources": ["slides: 5.1 Political Opposition", "reading: Namık Kemal, The Question of Equality", "general"]
+},
+{
+"id": "1863-community-constitutions",
+"year": 1863,
+"end": null,
+"date_label": {"en": "1862-1864", "tr": "1862-1864"},
+"title": {"en": "Community constitutions of the non-Muslim millets", "tr": "Gayrimüslim cemaatlerin nizamnameleri"},
+"week": 6,
+"threads": ["equal", "society"],
+"importance": 2,
+"summary": {"en": "Between 1862 and 1864 the Greek Orthodox, Armenian and Jewish communities received written regulations. These gave elected councils, with lay members, a role in running community affairs, schools and charities.", "tr": "1862-1864 arasında Rum Ortodoks, Ermeni ve Yahudi cemaatleri yazılı nizamnamelere kavuştu. Bu metinler, cemaat işlerinin, okulların ve hayır kurumlarının yönetiminde seçilmiş, din adamı olmayan üyelerin de bulunduğu meclislere rol verdi."},
+"why": {"en": "After 1856 the state promised equality, but it also had to answer the Great Powers, who watched over the Christians. Written community rules let the Porte show reform while keeping control of the communities through a clear legal frame. Inside the communities, rising merchant and professional groups wanted a say against the clergy. So the nizamnames helped both sides. For the exam, note the tension: the state treated people as members of communities, while Ottomanism spoke of individual citizens. Namık Kemal later complained that Christians had several protectors (councils, patriarchates, embassies) while Muslims had none.", "tr": "1856'dan sonra devlet eşitlik vaat etti, ama Hıristiyanları gözeten Büyük Güçlere de cevap vermek zorundaydı. Yazılı cemaat kuralları, Bâb-ı Âli'ye açık bir hukuki çerçeve içinde cemaatleri denetimde tutarken reform gösterme imkânı verdi. Cemaatlerin içinde ise yükselen tüccar ve meslek grupları din adamlarına karşı söz hakkı istiyordu. Nizamnameler iki tarafa da yaradı. Sınav için gerilimi not edin: devlet insanlara cemaat üyesi olarak bakıyordu, Osmanlıcılık ise bireysel yurttaştan söz ediyordu. Namık Kemal sonradan Hıristiyanların birden çok koruyucusu (meclisler, patrikhaneler, elçilikler), Müslümanların ise hiçbirinin olmadığından yakındı."},
+"consequence": {"en": "Communities became better organised and more self-confident. This helped later national movements, while the empire's equality project stayed community-based.", "tr": "Cemaatler daha örgütlü ve özgüvenli hale geldi. Bu, sonraki milli hareketlere yaradı; imparatorluğun eşitlik projesi ise cemaat temelli kaldı."},
+"caused_by": ["1856-islahat-edict"],
+"led_to": ["concept-ottomanism", "1869-education-regulation"],
+"link_notes": {
+"1856-islahat-edict": {"en": "The Edict ordered reform of the communities' internal rules.", "tr": "Ferman cemaatlerin iç düzeninin yenilenmesini öngördü."},
+"concept-ottomanism": {"en": "Community rules sit awkwardly with the idea of equal individual citizens.", "tr": "Cemaat kuralları, eşit bireysel yurttaş fikriyle tam bağdaşmaz."},
+"1869-education-regulation": {"en": "Community schools were later brought under state curriculum control.", "tr": "Cemaat okulları sonradan devletin müfredat denetimine alındı."}
+},
+"terms": [
+{"term": "Nizamname", "en": "written regulation", "tr": "yazılı düzenleme"},
+{"term": "Millet", "en": "religious community with its own leaders", "tr": "kendi önderleri olan dini cemaat"}
+],
+"people": [],
+"exam_angle": {"en": "Discuss how community constitutions both supported and weakened the idea of equal Ottoman citizenship.", "tr": "Cemaat nizamnamelerinin eşit Osmanlı yurttaşlığı fikrini nasıl hem desteklediğini hem zayıflattığını tartışın."},
+"image_query": "Armenian National Constitution 1863 Ottoman",
+"sources": ["slides: 5.1 Political Opposition (community constitutions 1862, 1863, 1864)", "general"]
+},
+{
+"id": "1865-young-ottomans",
+"year": 1865,
+"end": 1876,
+"date_label": {"en": "1865-1876", "tr": "1865-1876"},
+"title": {"en": "The Young Ottomans", "tr": "Yeni Osmanlılar"},
+"week": 6,
+"threads": ["consult", "equal", "faith"],
+"importance": 3,
+"summary": {"en": "In 1865 a group of writers and officials, including Namık Kemal, Ziya Bey and Ali Suavi, began to demand limits on the power of the Porte and a form of constitutional, consultative government. They worked through newspapers such as Tasvir-i Efkar, and from 1867 from exile in Europe.", "tr": "1865'te Namık Kemal, Ziya Bey ve Ali Suavi gibi yazar ve memurlardan oluşan bir grup, Bâb-ı Âli'nin gücünün sınırlanmasını ve meşruti, danışmaya dayalı bir yönetimi talep etmeye başladı. Önce Tasvir-i Efkâr gibi gazetelerde, 1867'den sonra Avrupa'daki sürgünden yazdılar."},
+"why": {"en": "Why did opposition come now, and from this group? Tanzimat had trained a new class: educated men who read, translated and wrote newspapers. They knew law, and often religion, as well as the old officials did. They saw that Tanzimat power sat with a few ministers, Âli and Fuad Pasha, who ruled by decree, borrowed from Europe and gave in to the Powers. The Young Ottomans were not enemies of reform. They said it was reform without accountability. Their answer was consultation (meşveret), which they found in Islam as well as in Europe. This is the key shift: before, reform came from above; now the demand came from below. Do not confuse them with the Young Turks of 1890-1908.", "tr": "Muhalefet neden şimdi ve bu gruptan geldi? Tanzimat yeni bir sınıf yetiştirmişti: okuyan, çeviri yapan, gazete çıkaran eğitimli insanlar. Hukuku, çoğu zaman dini de eski görevliler kadar iyi biliyorlardı. Tanzimat'ın gücünün fermanla yöneten, Avrupa'dan borçlanan ve Güçlere ödün veren birkaç nazırda, Âli ve Fuad Paşa'da toplandığını gördüler. Yeni Osmanlılar reform karşıtı değildi; onlara göre sorun hesap verilmeyen reformdu. Çözümleri, hem İslam'da hem Avrupa'da bulduklarını söyledikleri meşvereti (danışma) getirmekti. Anahtar değişim şu: önceden reform yukarıdan geliyordu, şimdi talep aşağıdan geldi. 1890-1908 Jön Türkleri ile karıştırmayın."},
+"consequence": {"en": "Their ideas of liberty, responsibility and consultation fed the 1876 Constitution. Some leaders were exiled, and the group lost momentum after 1876.", "tr": "Özgürlük, sorumluluk ve danışma fikirleri 1876 Anayasası'nı besledi. Önderlerin bir kısmı sürgün edildi ve grup 1876'dan sonra ivmesini yitirdi."},
+"caused_by": ["1839-gulhane", "1856-islahat-edict", "1864-vilayet-law"],
+"led_to": ["1867-mustafa-fazil-letter", "1868-mesele-i-musavat", "1876-first-constitution", "1908-young-turk-revolution"],
+"link_notes": {
+"1839-gulhane": {"en": "They claimed the Tanzimat promise, but wanted it guaranteed.", "tr": "Tanzimat vaadini sahiplendiler ama güvence altına alınmasını istediler."},
+"1856-islahat-edict": {"en": "They said the 1856 equality was a tool for Europe, not real rights.", "tr": "1856 eşitliğinin gerçek hak değil Avrupa'ya yönelik bir araç olduğunu savundular."},
+"1864-vilayet-law": {"en": "They were the educated class Tanzimat created, but saw power still centred in the Porte.", "tr": "Tanzimat'ın yarattığı eğitimli sınıftılar, ama gücün hâlâ Bâb-ı Âli'de toplandığını gördüler."},
+"1867-mustafa-fazil-letter": {"en": "The Prince's letter gave them a patron and a first manifesto.", "tr": "Prensin mektubu onlara bir hami ve ilk manifesto sağladı."},
+"1868-mesele-i-musavat": {"en": "Kemal's article on equality is their key text.", "tr": "Kemal'in eşitlik yazısı grubun anahtar metnidir."},
+"1876-first-constitution": {"en": "Their programme became the Constitution.", "tr": "Programları Anayasa'ya dönüştü."},
+"1908-young-turk-revolution": {"en": "Later opposition reused their language of liberty and constitution.", "tr": "Sonraki muhalefet özgürlük ve anayasa dilini yeniden kullandı."}
+},
+"terms": [
+{"term": "Yeni Osmanlılar", "en": "Young Ottomans (Jeune Turquie)", "tr": "Genç Osmanlılar"},
+{"term": "Usul-i meşveret", "en": "the method of consultation", "tr": "danışma yöntemi"},
+{"term": "Hürriyet", "en": "liberty, and the name of their paper (1868-70)", "tr": "özgürlük ve gazetelerinin adı (1868-70)"}
+],
+"people": ["Namık Kemal", "Ziya Paşa", "Ali Suavi", "Teodor Kasap", "Mustafa Fazıl Paşa"],
+"exam_angle": {"en": "Who were the Young Ottomans, what did they criticise, and why do historians call their demand a shift from top-down to bottom-up reform?", "tr": "Yeni Osmanlılar kimdi, neyi eleştirdi ve tarihçiler talebi neden yukarıdan aşağıya reformdan aşağıdan yukarıya reforma geçiş sayar?"},
+"image_query": "Namık Kemal portrait",
+"sources": ["transcript 2024.12.05", "slides: 5.1 Political Opposition"]
+},
+{
+"id": "1867-mustafa-fazil-letter",
+"year": 1867,
+"end": null,
+"date_label": {"en": "1867", "tr": "1867"},
+"title": {"en": "Mustafa Fazıl Pasha's letter and the exile of the Young Ottomans", "tr": "Mustafa Fazıl Paşa'nın mektubu ve Yeni Osmanlıların sürgünü"},
+"week": 6,
+"threads": ["consult", "center"],
+"importance": 2,
+"summary": {"en": "In 1867 Prince Mustafa Fazıl Pasha, from the Egyptian ruling house, wrote an open letter to Sultan Abdülaziz asking for liberal reforms and attacking the rule of Âli and Fuad Pasha. Kemal, Ziya and Suavi then went to Europe, where they published Muhbir and Hürriyet.", "tr": "1867'de Mısır hanedanından Prens Mustafa Fazıl Paşa, Sultan Abdülaziz'e liberal reformlar isteyen ve Âli ile Fuad Paşa yönetimini eleştiren açık bir mektup yazdı. Namık Kemal, Ziya ve Suavi Avrupa'ya gitti; orada Muhbir ve Hürriyet'i çıkardılar."},
+"why": {"en": "The Young Ottomans could not publish freely in Istanbul. A rich prince outside the empire gave them money, a safe base and prestige. Egypt's ruling family also had its own reasons: Mustafa Fazıl had lost the claim to the Egyptian governorship, and he wanted to weaken the Porte's ministers. Note the mix of motives. Slides say the group went to Europe 'instead of exile': the government tried to remove them, and Europe became the place where free Ottoman writing was possible. Printing abroad also let them reach European public opinion, which mattered after Mustafa Reşid Pasha's lesson that Europe's press shapes its governments.", "tr": "Yeni Osmanlılar İstanbul'da özgürce yayın yapamıyordu. İmparatorluk dışındaki zengin bir prens onlara para, güvenli bir üs ve itibar sağladı. Mısır hanedanının da kendi nedenleri vardı: Mustafa Fazıl Mısır valiliği hakkını yitirmişti ve Bâb-ı Âli'nin nazırlarını zayıflatmak istiyordu. Motiflerin karışık olduğunu not edin. Slaytlara göre grup 'sürgün yerine' Avrupa'ya gitti: hükümet onları uzaklaştırmak istedi, Avrupa ise özgür Osmanlı yazısının mümkün olduğu yer oldu. Yurtdışında basmak ayrıca Avrupa kamuoyuna ulaşmayı sağladı; Mustafa Reşid Paşa'nın dersi buydu: Avrupa basını hükümetlerini şekillendirir."},
+"consequence": {"en": "The exile press (Muhbir 1867-68, Hürriyet 1868-70) gave the movement its programme. The Porte later pardoned some members.", "tr": "Sürgün basını (Muhbir 1867-68, Hürriyet 1868-70) harekete programını verdi. Bâb-ı Âli sonradan bazı üyeleri affetti."},
+"caused_by": ["1865-young-ottomans"],
+"led_to": ["1868-mesele-i-musavat"],
+"link_notes": {
+"1865-young-ottomans": {"en": "The letter built on the group formed in 1865.", "tr": "Mektup 1865'te kurulan gruba dayandı."},
+"1868-mesele-i-musavat": {"en": "Kemal wrote his equality article in the exile paper Hürriyet.", "tr": "Kemal eşitlik yazısını sürgün gazetesi Hürriyet'te yazdı."}
+},
+"terms": [
+{"term": "Muhbir", "en": "Young Ottoman newspaper, 1866-68", "tr": "Yeni Osmanlı gazetesi, 1866-68"},
+{"term": "Hürriyet", "en": "paper published in London, 1868-70", "tr": "Londra'da çıkan gazete, 1868-70"}
+],
+"people": ["Mustafa Fazıl Paşa", "Namık Kemal", "Ziya Paşa", "Ali Suavi", "Abdülaziz"],
+"exam_angle": {"en": "Why did the opposition move abroad, and what did exile change about how it argued?", "tr": "Muhalefet neden yurtdışına taşındı ve sürgün muhalefetin argümanlarını nasıl değiştirdi?"},
+"image_query": "Mustafa Fazıl Pasha prince Egypt",
+"sources": ["slides: 5.1 Political Opposition", "transcript 2024.12.05"]
+},
+{
+"id": "1868-mesele-i-musavat",
+"year": 1868,
+"end": null,
+"date_label": {"en": "5 October 1868", "tr": "5 Ekim 1868"},
+"title": {"en": "Namık Kemal, 'The Question of Equality' (Mesele-i Müsavat)", "tr": "Namık Kemal, 'Mesele-i Müsavat' (Eşitlik Meselesi)"},
+"week": 6,
+"threads": ["equal", "consult", "faith"],
+"importance": 3,
+"summary": {"en": "In Hürriyet no. 15 Namık Kemal answered a French article by the Duke of Valmy about the Edict of 1856. He agreed that a parliament and one legal code were needed. But he rejected the idea that Muslims were privileged, and he said the Porte's equality policy was a show for Europe.", "tr": "Namık Kemal, Hürriyet'in 15. sayısında Valmy Dükü'nün 1856 Fermanı üzerine yazdığı Fransızca yazıya cevap verdi. Meclis ve tek bir hukuk kanununa ihtiyaç olduğu konusunda hemfikirdi. Ancak Müslümanların ayrıcalıklı olduğu fikrini reddetti ve Bâb-ı Âli'nin eşitlik politikasının Avrupa'ya yönelik bir gösteri olduğunu söyledi."},
+"why": {"en": "This text rewards close reading. Kemal separates two meanings of equality: equality before the law, which Sharia and Gülhane already gave, and equality in honour and status, which is impossible anywhere. He accepts the first and ridicules the second. He also separates individual equality from community equality: appointing Christian ministers is a ruler's choice, not a right. His real point is political rights, meaning the right to oversee government, which nobody has. So he links equality to a parliament. He also argues that the Powers' guarantees gave Christians three protectors (councils, patriarchates, embassies) while Muslims bore conscription and had no protector. Do not read him as simply anti-Christian; he asks for equality of rights for all, guaranteed by representation.", "tr": "Bu metin dikkatli okumayı ödüllendirir. Kemal eşitliğin iki anlamını ayırır: Şeriat ve Gülhane'nin zaten verdiği kanun önünde eşitlik ile hiçbir yerde mümkün olmayan şeref ve statüde eşitlik. Birincisini kabul eder, ikincisiyle alay eder. Bireysel eşitlik ile cemaat eşitliğini de ayırır: Hıristiyan nazır atamak hükümdarın tercihidir, hak değildir. Asıl vurgusu siyasi haklardır; yani hükümeti denetleme hakkı, ki bu kimsede yoktur. Böylece eşitliği meclisle bağlar. Ayrıca Güçlerin garantilerinin Hıristiyanlara üç koruyucu (cemaat meclisleri, patrikhaneler, elçilikler) verdiğini, Müslümanların ise askerlik yükünü taşıyıp koruyucusuz kaldığını savunur. Onu basitçe Hıristiyan karşıtı okumayın; temsille güvence altına alınmış, herkes için hak eşitliği ister."},
+"consequence": {"en": "The essay set the Young Ottoman line on equality: legal equality yes, European-imposed privileges no. It tied equality to representation, an idea that returned in 1876.", "tr": "Yazı, Yeni Osmanlıların eşitlik çizgisini belirledi: hukuki eşitlik evet, Avrupa'nın dayattığı imtiyazlar hayır. Eşitliği temsile bağladı; bu fikir 1876'da geri geldi."},
+"caused_by": ["1856-islahat-edict", "1839-gulhane", "1867-mustafa-fazil-letter"],
+"led_to": ["concept-ottomanism", "concept-meshveret"],
+"link_notes": {
+"1856-islahat-edict": {"en": "Kemal says the Edict was written for the Powers and gave non-Muslims special guarantors.", "tr": "Kemal'e göre Ferman Güçler için yazıldı ve gayrimüslimlere özel koruyucular verdi."},
+"1839-gulhane": {"en": "He points out Gülhane only promised equal justice in court.", "tr": "Gülhane'nin yalnızca mahkemede eşit adalet vaat ettiğini belirtir."},
+"1867-mustafa-fazil-letter": {"en": "The article appeared in the exile paper Hürriyet.", "tr": "Yazı sürgün gazetesi Hürriyet'te çıktı."},
+"concept-ottomanism": {"en": "It is the central critique of Ottomanism as the Porte practised it.", "tr": "Bâb-ı Âli'nin uyguladığı haliyle Osmanlıcılığın temel eleştirisidir."},
+"concept-meshveret": {"en": "Kemal says real equality needs a people's parliament.", "tr": "Kemal'e göre gerçek eşitlik halk meclisini gerektirir."}
+},
+"terms": [
+{"term": "Hukuk-ı siyasiyye", "en": "political rights: the right to oversee government", "tr": "siyasi haklar: hükümeti denetleme hakkı"},
+{"term": "Duke of Valmy", "en": "French writer whose article Kemal answers", "tr": "Kemal'in cevap verdiği Fransız yazar"}
+],
+"people": ["Namık Kemal", "Duke of Valmy", "Âli Paşa"],
+"exam_angle": {"en": "In Mesele-i Müsavat, what kinds of equality does Kemal accept and reject, and why does he link equality to political rights?", "tr": "Mesele-i Müsavat'ta Kemal hangi eşitlik türlerini kabul eder, hangilerini reddeder ve eşitliği neden siyasi haklarla bağlar?"},
+"image_query": "Hürriyet newspaper London 1868 Young Ottomans",
+"sources": ["reading: Namık Kemal, The Question of Equality (Hürriyet no. 15, 1868)", "slides: 5.1 Political Opposition (Equality: in what?)"]
+},
+{
+"id": "1869-nationality-law",
+"year": 1869,
+"end": null,
+"date_label": {"en": "1869", "tr": "1869"},
+"title": {"en": "Nationality Law (Tâbiiyet-i Osmaniye Kanunu)", "tr": "Osmanlı Tâbiiyet Kanunu"},
+"week": 6,
+"threads": ["equal", "center", "nation"],
+"importance": 3,
+"summary": {"en": "The 1869 law defined who is an Ottoman subject, regardless of religion. It made subjecthood a legal status of the state, with rules for foreigners and for those who changed nationality.", "tr": "1869 kanunu, kimin Osmanlı tebaası olduğunu din ayrımı yapmadan tanımladı. Tebaalığı devletin hukuki bir statüsü haline getirdi ve yabancılar ile tabiiyet değiştirenler için kurallar koydu."},
+"why": {"en": "Before this, people were counted by religious community. Capitulations and foreign protection (berats) let many Ottoman Christians and Jews become 'protected persons' of other states and escape Ottoman courts and taxes. The state also feared losing control over its own population as Europeans bought property after 1858. A clear legal category of Ottoman subject let the state say who was inside and who was outside. This is Ottomanism in legal form: identity by state membership, not by religion. The lecturer notes that real questions stayed open, such as the status of a child born to foreign parents or how long a person must live in the empire.", "tr": "Bundan önce insanlar dini cemaate göre sayılıyordu. Kapitülasyonlar ve yabancı himaye (berat) sistemi birçok Osmanlı Hıristiyanının ve Yahudisinin başka devletlerin 'korumalısı' olmasına, Osmanlı mahkemelerinden ve vergilerden kaçmasına imkân veriyordu. Devlet, Avrupalıların 1858'den sonra mülk edinmesiyle kendi nüfusu üzerindeki denetimi yitirmekten de çekiniyordu. Net bir Osmanlı tebaası kategorisi, devletin kimin içeride kimin dışarıda olduğunu söylemesini sağladı. Bu, hukuki biçimde Osmanlıcılıktır: kimlik dine değil devlet üyeliğine dayanır. Ders anlatıcısı, yabancı ebeveynden doğan çocuğun durumu veya kişinin imparatorlukta ne kadar yaşaması gerektiği gibi gerçek sorunların açık kaldığını belirtir."},
+"consequence": {"en": "It created a common legal identity for subjects. It was later repeated in Article 8 of the 1876 Constitution.", "tr": "Tebaa için ortak bir hukuki kimlik yarattı. 1876 Anayasası'nın 8. maddesinde yinelendi."},
+"caused_by": ["1856-islahat-edict", "1858-land-code"],
+"led_to": ["1876-first-constitution", "concept-ottomanism"],
+"link_notes": {
+"1856-islahat-edict": {"en": "The Edict promised equality, so the state needed to define who was equal.", "tr": "Ferman eşitlik vaat edince devletin kimin eşit olduğunu tanımlaması gerekti."},
+"1858-land-code": {"en": "Foreign property rights made the question of who is a subject urgent.", "tr": "Yabancıların mülk hakkı, kimin tebaa olduğu sorusunu acil kıldı."},
+"1876-first-constitution": {"en": "Article 8 of the Constitution repeats the principle that all subjects are called Ottomans.", "tr": "Anayasa'nın 8. maddesi tüm tebaanın Osmanlı sayıldığı ilkesini tekrarlar."},
+"concept-ottomanism": {"en": "It is the clearest legal piece of Ottomanism before 1876.", "tr": "1876 öncesi Osmanlıcılığın en açık hukuki parçasıdır."}
+},
+"terms": [
+{"term": "Tâbiiyet", "en": "subjecthood, nationality", "tr": "tebaalık, uyrukluk"},
+{"term": "Berat", "en": "document giving foreign protection and trade privileges", "tr": "yabancı himaye ve ticari ayrıcalık veren belge"}
+],
+"people": ["Âli Paşa"],
+"exam_angle": {"en": "Why did the Ottoman state need a legal definition of its subjects in 1869?", "tr": "Osmanlı devleti 1869'da tebaasını neden hukuken tanımlama ihtiyacı duydu?"},
+"image_query": "Ottoman nationality law 1869 Tabiiyet",
+"sources": ["slides: 5.1 Political Opposition", "transcript 2024.12.10", "general"]
+},
+{
+"id": "concept-meshveret",
+"year": 1865,
+"end": 1876,
+"date_label": {"en": "1865-1876", "tr": "1865-1876"},
+"title": {"en": "Consultation (usul-i meşveret) and the new political vocabulary", "tr": "Meşveret usulü ve yeni siyasi kavramlar"},
+"week": 7,
+"threads": ["consult", "faith"],
+"importance": 3,
+"summary": {"en": "Meşveret, consultation, was the Young Ottomans' answer to one-man rule. They linked it to Quranic and prophetic sayings and to European parliaments. Around it they built a vocabulary: liberty, responsibility, motherland, justice, progress.", "tr": "Meşveret (danışma), Yeni Osmanlıların tek kişi yönetimine cevabıydı. Bunu Kur'an ve hadis kaynaklı ifadelere ve Avrupa meclislerine bağladılar. Etrafında bir kavram dağarcığı kurdular: özgürlük, sorumluluk, vatan, adalet, ilerleme."},
+"why": {"en": "Why argue from religion? Because in Ottoman politics only religious argument gave legitimacy. A demand for a parliament that sounded like Europe could be dismissed as imitation. A demand for meşveret, backed by the Quran verse 'consult them in the matter', could not. This is the hidden inference: the Young Ottomans used the same tool as the Tanzimat statesmen (religious framing), but against them. The slides list pairs: hürriyet and 'God created you free', mes'uliyet and 'each of you is a shepherd and responsible for his flock', vatan and 'love of the homeland is part of faith', adalet and 'God commands justice'. They also looked to the future (istikbal) and progress (terakki), rejecting Ibn Khaldun's cycle of rise and fall.", "tr": "Neden dinden yola çıkıldı? Çünkü Osmanlı siyasetinde meşruiyeti ancak dini argüman verirdi. Avrupa'yı andıran bir meclis talebi taklit diye geçiştirilebilirdi. 'İşte onlarla müşavere et' ayetine dayanan meşveret talebi geçiştirilemezdi. Gizli çıkarım şu: Yeni Osmanlılar, Tanzimat devlet adamlarıyla aynı aracı (dini çerçeve) kullandı, ama onlara karşı. Slaytlar eşleşmeleri verir: hürriyet ve 'Allah seni hür yarattı', mes'uliyet ve 'hepiniz çobansınız, sürünüzden sorumlusunuz', vatan ve 'vatan sevgisi imandandır', adalet ve 'Allah adaleti emreder'. Ayrıca geleceğe (istikbal) ve ilerlemeye (terakki) baktılar, İbn Haldun'un yükseliş-çöküş döngüsünü reddettiler."},
+"consequence": {"en": "Meşveret gave the opposition a legitimate religious-political language. It led to the elected parliament of 1877.", "tr": "Meşveret muhalefete meşru bir dini-siyasi dil verdi. 1877'deki seçimli meclise yol açtı."},
+"caused_by": ["1865-young-ottomans", "1839-gulhane"],
+"led_to": ["1876-first-constitution", "1877-first-parliament"],
+"link_notes": {
+"1865-young-ottomans": {"en": "Meşveret was the group's main political idea.", "tr": "Meşveret grubun ana siyasi fikriydi."},
+"1839-gulhane": {"en": "Gülhane also used religious language; the opposition turned it against absolute power.", "tr": "Gülhane de dini dil kullandı; muhalefet bunu mutlak güce karşı çevirdi."},
+"1876-first-constitution": {"en": "The Constitution created the two-house body they asked for.", "tr": "Anayasa, istedikleri iki meclisli yapıyı kurdu."},
+"1877-first-parliament": {"en": "The elected assembly was meşveret in practice.", "tr": "Seçimli meclis, uygulamada meşvereti temsil etti."}
+},
+"terms": [
+{"term": "Usul-i meşveret", "en": "method of consultation", "tr": "danışma usulü"},
+{"term": "Mes'uliyet", "en": "responsibility, accountability", "tr": "sorumluluk, hesap verebilirlik"},
+{"term": "Terakki", "en": "progress", "tr": "ilerleme"}
+],
+"people": ["Namık Kemal", "Ziya Paşa", "Ali Suavi"],
+"exam_angle": {"en": "Why did the Young Ottomans present constitutional ideas in the language of Islam, and what did this do for their legitimacy?", "tr": "Yeni Osmanlılar anayasal fikirleri neden İslam diliyle sundu ve bu meşruiyetlerine ne kazandırdı?"},
+"image_query": "Ottoman parliament 1877 opening Dolmabahçe",
+"sources": ["slides: 5.1 Political Opposition (Concepts and Ideas)", "transcript 2024.12.05", "general"]
+},
+{
+"id": "1873-vatan-yahut-silistre",
+"year": 1873,
+"end": null,
+"date_label": {"en": "April 1873", "tr": "Nisan 1873"},
+"title": {"en": "Namık Kemal's play 'Vatan yahut Silistre' and public patriotism", "tr": "Namık Kemal'in 'Vatan yahut Silistre' oyunu ve vatan sevgisi"},
+"week": 7,
+"threads": ["consult", "nation", "society"],
+"importance": 2,
+"summary": {"en": "Kemal's patriotic play about the defence of Silistre in 1854 was staged in Istanbul in 1873 and caused an uproar. The government sent him into exile at Magosa (Famagusta).", "tr": "Kemal'in 1854'teki Silistre savunmasını konu alan vatanseverlik oyunu 1873'te İstanbul'da sahnelenince büyük heyecan yarattı. Hükümet Kemal'i Magosa'ya sürgüne gönderdi."},
+"why": {"en": "The play shows how opinion was formed outside the palace. Theatre, newspapers and coffee houses created a public that could be moved by ideas like vatan (homeland) and hamiyet (patriotic duty). The play's patriotic and liberty theme clashed with a government that feared mass emotion after a decade of Young Ottoman writing. Its fear says more than the play: the state saw a patriotic crowd, not a loyal one, as a danger. Note that 'vatan' for Kemal was Ottoman land, not an ethnic nation.", "tr": "Oyun, kamuoyunun saray dışında nasıl oluştuğunu gösterir. Tiyatro, gazeteler ve kahvehaneler; vatan ve hamiyet gibi fikirlerle harekete geçebilecek bir kamu yarattı. Oyunun vatanseverlik ve hürriyet teması, on yıllık Yeni Osmanlı yazısından sonra kitle duygusundan çekinen hükümetle çatıştı. Hükümetin korkusu oyundan daha çok şey söyler: devlet, itaatkâr olmayan vatansever bir kalabalığı tehlike saydı. Kemal'in 'vatan'ının etnik bir ulus değil, Osmanlı toprağı olduğunu not edin."},
+"consequence": {"en": "Kemal's exile made him a symbol of liberty. He returned after Abdülaziz's fall in 1876 and helped draft the Constitution.", "tr": "Sürgün Kemal'i özgürlük sembolü yaptı. 1876'da Abdülaziz'in düşmesinden sonra döndü ve Anayasa çalışmalarına katıldı."},
+"caused_by": ["1865-young-ottomans", "concept-press-public-opinion"],
+"led_to": ["1876-abdulaziz-deposed"],
+"link_notes": {
+"1865-young-ottomans": {"en": "Kemal was the group's leading writer.", "tr": "Kemal grubun önde gelen yazarıydı."},
+"concept-press-public-opinion": {"en": "The play reached a public the press had created.", "tr": "Oyun, basının yarattığı bir kamuya ulaştı."},
+"1876-abdulaziz-deposed": {"en": "Public mood and opposition leaders helped bring down the Sultan.", "tr": "Kamuoyu ve muhalefet liderleri Sultan'ın düşmesine katkı yaptı."}
+},
+"terms": [
+{"term": "Vatan", "en": "motherland, homeland", "tr": "vatan"},
+{"term": "Hamiyet", "en": "patriotic feeling and duty", "tr": "vatan sevgisi ve görevi"}
+],
+"people": ["Namık Kemal"],
+"exam_angle": {"en": "How did literature and theatre help create a political public in the late Tanzimat?", "tr": "Edebiyat ve tiyatro geç Tanzimat'ta siyasi bir kamunun oluşmasına nasıl yardım etti?"},
+"image_query": "Namık Kemal Vatan yahut Silistre",
+"sources": ["slides: 5.1 (concepts: vatan-hamiyet)", "general"]
+},
+{
+"id": "concept-press-public-opinion",
+"year": 1860,
+"end": 1876,
+"date_label": {"en": "1860-1876", "tr": "1860-1876"},
+"title": {"en": "The press and public opinion (efkâr-ı umumiye)", "tr": "Basın ve kamuoyu (efkâr-ı umumiye)"},
+"week": 11,
+"threads": ["society", "consult"],
+"importance": 3,
+"summary": {"en": "From the 1860s private newspapers such as Tercüman-ı Ahval (1860) and Tasvir-i Efkâr (1862) appeared. They criticised ministers, discussed state affairs and made 'public opinion' a political force. The state answered with censorship and press laws.", "tr": "1860'lardan itibaren Tercüman-ı Ahval (1860) ve Tasvir-i Efkâr (1862) gibi özel gazeteler çıktı. Bakanları eleştirdiler, devlet işlerini tartıştılar ve 'kamuoyunu' siyasi bir güç haline getirdiler. Devlet sansür ve matbuat nizamlarıyla karşılık verdi."},
+"why": {"en": "The inference to make is about cause and reaction. Tanzimat schools produced readers and writers who could judge ministers and even religious scholars on their own terms. Papers made this a public conversation. Satire hurt most: when bureaucrats were mocked, their authority was damaged, and the state's old tool of silence no longer worked. Fixing the failures would be expensive; banning the paper is cheap. That is why press laws and exile came together with press growth. The press also made Ottoman ideas travel: Mustafa Reşid Pasha had earlier learned that influencing the foreign press shapes governments. Note: Şinasi is a press pioneer but he is not a Young Ottoman.", "tr": "Burada çıkarım neden-sonuç üzerinedir. Tanzimat okulları, nazırları hatta ulemayı kendi ölçütleriyle yargılayabilen okur-yazarlar yetiştirdi. Gazeteler bunu kamusal bir sohbete çevirdi. En çok hiciv acıttı: bürokratlarla alay edilince otoriteleri zedelendi ve devletin eski sessizlik aracı işlemez oldu. Hataları düzeltmek pahalıdır, gazeteyi yasaklamak ucuzdur. Bu yüzden basın büyümesiyle birlikte matbuat nizamları ve sürgün geldi. Basın Osmanlı fikirlerini de dolaştırdı: Mustafa Reşid Paşa daha önce yabancı basını etkilemenin hükümetleri şekillendirdiğini öğrenmişti. Not: Şinasi basının öncüsüdür ama Yeni Osmanlı değildir."},
+"consequence": {"en": "A political public emerged. This public stood behind the 1876 Constitution, and later Abdülhamid II answered it with strict censorship.", "tr": "Siyasi bir kamu ortaya çıktı. Bu kamu 1876 Anayasası'nın arkasında durdu; sonra II. Abdülhamid sıkı sansürle cevap verdi."},
+"caused_by": ["1869-education-regulation", "1856-islahat-edict"],
+"led_to": ["1865-young-ottomans", "1870-diyojen-kasap", "1876-first-constitution"],
+"link_notes": {
+"1869-education-regulation": {"en": "State schooling produced the readers who bought the papers.", "tr": "Devlet okulları gazeteleri alan okurları yetiştirdi."},
+"1856-islahat-edict": {"en": "The reform era opened room for private publishing.", "tr": "Reform dönemi özel yayıncılığa alan açtı."},
+"1865-young-ottomans": {"en": "Kemal took over Tasvir-i Efkâr in 1865.", "tr": "Kemal 1865'te Tasvir-i Efkâr'ı devraldı."},
+"1870-diyojen-kasap": {"en": "Satirical papers were the sharpest part of the new press.", "tr": "Hiciv gazeteleri yeni basının en keskin parçasıydı."},
+"1876-first-constitution": {"en": "The press helped to make the Constitution a public demand.", "tr": "Basın, Anayasa'yı kamusal bir talep haline getirdi."}
+},
+"terms": [
+{"term": "Efkâr-ı umumiye", "en": "public opinion", "tr": "kamuoyu"},
+{"term": "Tasvir-i Efkâr", "en": "newspaper (1862-), led by Kemal from 1865", "tr": "gazete (1862-), 1865'ten itibaren Kemal'in yönetiminde"}
+],
+"people": ["İbrahim Şinasi", "Namık Kemal", "Teodor Kasap"],
+"exam_angle": {"en": "How did schooling, the press and public opinion together weaken the Tanzimat bureaucracy's monopoly on politics?", "tr": "Eğitim, basın ve kamuoyu birlikte Tanzimat bürokrasisinin siyaset üzerindeki tekelini nasıl zayıflattı?"},
+"image_query": "Tasvir-i Efkar newspaper 1862 Şinasi",
+"sources": ["transcript 2024.11.26", "transcript 2024.11.28", "slides: 5.1 Political Opposition"]
+},
+{
+"id": "1870-diyojen-kasap",
+"year": 1870,
+"end": null,
+"date_label": {"en": "1870", "tr": "1870"},
+"title": {"en": "Theodor Kasap and the satirical press (Diyojen)", "tr": "Teodor Kasap ve hiciv basını (Diyojen)"},
+"week": 11,
+"threads": ["society", "equal", "consult"],
+"importance": 2,
+"summary": {"en": "Teodor Kasap (1835-1897), a Karamanlı Greek, was a journalist, playwright and translator. He published the satirical paper Diyojen (1870) and later Hayal and İstikbal, the last one supporting the constitutional movement of 1876.", "tr": "Karamanlı Rum Teodor Kasap (1835-1897) gazeteci, oyun yazarı ve çevirmendi. Hiciv gazetesi Diyojen'i (1870), sonra Hayal ve İstikbal'i çıkardı; İstikbal 1876 meşrutiyet hareketini destekledi."},
+"why": {"en": "Kasap shows that opposition was not only Muslim. A Greek-speaking Ottoman Christian wrote Turkish satire against the same ministers as the Muslim Young Ottomans. For the course, he makes two points. First, the Ottomanist hope of a shared political space was real: Kasap served the constitutional cause. Second, satire told the public what ministers did wrong: bad streets, careless city services, vain officials. It was unwelcome because it was accurate and funny. The state response was bans and prison. Kasap's work also matters for the week 11 primary source on the 'orderly Ottoman man', where humour targets the new manners and fashions.", "tr": "Kasap muhalefetin yalnızca Müslümanlardan oluşmadığını gösterir. Rumca konuşan bir Osmanlı Hıristiyanı, Müslüman Yeni Osmanlılarla aynı nazırlara karşı Türkçe hiciv yazdı. Ders için iki noktayı vurgular. Birincisi, ortak siyasi alan umudu gerçekti: Kasap meşrutiyet davasına hizmet etti. İkincisi, hiciv halka nazırların yanlışlarını anlattı: kötü sokaklar, özensiz şehir hizmetleri, kibirli memurlar. Doğru ve komik olduğu için hoş karşılanmadı. Devletin cevabı yasak ve hapis oldu. Kasap, mizahın yeni görgü ve modaları hedef aldığı 11. hafta birincil kaynağı ('düzenli Osmanlı adamı') için de önemlidir."},
+"consequence": {"en": "The satirical press normalised public criticism of the state and helped to build support for 1876.", "tr": "Hiciv basını devlet eleştirisini olağanlaştırdı ve 1876 için destek oluşturdu."},
+"caused_by": ["concept-press-public-opinion"],
+"led_to": ["1876-first-constitution"],
+"link_notes": {
+"concept-press-public-opinion": {"en": "Satire grew out of the new private press.", "tr": "Hiciv, yeni özel basından doğdu."},
+"1876-first-constitution": {"en": "İstikbal supported the constitutional movement.", "tr": "İstikbal meşrutiyet hareketini destekledi."}
+},
+"terms": [
+{"term": "Karamanlı", "en": "Turkish-speaking Orthodox Christian (here, Kasap wrote Turkish in Greek letters and Turkish)", "tr": "Türkçe konuşan Ortodoks Hıristiyan"},
+{"term": "Diyojen", "en": "satirical paper, 1870", "tr": "hiciv gazetesi, 1870"}
+],
+"people": ["Teodor Kasap"],
+"exam_angle": {"en": "What does Teodor Kasap show about the limits and the promise of Ottomanism?", "tr": "Teodor Kasap Osmanlıcılığın sınırları ve vaadi hakkında ne gösterir?"},
+"image_query": "Teodor Kasap Diyojen",
+"sources": ["slides: 5.1 (Teodor Kasap, Karamanlı Greek journalist)", "slides: 5.2 (Istikbal)", "transcript 2024.11.26"]
+},
+{
+"id": "1824-compulsory-education",
+"year": 1824,
+"end": 1838,
+"date_label": {"en": "1824 and 1838", "tr": "1824 ve 1838"},
+"title": {"en": "Education becomes a duty of the state", "tr": "Eğitim devletin görevi oluyor"},
+"week": 11,
+"threads": ["society", "center"],
+"importance": 2,
+"summary": {"en": "In 1824 Mahmud II ordered children to attend primary school. In 1838 the order was repeated and the first state secondary schools (rüşdiye) opened. Education moved from the madrasa and the community to the state.", "tr": "1824'te II. Mahmud çocukların ilkokula gitmesini emretti. 1838'de emir tekrarlandı ve ilk devlet ortaokulları (rüşdiye) açıldı. Eğitim medrese ve cemaat elinden devlete geçmeye başladı."},
+"why": {"en": "The state needed trained officers, doctors, clerks and engineers for the new army and bureaucracy, and it could not wait forty years. The old madrasa system had no ages, no classes and no fixed curriculum: students of fifteen and seventy could study one book. The new idea was mass, age-graded schooling that the state controls. This idea has lasted: today the state still decides what is taught. The repeated orders show weak implementation. Families saw little gain in sending children to school, especially in villages where children worked, until school brought a clear reward such as a job.", "tr": "Devletin yeni ordu ve bürokrasi için yetişmiş subay, doktor, katip ve mühendise ihtiyacı vardı ve kırk yıl bekleyemezdi. Eski medrese sisteminde yaş, sınıf ve sabit müfredat yoktu: on beş yaşındaki ile yetmiş yaşındaki aynı kitabı okuyabilirdi. Yeni fikir, devletin denetlediği kitlesel, yaş sınıflı eğitimdi. Bu fikir kalıcı oldu: bugün de neyin okutulacağına devlet karar verir. Tekrarlanan emirler zayıf uygulamayı gösterir. Aileler, özellikle çocukların çalıştığı köylerde, okul iş gibi net bir kazanç getirmedikçe çocuğu göndermekte yarar görmedi."},
+"consequence": {"en": "It started the long road to the 1869 Regulation and the 1876 Constitution, which made primary education compulsory in law.", "tr": "1869 Nizamnamesi'ne ve ilköğretimi yasayla zorunlu kılan 1876 Anayasası'na giden uzun yolu başlattı."},
+"caused_by": ["1826-auspicious-incident"],
+"led_to": ["1869-education-regulation"],
+"link_notes": {
+"1826-auspicious-incident": {"en": "A new army and bureaucracy needed new schools, once the old order was gone.", "tr": "Eski düzen gidince yeni ordu ve bürokrasi yeni okullara ihtiyaç duydu."},
+"1869-education-regulation": {"en": "The 1869 Regulation turned these scattered steps into a system.", "tr": "1869 Nizamnamesi bu dağınık adımları bir sisteme çevirdi."}
+},
+"terms": [
+{"term": "Rüşdiye", "en": "state secondary school (from 1838)", "tr": "devlet ortaokulu (1838'den itibaren)"},
+{"term": "Mekteb-i Sıbyan", "en": "traditional primary school", "tr": "geleneksel ilkokul"}
+],
+"people": ["Mahmud II"],
+"exam_angle": {"en": "Why did the Ottoman state take education away from the madrasa and the communities?", "tr": "Osmanlı devleti eğitimi neden medrese ve cemaatlerin elinden aldı?"},
+"image_query": "Ottoman rüşdiye school late 19th century",
+"sources": ["transcript 2024.11.21", "transcript 2024.11.26", "transcript 2024.12.03"]
+},
+{
+"id": "1869-education-regulation",
+"year": 1869,
+"end": null,
+"date_label": {"en": "1869", "tr": "1869"},
+"title": {"en": "General Education Regulation (Maarif-i Umumiye Nizamnamesi)", "tr": "Maarif-i Umumiye Nizamnamesi (Genel Eğitim Nizamnamesi)"},
+"week": 11,
+"threads": ["society", "center", "equal"],
+"importance": 3,
+"summary": {"en": "The 1869 regulation set up a graded system of primary, secondary and higher schools under the Ministry of Education. It fixed ages, courses and teacher training, and brought non-Muslim and foreign schools under state inspection and curriculum.", "tr": "1869 nizamnamesi, Maarif Nezareti altında ilk, orta ve yüksek dereceli okullardan oluşan kademeli bir sistem kurdu. Yaşları, dersleri ve öğretmen yetiştirmeyi belirledi; gayrimüslim ve yabancı okulları devletin denetimi ve müfredatı altına aldı."},
+"why": {"en": "Here is the hidden logic. In 1856 the state allowed communities to teach in their own languages, and foreign and community schools multiplied, often paid by foreign money. The state had no money for its own network, so it let others build schools. The Regulation is the answer: by writing the curriculum and inspecting schools, the state gained control without paying for them. The lecturer describes the text as modelled on the French system and linked to Victor Duruy's ideas; France was the main source of experts, from Mahmud II's time. Galatasaray Lycée (1868) belongs to the same project. The aim was social engineering: citizens who are loyal to the state and shaped by the same school.", "tr": "Gizli mantık şu. 1856'da devlet cemaatlerin kendi dillerinde eğitim vermesine izin verdi; yabancı ve cemaat okulları, çoğu zaman yabancı parayla, çoğaldı. Devletin kendi ağı için parası yoktu, başkalarının okul yapmasına izin verdi. Nizamname bunun cevabıdır: müfredatı yazıp okulları denetleyerek devlet, bedelini ödemeden denetimi kazandı. Ders anlatıcısı metni Fransız sistemi örnek alınarak hazırlanmış ve Victor Duruy'nün fikirlerine bağlı biçimde anlatır; II. Mahmud döneminden beri uzmanların başlıca kaynağı Fransa idi. Galatasaray Lisesi (1868) aynı projenin parçasıdır. Amaç toplumsal mühendisliktir: aynı okulun şekillendirdiği, devlete bağlı yurttaşlar."},
+"consequence": {"en": "It created the base of the modern school system. Primary education was made compulsory in the 1876 Constitution, and Hamidian schooling continued on this frame.", "tr": "Modern okul sisteminin temelini attı. İlköğretim 1876 Anayasası'nda zorunlu oldu; Hamidiye dönemi eğitimi bu çerçeve üzerinde sürdü."},
+"caused_by": ["1824-compulsory-education", "1856-islahat-edict", "1863-community-constitutions"],
+"led_to": ["concept-orderly-ottoman-man", "1876-first-constitution", "concept-press-public-opinion"],
+"link_notes": {
+"1824-compulsory-education": {"en": "It completes a 45-year move toward state-run schooling.", "tr": "Devlet eliyle eğitime doğru 45 yıllık yolculuğu tamamlar."},
+"1856-islahat-edict": {"en": "Community and foreign schools grew after 1856; the Regulation reined them in.", "tr": "Cemaat ve yabancı okullar 1856'dan sonra çoğaldı; Nizamname onları denetime aldı."},
+"1863-community-constitutions": {"en": "Community councils ran their own schools.", "tr": "Cemaat meclisleri kendi okullarını yönetti."},
+"concept-orderly-ottoman-man": {"en": "The school system aimed to produce the new orderly subject.", "tr": "Okul sistemi yeni, düzenli tebaayı yetiştirmeyi amaçladı."},
+"1876-first-constitution": {"en": "The Constitution made primary schooling compulsory.", "tr": "Anayasa ilköğretimi zorunlu kıldı."},
+"concept-press-public-opinion": {"en": "Schooling created the readers of the new press.", "tr": "Okullar yeni basının okurlarını yarattı."}
+},
+"terms": [
+{"term": "Maarif Nezareti", "en": "Ministry of Education", "tr": "Eğitim Bakanlığı"},
+{"term": "Darülmuallimin", "en": "teacher training school", "tr": "öğretmen okulu"}
+],
+"people": ["Victor Duruy", "Saffet Paşa"],
+"exam_angle": {"en": "How did the 1869 Regulation extend state control over community and foreign schools?", "tr": "1869 Nizamnamesi cemaat ve yabancı okullar üzerindeki devlet denetimini nasıl genişletti?"},
+"image_query": "Galatasaray Lisesi Mekteb-i Sultani 1868",
+"sources": ["transcript 2024.11.28", "transcript 2024.11.21", "transcript 2024.11.26"]
+},
+{
+"id": "concept-orderly-ottoman-man",
+"year": 1860,
+"end": 1900,
+"date_label": {"en": "1860-1900", "tr": "1860-1900"},
+"title": {"en": "The 'orderly Ottoman man': schooling, discipline and manners", "tr": "'Düzenli Osmanlı adamı': okul, disiplin ve görgü"},
+"week": 11,
+"threads": ["society", "center"],
+"importance": 3,
+"summary": {"en": "Schools, uniforms, timetables and regulations shaped a new kind of subject: punctual, literate, loyal and orderly. Wigen's reading of this period (week 11) treats this as a state project to organise people, not only to teach them.", "tr": "Okullar, üniformalar, ders programları ve nizamnameler yeni bir tebaa tipi biçimlendirdi: dakik, okuryazar, sadık ve düzenli. Wigen'in bu dönem okuması (11. hafta) bunu insanları yalnızca eğitmek değil, düzenlemek için bir devlet projesi sayar."},
+"why": {"en": "The key inference is that reform changed people as well as institutions. A modern army, a ministry and a court need a person who obeys rules, writes in a clear style, keeps time and accepts a school-based career. The old madrasa had none of these demands. The new school used ages, classes, set books and a simple language. The language reform is a part of it: simplifying Ottoman, writing for children, was meant to teach literacy in months instead of years, and there were even suggestions to change the alphabet (not done until 1928). Satirists such as Kasap laughed at the manners and fashions of this new man. The risk the state saw was foreign ideas: so it sent students to its own school in Paris and tried to control the books.", "tr": "Ana çıkarım, reformun kurumlarla birlikte insanı da değiştirmesidir. Modern ordu, nezaret ve mahkeme; kurala uyan, açık yazan, zamana saygılı ve okula dayalı kariyeri kabul eden bir insan ister. Eski medresede bu talepler yoktu. Yeni okul yaş, sınıf, belirli kitaplar ve sade dil kullandı. Dil sadeleşmesi bunun parçasıdır: Osmanlıca'yı sadeleştirmek ve çocuklar için yazmak, okuryazarlığı yıllar yerine aylarda öğretmeyi amaçladı; alfabeyi değiştirme önerileri bile yapıldı (1928'e kadar yapılmadı). Kasap gibi hicivciler bu yeni insanın görgü ve modasına güldü. Devletin gördüğü risk yabancı fikirlerdi: bu yüzden öğrencileri Paris'teki kendi okuluna gönderdi ve kitapları denetlemeye çalıştı."},
+"consequence": {"en": "A literate, state-trained class of officers, teachers and writers appeared. This class would produce both loyal servants and the opposition of 1876 and 1908.", "tr": "Okuryazar, devlet eliyle yetişmiş memur, öğretmen ve yazar sınıfı ortaya çıktı. Bu sınıf hem sadık görevlileri hem de 1876 ve 1908 muhalefetini yetiştirdi."},
+"caused_by": ["1869-education-regulation", "1824-compulsory-education"],
+"led_to": ["1908-young-turk-revolution", "1865-young-ottomans"],
+"link_notes": {
+"1869-education-regulation": {"en": "The regulation is the legal tool that shaped this new subject.", "tr": "Nizamname bu yeni tebaayı biçimlendiren hukuki araçtır."},
+"1824-compulsory-education": {"en": "The idea that children must go to school begins with Mahmud II.", "tr": "Çocukların okula gitmesi fikri II. Mahmud'la başlar."},
+"1908-young-turk-revolution": {"en": "The students of the new schools later led the 1908 revolution.", "tr": "Yeni okulların öğrencileri sonradan 1908 devrimine önderlik etti."},
+"1865-young-ottomans": {"en": "The educated class also produced critics of the state.", "tr": "Eğitimli sınıf devletin eleştirmenlerini de yetiştirdi."}
+},
+"terms": [
+{"term": "Social engineering", "en": "shaping society and behaviour through institutions", "tr": "toplumu ve davranışı kurumlar yoluyla biçimlendirme"},
+{"term": "Mekteb-i Osmani", "en": "Ottoman school in Paris, for state students", "tr": "Paris'te devlet öğrencileri için Osmanlı okulu"}
+],
+"people": ["Teodor Kasap"],
+"exam_angle": {"en": "In what sense was Ottoman education a project to create a new type of subject, and what risks did it bring for the state?", "tr": "Osmanlı eğitimi hangi anlamda yeni bir tebaa tipi yaratma projesiydi ve devlet için hangi riskleri taşıdı?"},
+"image_query": "Ottoman students uniform 19th century school photograph",
+"sources": ["transcript 2024.11.21", "transcript 2024.11.26", "transcript 2024.11.28", "syllabus week 11"]
+},
+{
+"id": "concept-sharia-codification",
+"year": 1850,
+"end": 1876,
+"date_label": {"en": "1850s-1870s", "tr": "1850'ler-1870'ler"},
+"title": {"en": "From sharia to codified law (hukuk and kanun)", "tr": "Şeriattan kodlanmış hukuka (hukuk ve kanun)"},
+"week": 11,
+"threads": ["faith", "center", "society"],
+"importance": 2,
+"summary": {"en": "Reformers moved Ottoman law from case-by-case interpretation to written codes: a criminal code and land law in 1858, courts, then the Mecelle. Sharia was not abolished, but the idea of one written code changed its role.", "tr": "Reformcular Osmanlı hukukunu olay-olay yoruma dayalı yapıdan yazılı kanunlara taşıdı: 1858'de ceza ve arazi kanunları, mahkemeler, sonra Mecelle. Şeriat kaldırılmadı, ama tek yazılı kanun fikri onun rolünü değiştirdi."},
+"why": {"en": "Why codify? Investors and the Powers wanted to know the rules in advance, and a modern bureaucracy needs clerks who follow one book. Sharia, in this reading, is a body of knowledge applied case by case by experts, so it has no 'article 1, article 10'. That gave flexibility but not predictability. The tension is why the ulama and the intellectuals struggled with this: how to make sharia fit a code? The Mecelle (1868) was one answer, and the 1876 Constitution also tried to balance both, keeping the sultan as protector of sharia. The ulama were not simply opponents: many were reformers themselves, and Cevdet Pasha wrote regulations for several ministries.", "tr": "Neden kodlama? Yatırımcılar ve Güçler kuralları önceden bilmek istiyordu; modern bürokrasi tek bir kitaba uyan memurlara ihtiyaç duyar. Bu okumada şeriat, uzmanların olay olay uyguladığı bir bilgi birikimidir; bu yüzden 'madde 1, madde 10' yoktur. Bu esneklik sağlar ama öngörülebilirlik sağlamaz. Gerilim bu yüzden ulemayı ve aydınları zorladı: şeriatı bir kanuna nasıl sığdıracaklardı? Mecelle (1868) bir cevaptı; 1876 Anayasası da sultanı şeriatın koruyucusu tutarak ikisini dengelemeye çalıştı. Ulema basitçe karşıt değildi: birçoğu reformcuydu ve Cevdet Paşa birçok nezaret için nizamname yazdı."},
+"consequence": {"en": "A dual legal order emerged: written state law alongside sharia-based family law. The debate over religion and law continued into the Republic.", "tr": "Yazılı devlet hukuku ile şeriat temelli aile hukukunun yan yana durduğu çift hukuk düzeni oluştu. Din ve hukuk tartışması Cumhuriyet'e kadar sürdü."},
+"caused_by": ["1858-land-code", "1839-gulhane"],
+"led_to": ["1864-nizamiye-courts", "1868-mecelle", "1876-first-constitution"],
+"link_notes": {
+"1858-land-code": {"en": "The 1858 land and penal codes were the first big written texts.", "tr": "1858 arazi ve ceza kanunları ilk büyük yazılı metinlerdi."},
+"1839-gulhane": {"en": "Gülhane promised law for all, which required written rules.", "tr": "Gülhane herkes için kanun vaat etti; bu da yazılı kural gerektirdi."},
+"1864-nizamiye-courts": {"en": "New courts applied the codes.", "tr": "Yeni mahkemeler kanunları uyguladı."},
+"1868-mecelle": {"en": "The Mecelle codified civil law drawn from Islamic jurisprudence.", "tr": "Mecelle, İslam fıkhından alınan medeni hukuku kodladı."},
+"1876-first-constitution": {"en": "The Constitution kept the sultan as protector of sharia while creating a secular legislature.", "tr": "Anayasa, laik bir yasama organı kurarken sultanı şeriatın koruyucusu olarak tuttu."}
+},
+"terms": [
+{"term": "Hukuk / kanun", "en": "law, written code", "tr": "hukuk, yazılı kanun"},
+{"term": "Nizamname", "en": "regulation issued by the state", "tr": "devletin çıkardığı düzenleme"}
+],
+"people": ["Ahmed Cevdet Paşa"],
+"exam_angle": {"en": "Why was it difficult to codify sharia, and how did the Mecelle and the Constitution try to solve this?", "tr": "Şeriatı kodlamak neden zordu ve Mecelle ile Anayasa bunu nasıl çözmeye çalıştı?"},
+"image_query": "Mecelle-i Ahkam-ı Adliye Ahmed Cevdet Pasha",
+"sources": ["transcript 2024.11.28", "transcript 2024.12.03", "transcript 2024.11.26"]
+},
+{
+"id": "concept-westernization",
+"year": 1839,
+"end": 1908,
+"date_label": {"en": "1839-1908", "tr": "1839-1908"},
+"title": {"en": "'Westernization': selective borrowing, and over-westernization", "tr": "'Batılılaşma': seçici alma ve aşırı batılılaşma"},
+"week": 11,
+"threads": ["society", "money", "faith"],
+"importance": 2,
+"summary": {"en": "Late Ottoman writers did not talk of 'Westernization' as a goal. They debated which parts of European life to borrow and which to refuse. The term is later and often used to criticise reformers.", "tr": "Geç dönem Osmanlı yazarları 'Batılılaşma'yı bir hedef olarak konuşmadı. Avrupa hayatının hangi parçalarının alınıp hangilerinin reddedileceğini tartıştılar. Terim sonradan gelir ve çoğu zaman reformcuları eleştirmek için kullanılır."},
+"why": {"en": "Be careful with the word. 'West' here is not a place. It is the industrial, capitalist system with machines, factories and markets that needs raw materials and buyers. States had to join, or become a market for others. Ottoman reformers answered with 'selective' borrowing: pick tools (schools, law, army) but keep religion and culture. Critics said this could turn into over-westernization. A famous debate asked whether to rebuild the school system from the bottom or to start at the top; the Tanzimat rüşdiye schools lacked students who could read, so they became primary schools. An important point: the empire was never colonised, so its choices, good or bad, were its own.", "tr": "Kelimeye dikkat edin. Buradaki 'Batı' bir yer değildir. Makineleri, fabrikaları ve pazarları olan, hammadde ve alıcı arayan sanayi-kapitalist sistemdir. Devletler ya bu sisteme katılacak ya da başkalarının pazarı olacaktı. Osmanlı reformcuları 'seçici' alma ile cevap verdi: araçları (okul, hukuk, ordu) al, dini ve kültürü koru. Eleştirenler bunun aşırı batılılaşmaya dönüşebileceğini söyledi. Ünlü bir tartışma, eğitim sistemini tabandan mı kurmak yoksa tepeden mi başlamak gerektiğini sordu; Tanzimat rüşdiyeleri okuma yazma bilen öğrenci bulamadı ve ilkokula dönüştü. Önemli nokta: imparatorluk hiç sömürgeleştirilmedi, bu yüzden seçimleri iyi ya da kötü kendisine aitti."},
+"consequence": {"en": "The debate between borrowing and authenticity shaped later thinkers, including Gökalp and the Republic's reforms.", "tr": "Alma ile özgünlük arasındaki tartışma Gökalp dahil sonraki düşünürleri ve Cumhuriyet reformlarını şekillendirdi."},
+"caused_by": ["1838-balta-limani", "1839-gulhane"],
+"led_to": ["concept-laziness-discourse", "1908-young-turk-revolution"],
+"link_notes": {
+"1838-balta-limani": {"en": "Free trade pulled the empire into the global capitalist system.", "tr": "Serbest ticaret imparatorluğu küresel kapitalist sisteme çekti."},
+"1839-gulhane": {"en": "Tanzimat started the selective reform programme.", "tr": "Tanzimat seçici reform programını başlattı."},
+"concept-laziness-discourse": {"en": "Westernization raised the question of why the empire lagged.", "tr": "Batılılaşma, imparatorluğun neden geride kaldığı sorusunu getirdi."},
+"1908-young-turk-revolution": {"en": "Later reformers took the debate further.", "tr": "Sonraki reformcular tartışmayı ileri taşıdı."}
+},
+"terms": [
+{"term": "Selective westernization", "en": "choosing parts of Europe's model", "tr": "Avrupa modelinin bazı parçalarını seçme"},
+{"term": "Over-westernization", "en": "copying too much and losing one's own culture", "tr": "çok fazla taklit edip kendi kültürünü yitirme"}
+],
+"people": [],
+"exam_angle": {"en": "Why do historians avoid treating 'Westernization' as a clear Ottoman goal, and what did 'selective borrowing' mean in practice?", "tr": "Tarihçiler 'Batılılaşma'yı neden net bir Osmanlı hedefi saymaktan kaçınır ve 'seçici alma' pratikte ne demekti?"},
+"image_query": "Ottoman Tanzimat era European fashion Istanbul 19th century",
+"sources": ["transcript 2024.12.03", "transcript 2024.12.05"]
+},
+{
+"id": "1875-herzegovina-revolt",
+"year": 1875,
+"end": 1876,
+"date_label": {"en": "1875-1876", "tr": "1875-1876"},
+"title": {"en": "Balkan revolts, famine and the Bulgarian Horrors", "tr": "Balkan isyanları, kıtlık ve Bulgar Vahşeti"},
+"week": 7,
+"threads": ["nation", "equal", "money"],
+"importance": 2,
+"summary": {"en": "Revolts started in Herzegovina (1875), Bosnia and Bulgaria (1876) after famine and tax pressure. Violence on both sides shocked European opinion. Gladstone's pamphlet on the Bulgarian Horrors (1876) made the Ottoman government look guilty.", "tr": "Kıtlık ve vergi baskısı sonrası Hersek (1875), Bosna ve Bulgaristan'da (1876) isyanlar başladı. Her iki taraftaki şiddet Avrupa kamuoyunu şoke etti. Gladstone'un Bulgar Vahşeti broşürü (1876) Osmanlı hükümetini suçlu gösterdi."},
+"why": {"en": "Connect the crises. Famine in 1873-75 and bankruptcy in 1875 left the state unable to pay or to pacify. Revolts became an international crisis because Russia and Austria-Hungary stood behind the Balkan Christians, and British opinion turned against the Porte. This is why a constitution became an international necessity: it was a shield against European pressure and a way to show the Powers that the empire could reform itself. The Young Ottomans had asked for it for ten years; now the government and the pashas found it useful too.", "tr": "Krizleri birbirine bağlayın. 1873-75 kıtlığı ve 1875 iflası devleti ödeme ve yatıştırma konusunda güçsüz bıraktı. İsyanlar uluslararası kriz oldu çünkü Rusya ve Avusturya-Macaristan Balkan Hıristiyanlarının arkasındaydı ve İngiliz kamuoyu Bâb-ı Âli'ye karşı döndü. Bu yüzden anayasa uluslararası bir ihtiyaç haline geldi: Avrupa baskısına karşı kalkan ve imparatorluğun kendini yenileyebildiğini Güçlere gösterme yoluydu. Yeni Osmanlılar bunu on yıldır istiyordu; şimdi hükümet ve paşalar da yararlı buldu."},
+"consequence": {"en": "It brought down Abdülaziz, pushed the Powers to the Istanbul Conference and led straight to the Constitution and the 1877-78 war.", "tr": "Abdülaziz'in düşmesine yol açtı, Güçleri İstanbul Konferansı'na yöneltti ve doğrudan Anayasa'ya ve 1877-78 savaşına götürdü."},
+"caused_by": ["1875-bankruptcy", "concept-ottomanism"],
+"led_to": ["1876-abdulaziz-deposed", "1876-first-constitution", "1877-russo-ottoman-war"],
+"link_notes": {
+"1875-bankruptcy": {"en": "Bankruptcy weakened the state's power to respond.", "tr": "İflas devletin cevap verme gücünü zayıflattı."},
+"concept-ottomanism": {"en": "Ottomanism failed to keep Balkan Christians loyal.", "tr": "Osmanlıcılık Balkan Hıristiyanlarının bağlılığını sağlayamadı."},
+"1876-abdulaziz-deposed": {"en": "The crisis discredited the Sultan and his grand vizier.", "tr": "Kriz Sultan'ı ve sadrazamını itibarsızlaştırdı."},
+"1876-first-constitution": {"en": "The Constitution was meant to answer European pressure.", "tr": "Anayasa Avrupa baskısına cevap olarak düşünüldü."},
+"1877-russo-ottoman-war": {"en": "Russia used the crisis as a reason to declare war.", "tr": "Rusya krizi savaş ilanı için gerekçe yaptı."}
+},
+"terms": [
+{"term": "Bulgarian Horrors", "en": "Gladstone's 1876 pamphlet against Ottoman violence", "tr": "Gladstone'un 1876 tarihli Osmanlı şiddetini eleştiren broşürü"}
+],
+"people": ["William Gladstone"],
+"exam_angle": {"en": "Why was the 1876 Constitution an answer to both domestic opposition and international pressure?", "tr": "1876 Anayasası neden hem iç muhalefete hem uluslararası baskıya bir cevaptı?"},
+"image_query": "Gladstone Bulgarian Horrors 1876 pamphlet",
+"sources": ["slides: 5.2 The First Ottoman Constitution", "general"]
+},
+{
+"id": "1876-abdulaziz-deposed",
+"year": 1876,
+"end": null,
+"date_label": {"en": "30 May - 31 August 1876", "tr": "30 Mayıs - 31 Ağustos 1876"},
+"title": {"en": "Abdülaziz deposed; Murad V; Abdülhamid II enthroned", "tr": "Abdülaziz'in tahttan indirilmesi; V. Murad; II. Abdülhamid'in tahta çıkışı"},
+"week": 7,
+"threads": ["consult", "center"],
+"importance": 3,
+"summary": {"en": "Abdülaziz was deposed on 30 May 1876 and died days later (suicide or murder, historians still argue). Murad V ruled about three months and was removed as unfit. Abdülhamid II took the throne on 31 August 1876 and agreed to proclaim a constitution.", "tr": "Abdülaziz 30 Mayıs 1876'da tahttan indirildi ve günler sonra öldü (intihar mı cinayet mi, tartışılır). V. Murad yaklaşık üç ay tahtta kaldı ve yetersiz sayılıp indirildi. II. Abdülhamid 31 Ağustos 1876'da tahta çıktı ve anayasa ilan etmeyi kabul etti."},
+"why": {"en": "Slides call it possibly 'a military-bureaucratic coup'. Think of it as an alliance. Pashas such as Midhat, army officers, the şeyhülislam and madrasa students shared one anger: a very unpopular grand vizier (Mahmud Nedim), the Sultan's spending, bankruptcy and the Balkan crisis. They knew they could remove a sultan, but they also wanted the next one tied by a constitution, so power could not go back to one man. Abdülhamid was a surprise choice: the lecturer tells that he feared the delegation was coming to kill him. Because the new sultan owed the throne to this group, they made the constitution his condition. A sultan chosen by others is the first sign that the sultan's position had changed.", "tr": "Slaytlar buna 'askeri-bürokratik darbe olabilir' der. Bunu bir ittifak gibi düşünün. Midhat gibi paşalar, subaylar, şeyhülislam ve medrese öğrencileri aynı öfkeyi paylaşıyordu: çok sevilmeyen sadrazam (Mahmud Nedim), Sultan'ın israfı, iflas ve Balkan krizi. Bir sultanı indirebileceklerini biliyorlardı; ama sonraki sultanın anayasayla bağlanmasını da istediler ki güç yeniden tek kişide toplanmasın. Abdülhamid sürpriz bir seçimdi: ders anlatıcısı heyetin kendisini öldürmeye geldiğinden korktuğunu aktarır. Yeni sultan tahtı bu gruba borçlu olduğu için anayasayı şart koştular. Başkalarının seçtiği bir sultan, sultanlığın konumunun değiştiğinin ilk işaretidir."},
+"consequence": {"en": "The Constitution was promulgated in December. Abdülhamid then used the war to get rid of the group that enthroned him.", "tr": "Anayasa Aralık'ta ilan edildi. Abdülhamid sonra savaşı, kendisini tahta çıkaran gruptan kurtulmak için kullandı."},
+"caused_by": ["1875-herzegovina-revolt", "1875-bankruptcy"],
+"led_to": ["1876-first-constitution", "1878-parliament-suspended"],
+"link_notes": {
+"1875-herzegovina-revolt": {"en": "The Balkan crisis and the Powers' pressure shook the Porte.", "tr": "Balkan krizi ve Güçlerin baskısı Bâb-ı Âli'yi sarstı."},
+"1875-bankruptcy": {"en": "Debt default made the government and Sultan unpopular.", "tr": "Borç temerrüdü hükümeti ve Sultan'ı sevimsiz yaptı."},
+"1876-first-constitution": {"en": "The Constitution was the price of Abdülhamid's throne.", "tr": "Anayasa, Abdülhamid'in tahtının bedeliydi."},
+"1878-parliament-suspended": {"en": "He later dismissed those who had made him sultan.", "tr": "Sonra kendisini sultan yapanları saf dışı bıraktı."}
+},
+"terms": [
+{"term": "Efkâr-ı umumiye", "en": "public opinion", "tr": "kamuoyu"},
+{"term": "Softa", "en": "madrasa students who joined the protests", "tr": "protestolara katılan medrese öğrencileri"}
+],
+"people": ["Abdülaziz", "V. Murad", "II. Abdülhamid", "Midhat Paşa", "Mahmud Nedim Paşa"],
+"exam_angle": {"en": "Why did the men who deposed Abdülaziz demand a constitution from the next sultan?", "tr": "Abdülaziz'i indirenler neden bir sonraki sultandan anayasa istedi?"},
+"image_query": "Abdülhamid II 1876 enthronement portrait",
+"sources": ["slides: 5.2 The First Ottoman Constitution", "transcript 2024.12.10"]
+},
+{
+"id": "1876-istanbul-conference",
+"year": 1876,
+"end": 1877,
+"date_label": {"en": "Dec 1876 - Jan 1877", "tr": "Aralık 1876 - Ocak 1877"},
+"title": {"en": "Istanbul Conference of the Great Powers", "tr": "Büyük Güçlerin İstanbul Konferansı"},
+"week": 7,
+"threads": ["nation", "equal", "consult"],
+"importance": 2,
+"summary": {"en": "The Great Powers met in Istanbul to impose reforms for the Balkan provinces. The constitution was announced on its opening day, 23 December 1876. The Porte then refused the Powers' plan, saying it was now a constitutional state.", "tr": "Büyük Güçler Balkan vilayetleri için reform dayatmak üzere İstanbul'da toplandı. Anayasa konferansın açılış günü, 23 Aralık 1876'da ilan edildi. Bâb-ı Âli artık anayasal bir devlet olduğunu söyleyerek Güçlerin planını reddetti."},
+"why": {"en": "The timing is not a coincidence. The constitution was partly a diplomatic move. The Porte wanted to say: reform is already coming from inside, so foreign control of the Balkans is unnecessary. Midhat Pasha and his group used the argument. But the move failed to stop Russia. The rejection left the Powers with no peaceful result, so Russia attacked in April 1877. This is an important irony: a text that was supposed to protect the empire from foreign pressure helped to start a war that cost it the Balkans.", "tr": "Zamanlama tesadüf değildir. Anayasa kısmen bir diplomatik hamleydi. Bâb-ı Âli şunu demek istedi: reform zaten içeriden geliyor, Balkanlar'da yabancı denetime gerek yok. Midhat Paşa ve grubu bu argümanı kullandı. Ama hamle Rusya'yı durduramadı. Reddedilme, Güçlere barışçıl sonuç bırakmadı ve Rusya Nisan 1877'de saldırdı. Önemli bir ironi: imparatorluğu yabancı baskıdan korumak için yazılan bir metin, Balkanları kaybettiren bir savaşın başlamasına yardım etti."},
+"consequence": {"en": "No agreement was reached. The war of 1877-78 followed.", "tr": "Anlaşma sağlanamadı. 1877-78 savaşı geldi."},
+"caused_by": ["1875-herzegovina-revolt"],
+"led_to": ["1876-first-constitution", "1877-russo-ottoman-war"],
+"link_notes": {
+"1875-herzegovina-revolt": {"en": "The conference tried to settle the Balkan revolts.", "tr": "Konferans Balkan isyanlarını çözmeye çalıştı."},
+"1876-first-constitution": {"en": "The Constitution was proclaimed on the conference's first day.", "tr": "Anayasa konferansın ilk gününde ilan edildi."},
+"1877-russo-ottoman-war": {"en": "Failure at the conference opened the way for Russia's attack.", "tr": "Konferanstaki başarısızlık Rusya'nın saldırısına yol açtı."}
+},
+"terms": [
+{"term": "Bulwark", "en": "protective wall (the Constitution against European pressure)", "tr": "koruyucu duvar (Anayasa'nın Avrupa baskısına karşı rolü)"}
+],
+"people": ["Midhat Paşa", "II. Abdülhamid"],
+"exam_angle": {"en": "In what way was the 1876 Constitution a diplomatic tool as well as a domestic reform?", "tr": "1876 Anayasası iç reformun yanı sıra hangi anlamda diplomatik bir araçtı?"},
+"image_query": "Istanbul Conference 1876 Tersane Conference delegates",
+"sources": ["slides: 5.2 (Constitution as an international necessity)", "transcript 2024.12.10", "general"]
+},
+{
+"id": "1876-first-constitution",
+"year": 1876,
+"end": null,
+"date_label": {"en": "23 December 1876", "tr": "23 Aralık 1876"},
+"title": {"en": "The First Constitution (Kanun-ı Esasi)", "tr": "Birinci Meşrutiyet: Kanun-ı Esasi"},
+"week": 7,
+"threads": ["consult", "equal", "faith"],
+"importance": 3,
+"summary": {"en": "The Kanun-ı Esasi of 23 December 1876 created a two-house parliament (elected deputies and appointed notables), declared all subjects Ottomans with equal rights, and kept the Sultan as caliph with strong powers. It was written mainly by Midhat Pasha, Namık Kemal and Said Pasha.", "tr": "23 Aralık 1876 tarihli Kanun-ı Esasi, iki meclisli bir parlamento (seçilmiş mebuslar ve atanmış ayan) kurdu, tüm tebaayı eşit haklara sahip Osmanlı ilan etti ve Sultan'ı halife olarak güçlü yetkilerle bıraktı. Başlıca Midhat Paşa, Namık Kemal ve Said Paşa tarafından hazırlandı."},
+"why": {"en": "Read the text in two ways. As a victory, it gave the movement what it fought for: parliament, equality (Article 8), liberty, compulsory primary schooling. As a compromise, it kept a very strong sultan: he named and dismissed ministers, who answered to him, not to parliament; he made treaties, declared war and could dissolve the chamber. Article 113 let him exile anyone he judged dangerous. The sultan was also 'inviolable' and the protector of sharia. Why such a compromise? The men who wrote it had made the sultan, and needed him to keep the system together while the Balkans and Russia pressed. This balance was weak, and Abdülhamid could remove it when the war gave him the chance. Ayan are notables, not Western-type aristocrats.", "tr": "Metni iki şekilde okuyun. Zafer olarak, hareketin savaştığı şeyi verdi: parlamento, eşitlik (madde 8), özgürlük, zorunlu ilköğretim. Uzlaşma olarak ise çok güçlü bir sultan bıraktı: nazırları o atayıp azletti, nazırlar parlamentoya değil ona karşı sorumluydu; antlaşma yapar, savaş ilan eder, meclisi feshedebilirdi. 113. madde tehlikeli saydığı herkesi sürgün etme yetkisi verdi. Sultan ayrıca 'dokunulmaz' ve şeriatın koruyucusuydu. Neden böyle bir uzlaşma? Metni yazanlar sultanı kendileri yapmıştı ve Balkanlar ile Rusya baskı yaparken sistemi bir arada tutmak için ona ihtiyaçları vardı. Bu denge zayıftı ve savaş fırsat verince Abdülhamid onu ortadan kaldırabildi. Ayan, Batı tipi aristokrat değil, yerel ileri gelenlerdir."},
+"consequence": {"en": "The first elected parliament met in March 1877 and was suspended in February 1878. The Constitution was reinstated in 1908.", "tr": "İlk seçimli parlamento Mart 1877'de toplandı, Şubat 1878'de kapatıldı. Anayasa 1908'de yeniden yürürlüğe girdi."},
+"caused_by": ["1865-young-ottomans", "concept-meshveret", "1876-abdulaziz-deposed", "1875-herzegovina-revolt"],
+"led_to": ["1877-first-parliament", "1878-parliament-suspended", "1908-young-turk-revolution"],
+"link_notes": {
+"1865-young-ottomans": {"en": "The Young Ottomans' programme in legal form.", "tr": "Yeni Osmanlıların programı hukuki biçimde."},
+"concept-meshveret": {"en": "Consultation became an elected chamber.", "tr": "Danışma, seçimli bir meclis haline geldi."},
+"1876-abdulaziz-deposed": {"en": "Abdülhamid had to proclaim it as the price of the throne.", "tr": "Abdülhamid bunu tahtın bedeli olarak ilan etmek zorundaydı."},
+"1875-herzegovina-revolt": {"en": "Crisis made the Constitution a diplomatic need.", "tr": "Kriz, Anayasa'yı diplomatik bir ihtiyaç yaptı."},
+"1877-first-parliament": {"en": "The first elections and session followed.", "tr": "İlk seçim ve oturum izledi."},
+"1878-parliament-suspended": {"en": "The Sultan used the Constitution's own powers to end it.", "tr": "Sultan, Anayasa'nın verdiği yetkiyle onu askıya aldı."},
+"1908-young-turk-revolution": {"en": "1908 demanded the restoration of this Constitution.", "tr": "1908, bu Anayasa'nın yeniden yürürlüğe girmesini istedi."}
+},
+"terms": [
+{"term": "Meclis-i Mebusan", "en": "Chamber of Deputies (elected)", "tr": "Mebuslar Meclisi (seçimli)"},
+{"term": "Meclis-i Ayan", "en": "Senate of notables (appointed)", "tr": "ayan meclisi (atanmış)"},
+{"term": "Madde 113", "en": "Article giving the Sultan power to exile", "tr": "Sultan'a sürgün yetkisi veren madde"},
+{"term": "Meşrutiyet", "en": "constitutional rule", "tr": "anayasal yönetim"}
+],
+"people": ["Midhat Paşa", "Namık Kemal", "Said Paşa", "II. Abdülhamid", "Ziya Paşa"],
+"exam_angle": {"en": "Was the 1876 Constitution a victory for the Young Ottomans or a compromise that left the Sultan strong? Use specific articles.", "tr": "1876 Anayasası Yeni Osmanlılar için bir zafer mi, yoksa Sultan'ı güçlü bırakan bir uzlaşma mıydı? Belirli maddeleri kullanın."},
+"image_query": "Kanun-ı Esasi 1876 Ottoman constitution",
+"sources": ["transcript 2024.12.10", "transcript 2024.11.28", "transcript 2024.12.05", "slides: 5.2 The First Ottoman Constitution"]
+},
+{
+"id": "1877-first-parliament",
+"year": 1877,
+"end": 1878,
+"date_label": {"en": "March 1877 - February 1878", "tr": "Mart 1877 - Şubat 1878"},
+"title": {"en": "The first Ottoman parliament", "tr": "Birinci Osmanlı Meclisi"},
+"week": 7,
+"threads": ["consult", "equal"],
+"importance": 2,
+"summary": {"en": "The first parliament opened in March 1877 with 115 deputies: 69 Muslims and 46 non-Muslims. It criticised ministers and discussed the budget during the war. In February 1878 Abdülhamid suspended it.", "tr": "İlk meclis Mart 1877'de 115 mebusla açıldı: 69 Müslüman, 46 gayrimüslim. Savaş sırasında nazırları eleştirdi ve bütçeyi görüştü. Şubat 1878'de Abdülhamid meclisi kapattı."},
+"why": {"en": "The parliament shows both the hope and the limit of Ottomanism. Non-Muslims made up about 40% of the deputies, so the empire finally had a body where different communities sat together. This was just what Kemal had asked for in 1868. Yet the assembly also showed the divisions between Muslim nationalism and non-Muslim demands. Its short life was linked to the war: Russian forces were near Istanbul, and the Sultan said an emergency required strong central control. He also had a legal tool, as the Constitution let him dissolve the chamber and exile critics. Midhat Pasha was exiled soon after the opening in 1877.", "tr": "Meclis Osmanlıcılığın hem umudunu hem sınırını gösterir. Gayrimüslimler mebusların yaklaşık yüzde 40'ını oluşturdu; imparatorluk nihayet farklı cemaatlerin birlikte oturduğu bir yapıya kavuştu. Kemal'in 1868'de istediği tam da buydu. Ama meclis, Müslüman milliyetçiliği ile gayrimüslim talepleri arasındaki ayrılıkları da gösterdi. Kısa ömrü savaşla ilgiliydi: Rus kuvvetleri İstanbul yakınındaydı ve Sultan olağanüstü durumun güçlü merkezi denetim gerektirdiğini söyledi. Yasal aracı da vardı: Anayasa meclisi feshetme ve eleştirenleri sürme yetkisi veriyordu. Midhat Paşa 1877'de açılıştan kısa süre sonra sürgün edildi."},
+"consequence": {"en": "The parliament was closed for 30 years until 1908.", "tr": "Meclis 1908'e kadar 30 yıl kapalı kaldı."},
+"caused_by": ["1876-first-constitution", "concept-meshveret"],
+"led_to": ["1878-parliament-suspended", "1877-russo-ottoman-war"],
+"link_notes": {
+"1876-first-constitution": {"en": "The Constitution created the chamber.", "tr": "Meclisi Anayasa kurdu."},
+"concept-meshveret": {"en": "The elected chamber was the practical form of consultation.", "tr": "Seçimli meclis, danışmanın pratik biçimiydi."},
+"1878-parliament-suspended": {"en": "The Sultan suspended it after the war.", "tr": "Sultan savaş sonrası meclisi kapattı."},
+"1877-russo-ottoman-war": {"en": "The war ran while the parliament sat.", "tr": "Savaş, meclis toplanırken sürdü."}
+},
+"terms": [
+{"term": "Meclis-i Umumi", "en": "General Assembly (both chambers)", "tr": "Genel Meclis (iki meclis birden)"},
+{"term": "Asakir-i Milliye", "en": "national soldiers formed to defend the Constitution", "tr": "Anayasa'yı savunmak için kurulan milli askerler"}
+],
+"people": ["Midhat Paşa", "II. Abdülhamid"],
+"exam_angle": {"en": "What does the composition of the 1877 parliament show about Ottomanism?", "tr": "1877 meclisinin yapısı Osmanlıcılık hakkında ne gösterir?"},
+"image_query": "Ottoman parliament 1877 Meclis-i Mebusan opening",
+"sources": ["slides: 5.2 The First Ottoman Constitution", "transcript 2024.12.10"]
+},
+{
+"id": "concept-laziness-discourse",
+"year": 1870,
+"end": 1900,
+"date_label": {"en": "1870s-1900s", "tr": "1870'ler-1900'ler"},
+"title": {"en": "The 'laziness' discourse: a moral explanation of decline", "tr": "'Tembellik' söylemi: gerilemenin ahlaki açıklaması"},
+"week": 12,
+"threads": ["money", "society"],
+"importance": 3,
+"summary": {"en": "Many Ottoman writers explained poverty and weakness as a moral problem: Muslims were said to be idle (tembel, atıl) and lacked a work ethic. Others said the cause was economic and political, such as foreign competition and bad government.", "tr": "Birçok Osmanlı yazarı yoksulluğu ve zayıflığı ahlaki bir sorun olarak açıkladı: Müslümanların tembel (atıl) olduğu ve çalışma ahlakından yoksun olduğu söylendi. Diğerleri nedenin yabancı rekabeti ve kötü yönetim gibi ekonomik ve siyasi olduğunu savundu."},
+"why": {"en": "Why does a moral answer appear now? In the 1850s-70s the empire borrowed heavily and lost trade to cheaper European factory goods; the lecturer notes that local producers could not compete with machine goods and that credit let the state hide its weakness. Europe's own thinkers at the time judged Ottoman Muslims as lazy. Ottoman writers took over this language, but changed it: if laziness is the problem, the cure is education, work, thrift and a new discipline, which fits the school and orderly-man project of Tanzimat. A blame-the-people argument is also politically useful: it moves attention from state policy and treaties to the habits of ordinary people. Be ready to compare with the structural argument that low tariffs under the 1838 treaty and debt made the real difference.", "tr": "Ahlaki cevap neden şimdi çıkıyor? 1850-70'lerde imparatorluk ağır borçlandı ve ucuz Avrupa fabrika mallarına karşı ticaret kaybetti; ders anlatıcısı yerel üreticilerin makine mallarıyla rekabet edemediğini ve kredinin devletin zayıflığını gizlediğini belirtir. Dönemin Avrupalı düşünürleri Osmanlı Müslümanlarını tembel olarak yargılıyordu. Osmanlı yazarları bu dili aldı ama değiştirdi: sorun tembellikse çare eğitim, çalışma, tasarruf ve yeni bir disiplindir; bu da Tanzimat'ın okul ve düzenli insan projesine uyar. İnsanları suçlayan argüman siyaseten de işe yarar: dikkati devlet politikasından ve antlaşmalardan sıradan insanın alışkanlıklarına kaydırır. 1838 antlaşmasının düşük gümrüklerinin ve borcun asıl farkı yarattığını söyleyen yapısal argümanla karşılaştırmaya hazır olun."},
+"consequence": {"en": "It supported calls for work ethic and economic education, and it pushed later writers toward ideas of national economy.", "tr": "Çalışma ahlakı ve iktisat eğitimi çağrılarını destekledi, sonraki yazarları millî iktisat fikirlerine yöneltti."},
+"caused_by": ["1838-balta-limani", "1875-bankruptcy", "concept-westernization"],
+"led_to": ["concept-ottoman-economic-thought", "1881-public-debt-administration"],
+"link_notes": {
+"1838-balta-limani": {"en": "Free trade exposed local producers to European goods.", "tr": "Serbest ticaret yerel üreticileri Avrupa mallarına açtı."},
+"1875-bankruptcy": {"en": "Debt and bankruptcy made decline a public question.", "tr": "Borç ve iflas gerilemeyi kamusal bir soru yaptı."},
+"concept-westernization": {"en": "The debate about borrowing from Europe included the question of work habits.", "tr": "Avrupa'dan alma tartışması çalışma alışkanlığı sorusunu da kapsadı."},
+"concept-ottoman-economic-thought": {"en": "Economic writers answered the moral argument.", "tr": "İktisat yazarları ahlaki argümana cevap verdi."},
+"1881-public-debt-administration": {"en": "Foreign control of revenue followed the debt crisis.", "tr": "Gelirlerin yabancı denetimi borç krizini izledi."}
+},
+"terms": [
+{"term": "Tembellik / atalet", "en": "laziness, idleness", "tr": "tembellik, atalet"},
+{"term": "Moral economy", "en": "economic ideas based on ethical norms", "tr": "ahlaki normlara dayalı iktisat fikirleri"}
+],
+"people": [],
+"exam_angle": {"en": "Compare the laziness explanation of Ottoman backwardness with an explanation based on trade treaties and debt. What does each hide?", "tr": "Osmanlı geriliğinin tembellik açıklamasını ticaret antlaşmaları ve borca dayalı bir açıklamayla karşılaştırın. Her biri neyi gizler?"},
+"image_query": "Ottoman bazaar craftsmen 19th century",
+"sources": ["transcript 2024.11.28 (credit, imports, market principles)", "syllabus week 12 (Hafez)", "general"]
+},
+{
+"id": "concept-ottoman-economic-thought",
+"year": 1860,
+"end": 1914,
+"date_label": {"en": "1860s-1914", "tr": "1860'lar-1914"},
+"title": {"en": "Ottoman economic thought and capitalism", "tr": "Osmanlı iktisadi düşüncesi ve kapitalizm"},
+"week": 12,
+"threads": ["money", "nation"],
+"importance": 2,
+"summary": {"en": "From the 1860s Ottoman writers read European political economy and argued about free trade, protection, debt and work. They tried to fit capitalism to local ideas of justice and the common good.", "tr": "1860'lardan itibaren Osmanlı yazarları Avrupa iktisadını okudu; serbest ticaret, himaye, borç ve çalışma üzerine tartıştı. Kapitalizmi yerel adalet ve ortak iyi anlayışlarına uydurmaya çalıştılar."},
+"why": {"en": "Markets arrived with a package: market rules, a legal code investors could read, and new schools. The empire had to join the world economy or be flooded by foreign goods. The lecturer links the 1850s boom in credit to the later debt crisis, and the need for written law to the investors' demand to know the rules. Economic thought then became a kind of political thought: should the state protect local producers or open the market? A national-economy idea grew from these debates, with the notion that development needs state support and local capital. Read the Industrial Revolution contrast carefully: the Ottoman state tried to do things from above, while in Europe private inventors and investors led.", "tr": "Piyasalar bir paketle geldi: piyasa kuralları, yatırımcıların okuyabileceği hukuk kanunu ve yeni okullar. İmparatorluk ya dünya ekonomisine katılacak ya da yabancı mallarla dolacaktı. Ders anlatıcısı 1850'lerdeki kredi patlamasını sonraki borç krizine, yazılı hukuk ihtiyacını da yatırımcıların kuralları bilme talebine bağlar. İktisadi düşünce böylece bir siyasi düşünce biçimi oldu: devlet yerel üreticiyi korumalı mı, piyasayı açmalı mı? Bu tartışmalardan, kalkınmanın devlet desteği ve yerel sermaye gerektirdiği fikriyle bir millî iktisat anlayışı doğdu. Sanayi Devrimi karşıtlığını dikkatle okuyun: Osmanlı devleti işleri yukarıdan yapmaya çalıştı, Avrupa'da ise özel mucitler ve yatırımcılar öncülük etti."},
+"consequence": {"en": "These debates fed the later national economy ideas of the CUP years and the Republic.", "tr": "Bu tartışmalar İttihat ve Terakki yıllarının ve Cumhuriyet'in millî iktisat fikirlerini besledi."},
+"caused_by": ["concept-laziness-discourse", "1875-bankruptcy"],
+"led_to": ["1881-public-debt-administration", "1908-young-turk-revolution"],
+"link_notes": {
+"concept-laziness-discourse": {"en": "The moral argument and the economic argument developed in the same debate.", "tr": "Ahlaki ve ekonomik argüman aynı tartışmada gelişti."},
+"1875-bankruptcy": {"en": "The debt crisis made economic questions urgent.", "tr": "Borç krizi iktisadi soruları acil kıldı."},
+"1881-public-debt-administration": {"en": "Foreign control of finance shaped the options of economic thinkers.", "tr": "Maliyenin yabancı denetimi iktisat düşünürlerinin seçeneklerini belirledi."},
+"1908-young-turk-revolution": {"en": "After 1908 economic nationalism became more open.", "tr": "1908'den sonra iktisadi milliyetçilik daha açık hale geldi."}
+},
+"terms": [
+{"term": "Political economy", "en": "study of how states and markets work together", "tr": "devlet ve piyasa ilişkisini inceleyen bilim"},
+{"term": "Protection", "en": "state support for local producers against foreign goods", "tr": "yerli üreticiyi yabancı mallara karşı koruma"}
+],
+"people": [],
+"exam_angle": {"en": "How did late Ottoman writers try to fit capitalism to their own moral and political ideas?", "tr": "Geç dönem Osmanlı yazarları kapitalizmi kendi ahlaki ve siyasi fikirlerine nasıl uydurmaya çalıştı?"},
+"image_query": "Galata Stock Exchange Istanbul 19th century",
+"sources": ["transcript 2024.11.28", "transcript 2024.12.03", "transcript 2024.12.05", "syllabus week 12 (Kılınçoğlu)", "general"]
+}
+]

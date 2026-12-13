@@ -1,0 +1,8 @@
+.claude/
+.impeccable/review/
+__pycache__/
+# course slide extracts and scratch scripts stay local (instructor's material)
+_work/slides/
+_work/genel_C_*.py
+_work/BRIEF.md
+_work/GENEL_BRIEF.md
