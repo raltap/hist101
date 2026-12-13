@@ -281,9 +281,20 @@
   }
 
   /* timeline interaction */
-  svg.addEventListener("click", function (ev) {
+  // clicking in the strip never moves the page; empty space, Esc or "fit all" clears the focus
+  var keepScroll = false;
+  function clearFocus() { if (!S.sel && !S.week) return; S.sel = null; S.week = null; renderTimeline(); }
+  scroller.addEventListener("click", function (ev) {
     if (dragMoved) return;
-    var g = ev.target.closest(".ev"); if (g) location.hash = "#/e/" + g.getAttribute("data-id");
+    var g = ev.target.closest(".ev");
+    if (g) { keepScroll = true; location.hash = "#/e/" + g.getAttribute("data-id"); }
+    else clearFocus();
+  });
+  document.addEventListener("keydown", function (ev) {
+    if (ev.key !== "Escape") return;
+    if ($("rail").classList.contains("open")) { closeRail(); return; }
+    if (ev.target.tagName === "INPUT") return;
+    clearFocus();
   });
   svg.addEventListener("keydown", function (ev) {
     if (ev.key === "Enter" || ev.key === " ") { var g = ev.target.closest(".ev"); if (g) { ev.preventDefault(); location.hash = "#/e/" + g.getAttribute("data-id"); } }
@@ -310,7 +321,7 @@
   });
   $("zoomIn").onclick = function () { zoomTo(S.ppy * 1.4); };
   $("zoomOut").onclick = function () { zoomTo(S.ppy / 1.4); };
-  $("zoomFit").onclick = function () { showSpan(C.span[0], C.span[1], true); };
+  $("zoomFit").onclick = function () { S.sel = null; S.week = null; showSpan(C.span[0], C.span[1], true); };
   $("collapse").onclick = function () { S.closed = !S.closed; store.set("closed", S.closed); applyCollapse(); };
   function applyCollapse() {
     $("strip").classList.toggle("closed", S.closed);
@@ -492,7 +503,8 @@
     renderRail(r);
     if (r.name === "topic" && topicOf(+r.arg)) { var tp = topicOf(+r.arg); showSpan(tp.from - 2, tp.to + 2, true); }
     else { renderTimeline(); if (S.sel && byId[S.sel]) revealYear(byId[S.sel].year); }
-    if (fromNav && lastRoute) { window.scrollTo({ top: 0 }); view.focus({ preventScroll: true }); }
+    if (fromNav && lastRoute && !keepScroll) { window.scrollTo({ top: 0 }); view.focus({ preventScroll: true }); }
+    keepScroll = false;
     lastRoute = r; closeRail();
   }
 
