@@ -354,11 +354,6 @@
       li.innerHTML = '<a href="#/t/' + tp.week + '"' + (cur ? ' aria-current="page"' : "") + '><span class="wk">' + tp.week + '</span><span>' + esc(L(tp.title)) + '</span><span class="cnt">' + done + "/" + evs.length + "</span></a>";
       ol.appendChild(li);
     });
-    $("topicBar").innerHTML = C.topics.map(function (tp) {
-      var cur = route.name === "topic" && route.arg === String(tp.week) || (route.name === "event" && byId[route.arg] && byId[route.arg].week === tp.week);
-      return '<a href="#/t/' + tp.week + '"' + (cur ? ' aria-current="page"' : "") + ' title="' + esc(L(tp.title)) + '"><b>' + tp.week + "</b>" + esc(L(tp.title)) + "</a>";
-    }).join("");
-    var ca = $("topicBar").querySelector("[aria-current]"); if (ca) { var tb = $("topicBar"); tb.scrollLeft = ca.offsetLeft - tb.clientWidth / 2 + ca.offsetWidth / 2; }
     document.querySelectorAll(".view-list a").forEach(function (a) {
       if (a.getAttribute("data-route") === route.name) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
     });
@@ -534,7 +529,6 @@
   $("menuBtn").onclick = function () { if (mobile.matches) openRail(); else setRailOff(false); };
   $("railClose").onclick = function () { if (mobile.matches) closeRail(); else setRailOff(true); };
   $("scrim").onclick = closeRail;
-  $("stripShow").onclick = function () { S.closed = false; store.set("closed", false); applyCollapse(); renderTimeline(); };
   $("menuBtn2").onclick = function () {
     if (mobile.matches) openRail(); else setRailOff(!document.body.classList.contains("rail-off"));
   };
