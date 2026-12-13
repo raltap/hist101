@@ -76,7 +76,10 @@ html{scrollbar-color:#b9b4aa transparent}
 .topic-bar a:hover{background:var(--amber)}
 .topic-bar a[aria-current]{background:var(--madder);border-color:var(--madder);color:#fff}
 .topic-bar a[aria-current] b{color:#fff}
-.strip.closed .tool-group,.strip.closed .thread-keys{display:none}
+.strip-off .strip,.strip-off .topic-bar,.strip-off.rail-off .topic-bar{display:none}
+.strip-reopen{display:none;gap:6px;align-items:center}
+.strip-off .strip-reopen{display:flex}
+.strip-reopen .tool{height:32px}
 
 /* ---------- strip ---------- */
 .strip{border-bottom:3px solid var(--ink);background:var(--paper)}
@@ -278,6 +281,7 @@ html{scrollbar-color:#b9b4aa transparent}
 @media (max-width:560px){
   .terms{grid-template-columns:1fr;gap:2px}.terms dd{margin-bottom:10px}
   .tool.wide span{display:none}
+  .strip-off .bar .menu-btn{display:none}
   .seg .long{display:none}.seg .short{display:inline}
   .seg button{padding:4px 8px}
   .seg button{font-size:12px}

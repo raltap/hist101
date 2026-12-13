@@ -314,6 +314,7 @@
   $("collapse").onclick = function () { S.closed = !S.closed; store.set("closed", S.closed); applyCollapse(); };
   function applyCollapse() {
     $("strip").classList.toggle("closed", S.closed);
+    document.body.classList.toggle("strip-off", S.closed);
     $("collapse").setAttribute("aria-expanded", String(!S.closed));
     $("collapse").querySelector("span").textContent = S.closed ? t("showStrip") : t("hideStrip");
   }
@@ -521,6 +522,10 @@
   $("menuBtn").onclick = function () { if (mobile.matches) openRail(); else setRailOff(false); };
   $("railClose").onclick = function () { if (mobile.matches) closeRail(); else setRailOff(true); };
   $("scrim").onclick = closeRail;
+  $("stripShow").onclick = function () { S.closed = false; store.set("closed", false); applyCollapse(); renderTimeline(); };
+  $("menuBtn2").onclick = function () {
+    if (mobile.matches) openRail(); else setRailOff(!document.body.classList.contains("rail-off"));
+  };
   document.addEventListener("keydown", function (ev) { if (ev.key === "Escape") closeRail(); });
   var rz; window.addEventListener("resize", function () { clearTimeout(rz); rz = setTimeout(renderTimeline, 120); });
   window.addEventListener("hashchange", function () { route(true); });
