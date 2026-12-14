@@ -124,7 +124,7 @@ for gp in sorted(glob.glob(os.path.join(HERE, "genel_*.json"))):
         if i in byid and v.get("detail"): byid[i]["detail"] = v["detail"]
     if g.get("overview"): overview = g["overview"]
 
-course = {"id": "hist101", "code": "HIST 101",
+course = {"id": "hist101", "code": "HIST 101", "endMark": 1923,
           "title": {"en": "History of Modern Turkey I", "tr": "Modern Türkiye Tarihi I"},
           "span": [1768, 1925], "topics": topics, "reigns": reigns, "eras": eras, "lows": lows,
           "threads": threads, "events": ev, "overview": overview}

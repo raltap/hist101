@@ -286,3 +286,5 @@ html{scrollbar-color:#b9b4aa transparent}
 #menuBtn2{margin-left:auto}
 #strip #collapse{margin-left:0}
 .strip-body{padding-bottom:6px}
+.term-seg{display:flex}
+.term-seg button{flex:1;padding:7px 10px;font-size:13.5px}
