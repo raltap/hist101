@@ -288,3 +288,23 @@ html{scrollbar-color:#b9b4aa transparent}
 .strip-body{padding-bottom:6px}
 .term-seg{display:flex}
 .term-seg button{flex:1;padding:7px 10px;font-size:13.5px}
+
+/* key terms in running text */
+abbr.kw{font-weight:700;text-decoration:underline dotted var(--muted);text-decoration-thickness:1px;text-underline-offset:3px;cursor:help}
+/* glossary */
+.view.w-glossary{max-width:1040px}
+.gl-n{font-weight:400;color:var(--muted);font-size:14px}
+.gl-tools{position:sticky;top:0;z-index:2;background:var(--paper,#fbfaf7);padding:10px 0 12px;border-bottom:1px solid var(--line);margin-bottom:8px}
+.gl-tools input{width:100%;max-width:360px;font:inherit;font-size:15px;padding:8px 12px;border:1px solid var(--line);border-radius:6px;background:#fff}
+.gl-az{display:flex;flex-wrap:wrap;gap:2px 4px;margin-top:10px}
+.gl-az a{min-width:26px;padding:3px 6px;text-align:center;font-weight:700;font-size:14px;text-decoration:none;border-radius:4px}
+.gl-az a:hover{background:var(--amber)}
+.gl-letter{font-size:22px;margin:26px 0 6px;padding-bottom:4px;border-bottom:2px solid var(--ink);scroll-margin-top:120px}
+.gl{margin:0}
+.gl-item{display:grid;grid-template-columns:minmax(150px,240px) 1fr;gap:4px 22px;padding:10px 0;border-bottom:1px solid var(--line)}
+.gl-item[hidden],.gl[hidden],.gl-letter[hidden]{display:none}
+.gl dt{font-weight:700}
+.gl dd{margin:0;line-height:1.5}
+.gl-ev{display:block;font-size:13.5px;color:var(--muted);margin-top:4px}
+.gl-ev a{color:inherit}
+@media (max-width:640px){.gl-item{grid-template-columns:1fr}}
