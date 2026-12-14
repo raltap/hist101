@@ -37,3 +37,8 @@ To add a new course (for example HIST 102), create `data/hist102.js` in the same
 - **General knowledge:** some events are written from general historical knowledge. These are marked `general` in `sources` (visible in General mode).
 - **Copyright:** the site contains no copyrighted readings or slides, only summaries and explanations.
 - **Progress:** "read" marks are stored only in the user's own browser.
+
+## HIST 102 (2. dönem)
+- Veri: `_work/hist102/events_*.json`, `topics_*.json`, `overview_A.json` → `python _work/make_data102.py` → `data/hist102.js`.
+- Dönem seçimi: sol menüdeki "1. Dönem / 2. Dönem" düğmeleri ya da `?c=hist102` adres parametresi. Sayfa sadece seçili dönemin verisini yükler.
+- Yeni bir ders eklemek: `data/<id>.js` üret, `index.html` içindeki `HIST_COURSES` listesine ve sol menüdeki dönem düğmelerine ekle.

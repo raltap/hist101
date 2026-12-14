@@ -1,7 +1,15 @@
 /* HIST 101 chronology site. Plain JS, no build step; works from file:// and GitHub Pages. */
 (function () {
   "use strict";
-  var C = window.COURSES.hist101;
+  // course: ?c=hist102 in the URL, else the last one opened, else HIST 101
+  var CID = (function () {
+    var q = (location.search.match(/[?&]c=([\w-]+)/) || [])[1];
+    var last = null; try { last = JSON.parse(localStorage.getItem("hist.course")); } catch (e) {}
+    var id = q || last || "hist101";
+    return window.COURSES[id] ? id : Object.keys(window.COURSES)[0];
+  })();
+  try { localStorage.setItem("hist.course", JSON.stringify(CID)); } catch (e) {}
+  var C = window.COURSES[CID];
   var SVGNS = "http://www.w3.org/2000/svg";
 
   /* ---------- UI strings ---------- */
@@ -29,7 +37,7 @@
       allTitle: "Tüm olaylar", allLede: "Kronolojik liste. Soldaki arama kutusu bu listeyi süzer.",
       generalNote: "Genel görünüm: ders kapsamı dışındaki bağlam olayları ve ayrıntılar da gösteriliyor.",
       courseNote: "Ders kapsamı: sınav için temel olaylar gösteriliyor. Daha fazlası için \"Genel\".",
-      notFound: "Bu sayfa bulunamadı.", overviewNav: "1768: Osmanlı nasıldı?", overviewCta: "Önce bunu oku: 1768'de Osmanlı nasıldı?", periodContext: "Dönemin manzarası", periodStory: "Dönemin hikâyesi", detailTitle: "Ayrıntılı anlatım", genelOnly: "Bu anlatım Genel modunda. Kısa sürümü görmek için üstten Ders kapsamı'nı seç.", reignOf: "Saltanat", concept: "Süreç / kavram", searchFor: "Arama:"
+      notFound: "Bu sayfa bulunamadı.", term1: "1. Dönem", term2: "2. Dönem", overviewNav: "1768: Osmanlı nasıldı?", overviewCta: "Önce bunu oku: 1768'de Osmanlı nasıldı?", periodContext: "Dönemin manzarası", periodStory: "Dönemin hikâyesi", detailTitle: "Ayrıntılı anlatım", genelOnly: "Bu anlatım Genel modunda. Kısa sürümü görmek için üstten Ders kapsamı'nı seç.", reignOf: "Saltanat", concept: "Süreç / kavram", searchFor: "Arama:"
     },
     en: {
       courseTitle: "History of Modern Turkey I", searchPh: "Search events, people, ideas…", topics: "Topics (weeks)", views: "Views",
@@ -54,7 +62,7 @@
       allTitle: "All events", allLede: "Chronological list. The search box on the left filters it.",
       generalNote: "General view: context events and details beyond the course scope are shown.",
       courseNote: "Course scope: the core events for the exam. Switch to \"General\" for more.",
-      notFound: "Page not found.", overviewNav: "1768: the empire at the start", overviewCta: "Start here: what was the Ottoman Empire like in 1768?", periodContext: "The world at that moment", periodStory: "The story of the period", detailTitle: "The full story", genelOnly: "This narrative belongs to the General depth. Choose Course scope at the top for the short version.", reignOf: "Reign", concept: "Process / idea", searchFor: "Search:"
+      notFound: "Page not found.", term1: "Term 1", term2: "Term 2", overviewNav: "1768: the empire at the start", overviewCta: "Start here: what was the Ottoman Empire like in 1768?", periodContext: "The world at that moment", periodStory: "The story of the period", detailTitle: "The full story", genelOnly: "This narrative belongs to the General depth. Choose Course scope at the top for the short version.", reignOf: "Reign", concept: "Process / idea", searchFor: "Search:"
     }
   };
 
@@ -76,10 +84,10 @@
   };
 
   var byId = {};
-  C.events.forEach(function (e) { byId[e.id] = e; e.concept = e.id.indexOf("concept-") === 0; });
+  C.events.forEach(function (e) { byId[e.id] = e; e.concept = e.id.indexOf("concept-") === 0 || e.year < C.span[0]; });
   var chrono = C.events.slice().sort(function (a, b) { return a.year - b.year || (a.concept - b.concept) || a.id.localeCompare(b.id); });
 
-  function t(k) { return UI[S.lang][k] || k; }
+  function t(k) { var o = C.ui && C.ui[S.lang]; return (o && o[k]) || UI[S.lang][k] || k; }
   function L(o) { return o ? (o[S.lang] || o.en || o.tr || "") : ""; }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
   function inScope(e) { return S.depth === "genel" || e.importance >= 3; }
@@ -152,8 +160,8 @@
     });
 
     // axis, collapse mark, reign bands
-    svg.appendChild(el("line", { "class": "ax", x1: 14, x2: X(1923), y1: ax, y2: ax }));
-    svg.appendChild(el("circle", { cx: X(1923), cy: ax, r: 8, fill: "#151515" }));
+    svg.appendChild(el("line", { "class": "ax", x1: 14, x2: X(C.endMark || C.span[1]), y1: ax, y2: ax }));
+    if (C.endMark) svg.appendChild(el("circle", { cx: X(C.endMark), cy: ax, r: 8, fill: "#151515" }));
     C.reigns.forEach(function (r) {
       var g = el("g", { "class": "reign" }), xa = X(r[1]), xb = X(r[2]);
       g.appendChild(el("rect", { x: xa, y: ax + 4, width: Math.max(1, xb - xa - 1), height: 20, fill: r[3] }));
@@ -377,7 +385,7 @@
   };
 
   function vHome() {
-    crumb("<b>HIST 101</b> · " + esc(t("chronology")));
+    crumb("<b>" + esc(C.code) + "</b> · " + esc(t("chronology")));
     var rows = C.topics.map(function (tp) {
       var n = chrono.filter(function (e) { return e.week === tp.week && inScope(e); }).length;
       return '<tr><td>' + tp.week + '</td><td><a href="#/t/' + tp.week + '">' + esc(L(tp.title)) + '</a></td><td>' + tp.from + "–" + tp.to + " · " + n + "</td></tr>";
@@ -432,10 +440,10 @@
 
   function vSultans() {
     crumb("<b>" + esc(t("sultansTitle")) + "</b>");
-    var a = 1774, b = 1923, pct = function (y) { return ((y - a) / (b - a) * 100).toFixed(3) + "%"; };
-    var scale = '<div class="scale"><div></div><div>' + [1780, 1800, 1820, 1840, 1860, 1880, 1900, 1920].map(function (y) { return '<span style="left:' + pct(y) + '">' + y + "</span>"; }).join("") + "</div></div>";
+    var a = Math.floor(C.reigns[0][1]), b = Math.max(Math.ceil(C.reigns[C.reigns.length - 1][2]), C.endMark || 0), lastEnd = C.reigns[C.reigns.length - 1][2], pct = function (y) { return ((y - a) / (b - a) * 100).toFixed(3) + "%"; };
+    var scale = '<div class="scale"><div></div><div>' + (function () { var o = [], st = (b - a) > 90 ? 20 : 10; for (var y = Math.ceil(a / st) * st; y <= b; y += st) o.push(y); return o; })().map(function (y) { return '<span style="left:' + pct(y) + '">' + y + "</span>"; }).join("") + "</div></div>";
     var rows = C.reigns.map(function (r) {
-      var evs = visible().filter(function (e) { return !e.concept && e.year >= r[1] && e.year < (r[2] === 1922 ? 1925 : r[2]); });
+      var evs = visible().filter(function (e) { return !e.concept && e.year >= r[1] && e.year < (r[2] === lastEnd ? r[2] + 3 : r[2]); });
       var pins = evs.map(function (e) { return '<a class="pin" href="#/e/' + e.id + '" style="left:' + pct(e.year) + '" title="' + esc(yearLabel(e) + " · " + L(e.title)) + '" aria-label="' + esc(yearLabel(e) + " " + L(e.title)) + '"></a>'; }).join("");
       var top = evs.filter(function (e) { return e.importance >= 3; }).slice(0, 8).map(function (e) { return '<a href="#/e/' + e.id + '"><b>' + e.year + "</b> " + esc(shortTitle(e)) + "</a>"; }).join("");
       return '<div class="reign-row"><div class="nm">' + esc(r[0]) + "<small>" + Math.floor(r[1]) + "–" + Math.floor(r[2]) + '</small></div><div class="reign-track"><div class="bar-r" style="left:' + pct(r[1]) + ";width:calc(" + pct(r[2]) + " - " + pct(r[1]) + ");background:" + r[3] + '"></div>' + pins + "</div>" + (top ? '<div class="reign-ev">' + top + "</div>" : "") + "</div>";
@@ -445,7 +453,7 @@
 
   function vThreads() {
     crumb("<b>" + esc(t("threadsTitle")) + "</b>");
-    var a = 1768, b = 1925, pct = function (y) { return ((y - a) / (b - a) * 100).toFixed(3) + "%"; };
+    var a = C.span[0], b = C.span[1], pct = function (y) { return ((y - a) / (b - a) * 100).toFixed(3) + "%"; };
     var html = '<h1>' + esc(t("threadsTitle")) + '</h1><p class="lede">' + esc(t("threadsLede")) + "</p>";
     Object.keys(C.threads).forEach(function (k) {
       var th = C.threads[k];
@@ -474,7 +482,7 @@
   function vOverview() {
     var o = C.overview; if (!o) return vMissing();
     crumb("<b>" + esc(L(o.title)) + "</b>");
-    view.innerHTML = '<article class="overview"><h1>' + esc(L(o.title)) + '</h1><p class="meta"><span>1768</span></p><div class="prose">' + paras(L(o.story)) + '</div><p><a class="btn" href="#/t/1"><span>' + esc(t("week")) + ' 1 · ' + esc(L(C.topics[0].title)) + '</span>' + ICON.right + '</a></p></article>';
+    view.innerHTML = '<article class="overview"><h1>' + esc(L(o.title)) + '</h1><p class="meta"><span>' + (o.year || C.span[0]) + '</span></p><div class="prose">' + paras(L(o.story)) + '</div><p><a class="btn" href="#/t/1"><span>' + esc(t("week")) + ' 1 · ' + esc(L(C.topics[0].title)) + '</span>' + ICON.right + '</a></p></article>';
   }
   function vMissing() { crumb(""); view.innerHTML = "<h1>" + esc(t("notFound")) + '</h1><p><a class="btn" href="#/">' + esc(t("chronology")) + "</a></p>"; }
 
@@ -511,7 +519,15 @@
     document.querySelectorAll("[data-i18n-title]").forEach(function (n) { n.title = t(n.getAttribute("data-i18n-title")); n.setAttribute("aria-label", n.title); });
     document.querySelectorAll("[data-i18n-aria]").forEach(function (n) { n.setAttribute("aria-label", t(n.getAttribute("data-i18n-aria"))); });
     document.querySelectorAll("[data-lang]").forEach(function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-lang") === S.lang)); });
-    document.querySelectorAll("[data-depth]").forEach(function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-depth") === S.depth)); });
+    $("brandCode").textContent = C.code;
+  document.title = C.code + " · " + L(C.title) + " · Kronoloji";
+  document.querySelectorAll("[data-course]").forEach(function (b) {
+    var id = b.getAttribute("data-course");
+    if ((window.HIST_COURSES || []).indexOf(id) < 0) { b.disabled = true; }
+    b.setAttribute("aria-pressed", String(id === CID));
+    b.onclick = function () { if (id !== CID) location.href = location.pathname + "?c=" + id + "#/"; };
+  });
+  document.querySelectorAll("[data-depth]").forEach(function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-depth") === S.depth)); });
     applyCollapse();
   }
   document.querySelectorAll("[data-lang]").forEach(function (b) { b.onclick = function () { S.lang = b.getAttribute("data-lang"); store.set("lang", S.lang); applyI18n(); renderThreadKeys(); route(false); }; });
