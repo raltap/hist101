@@ -99,7 +99,7 @@ html{scrollbar-color:#b9b4aa transparent}
 .strip.closed .strip-hint{display:none}
 
 /* timeline svg */
-#tl{font-family:var(--sans)}
+#tl{font-family:var(--sans);display:block;margin:0 auto}
 #tl .ax{stroke:var(--ink);stroke-width:3}
 #tl .tick{stroke:var(--ink);stroke-width:1.4}
 #tl .tick.major{stroke-width:2.6}

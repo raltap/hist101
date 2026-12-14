@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Modern Türkiye Tarihi · HIST 101–102 · Kronoloji</title>
 <meta name="description" content="HIST 101–102 History of Modern Turkey: 1768–2002 kronolojisi, olaylar arası neden-sonuç bağlantıları, TR/EN.">
-<link rel="stylesheet" href="css/style.css?v=14">
+<link rel="stylesheet" href="css/style.css?v=15">
 </head>
 <body>
 <a class="skip" href="#view">İçeriğe geç</a>
@@ -82,9 +82,9 @@
     var q = (location.search.match(/[?&]c=([\w-]+)/) || [])[1], last = null;
     try { last = JSON.parse(localStorage.getItem("hist.course")); } catch (e) {}
     var id = window.HIST_COURSES.indexOf(q) >= 0 ? q : (window.HIST_COURSES.indexOf(last) >= 0 ? last : "hist101");
-    document.write('<script src="data/' + id + '.js?v=14"><\/script>');
+    document.write('<script src="data/' + id + '.js?v=15"><\/script>');
   })();
 </script>
-<script src="js/app.js?v=14"></script>
+<script src="js/app.js?v=15"></script>
 </body>
 </html>
