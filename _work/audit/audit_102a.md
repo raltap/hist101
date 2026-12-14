@@ -1,0 +1,155 @@
+# Audit log 102a (hist102, weeks 1-3, topics 1-3, overview)
+
+Patch file: patch_102a.json (55 fields changed: 25 events, 3 topics, overview story). Each line: id, field, what was wrong -> fix.
+
+## Changes
+
+- 1 | story.tr | meta reference 'Ders' -> neutral
+- 1 | story.en | meta reference 'course' -> neutral
+- 2 | story.tr | TR style
+- 2 | story.en | EN style (parity)
+- 2 | story.tr | Libya: lost at Ouchy Oct 1912, not 1911
+- 2 | story.en | Libya: lost at Ouchy Oct 1912, not 1911
+- 2 | story.tr | refugee number: 'millions' overstated for 1912-13; matches event text
+- 2 | story.en | refugee number
+- 2 | story.tr | contested interpretation stated as fact
+- 2 | story.en | contested interpretation stated as fact
+- 3 | story.tr | 1915: death toll aligned with event; both positions on terminology and causes presented
+- 3 | story.en | 1915: death toll aligned with event; both positions presented
+- 3 | story.tr | tone: 'destroyed' -> 'eroded'
+- 3 | story.en | tone
+- overview | story.tr | tone: historian's judgement stated as fact
+- overview | story.en | tone
+- overview | story.tr | padding with no EN counterpart
+- overview | story.en | TR/EN mismatch: sentence missing in EN
+- 1881-public-debt-administration | summary.tr | ungrammatical TR
+- 1881-public-debt-administration | consequence.tr | fact: PDA outlived WWI
+- 1881-public-debt-administration | consequence.en | fact: PDA outlived WWI
+- 1881-public-debt-administration | link_notes.1838-balta-limani-treaty.tr | TR grammar
+- 1889-cup-founded | detail.tr | meta reference to the course
+- 1889-cup-founded | detail.en | meta reference to the course
+- 1900-ottoman-threshold | detail.tr | TR wording
+- concept-world-1900 | consequence.tr | consistency: Ottoman entry was a decision of a few men (week 3)
+- concept-world-1900 | consequence.en | consistency with week 3
+- 1903-baghdad-railway | detail.tr | repeated 'böylece'
+- 1908-bulgaria-bosnia-crises | strip.tr | TR/EN mismatch
+- 1908-bulgaria-bosnia-crises | summary.tr | Crete date uncertain (6 vs 7 Oct)
+- 1908-bulgaria-bosnia-crises | summary.en | Crete date uncertain
+- 1908-bulgaria-bosnia-crises | why.tr | translated-sounding TR
+- 1908-bulgaria-bosnia-crises | detail.tr | Crete date
+- 1908-bulgaria-bosnia-crises | detail.en | Crete date
+- 1908-bulgaria-bosnia-crises | detail.tr | unclear TR
+- 1908-bulgaria-bosnia-crises | detail.en | unclear EN
+- 1908-bulgaria-bosnia-crises | detail.tr | mistranslation ('buyers' for picketers)
+- 1908-bulgaria-bosnia-crises | detail.en | mistranslation
+- 1908-bulgaria-bosnia-crises | detail.tr | TR: 'başta' misuse for 'at first'
+- 1908-bulgaria-bosnia-crises | detail.en | TR/EN mismatch: last TR sentence missing in EN
+- 1908-strike-wave | why.tr | translated-sounding TR
+- 1908-strike-wave | why.en | EN style
+- 1908-young-turk-revolution | why.tr | contradiction: a general was shot at Monastir (detail)
+- 1908-young-turk-revolution | why.en | contradiction with detail
+- 1908-young-turk-revolution | detail.tr | monocausal claim softened
+- 1908-young-turk-revolution | detail.en | softened; TR/EN mismatch (last TR sentence missing in EN)
+- concept-empire-to-republic | strip.tr | unclear abbreviation
+- concept-empire-to-republic | consequence.tr | interpretation flagged as such
+- concept-empire-to-republic | consequence.en | interpretation flagged as such
+- concept-empire-to-republic | detail.tr | tone: sweeping claim on religion softened
+- concept-empire-to-republic | detail.en | tone
+- concept-empire-to-republic | detail.tr | meta reference to the course
+- concept-empire-to-republic | detail.en | meta reference to the course
+- concept-ottomanism-to-turkism | why.tr | unnatural TR
+- concept-ottomanism-to-turkism | detail.tr | fact: idea predates 1908 (Goltz); popularised after
+- concept-ottomanism-to-turkism | detail.en | fact
+- concept-ottomanism-to-turkism | link_notes.1915-armenian-deportations.tr | disputed motive stated as fact
+- concept-ottomanism-to-turkism | link_notes.1915-armenian-deportations.en | disputed motive stated as fact
+- 1909-march-31-incident | consequence.tr | terminology (alaylı)
+- 1909-march-31-incident | terms.2.tr | terminology
+- 1909-march-31-incident | detail.tr | TR/EN mismatch ('many')
+- 1909-march-31-incident | detail.tr | terminology (alaylı)
+- 1909-march-31-incident | detail.tr | translated-sounding TR
+- 1911-tripoli-war | link_notes.1914-ottoman-dreadnoughts.en | fact: Navy Society dates from 1909
+- 1911-tripoli-war | link_notes.1914-ottoman-dreadnoughts.tr | fact: Navy Society dates from 1909
+- 1914-ottoman-dreadnoughts | link_notes.1911-tripoli-war.en | fact
+- 1914-ottoman-dreadnoughts | link_notes.1911-tripoli-war.tr | fact
+- 1912-balkan-wars | why.tr | unnatural TR
+- 1912-balkan-wars | why.tr | unnatural TR
+- 1912-balkan-wars | why.tr | number consistent with detail (hundreds of thousands)
+- 1912-balkan-wars | why.en | number consistent with detail
+- 1912-sopali-elections | detail.tr | July -> October 1912 is months, not weeks
+- 1912-sopali-elections | detail.en | same
+- 1913-babiali-raid | detail.tr | fact: Enver became pasha in Jan 1914
+- 1913-babiali-raid | detail.en | fact
+- concept-national-economy | consequence.tr | sensitive claim attributed and balanced
+- concept-national-economy | consequence.en | sensitive claim attributed and balanced
+- concept-national-economy | link_notes.1915-armenian-deportations.tr | attributed
+- concept-national-economy | link_notes.1915-armenian-deportations.en | attributed
+- concept-national-economy | detail.tr | meta reference to the course
+- concept-national-economy | detail.tr | overgeneralisation
+- concept-national-economy | detail.en | overgeneralisation
+- concept-national-economy | detail.en | meta reference to the course
+- concept-national-economy | detail.en | anachronistic currency in EN ('beş para')
+- concept-women-public-space | why.tr | translated-sounding TR
+- concept-women-public-space | why.en | EN style
+- concept-women-public-space | detail.tr | fact: the party was refused permission, not 'closed'
+- concept-women-public-space | detail.en | fact
+- 1914-german-ottoman-alliance | why.tr | fact: Cemal was pro-Entente in 1914
+- 1914-german-ottoman-alliance | why.en | fact
+- 1914-german-ottoman-alliance | why.tr | 800k of 18.5m is about 4.3 percent
+- 1914-german-ottoman-alliance | why.en | arithmetic
+- 1914-german-ottoman-alliance | detail.tr | disputed: partition at Reval presented as fact
+- 1914-german-ottoman-alliance | detail.en | disputed: partition at Reval presented as fact
+- 1914-german-ottoman-alliance | link_notes.1914-sarajevo-assassination.tr | tone/precision (signed five weeks after Sarajevo)
+- 1914-german-ottoman-alliance | link_notes.1914-sarajevo-assassination.en | tone/precision
+- 1914-sarajevo-assassination | summary.tr | Italy stayed neutral until 1915
+- 1914-sarajevo-assassination | summary.en | Italy stayed neutral until 1915
+- 1914-sarajevo-assassination | why.tr | typo
+- 1914-sarajevo-assassination | detail.tr | Italy stayed neutral
+- 1914-sarajevo-assassination | detail.en | Italy stayed neutral
+- 1914-sarajevo-assassination | link_notes.1914-german-ottoman-alliance.tr | alliance signed five weeks after Sarajevo
+- 1914-sarajevo-assassination | link_notes.1914-german-ottoman-alliance.en | same
+- 1914-sarikamis | why.en | untranslated Turkish in EN
+- 1914-sarikamis | why.tr | accuracy and TR wording
+- 1914-sarikamis | why.en | accuracy (Enver had fought in Libya and the Balkans)
+- 1914-world-war-entry | detail.tr | fact: Cemal and Talat were not the war party in autumn 1914
+- 1914-world-war-entry | detail.en | fact
+- 1915-armenian-deportations | summary.tr | death toll understated vs detail
+- 1915-armenian-deportations | summary.en | death toll understated vs detail
+- 1915-armenian-deportations | why.tr | typo
+- 1915-armenian-deportations | why.tr | motive attributed, not asserted
+- 1915-armenian-deportations | why.en | motive attributed
+- 1915-armenian-deportations | detail.tr | neutral wording: cited in support of the accusation
+- 1915-armenian-deportations | detail.en | neutral wording
+- 1915-armenian-deportations | link_notes.concept-ottomanism-to-turkism.tr | attributed
+- 1915-armenian-deportations | link_notes.concept-ottomanism-to-turkism.en | attributed
+- 1915-armenian-deportations | link_notes.concept-national-economy.tr | attributed
+- 1915-armenian-deportations | link_notes.concept-national-economy.en | attributed
+- 1916-arab-revolt | why.tr | typo (dotted capital I)
+- 1918-mudros-armistice | summary.tr | capitalisation/term
+- 1918-mudros-armistice | consequence.tr | TR wrong form
+- concept-national-economy | year | year 1913 contradicted date_label 1908-... ; set to 1908
+- concept-women-public-space | year | year 1913 contradicted date_label 1908-... ; set to 1908
+
+## Uncertain (not changed)
+
+- 1908-bulgaria-bosnia-crises: exact date of Crete's union declaration (6 or 7 Oct 1908; I removed the day rather than guess).
+- 1914-world-war-entry: Russia's declaration of war is given as 1 November; many sources give 2 November (Gregorian).
+- 1914-sarikamis: army size (about 80,000), loss figures and end date (6 Jan 1915; some sources 17 Jan) vary by source; texts present them as the usual account.
+- 1914-ottoman-dreadnoughts: 'about seven million gold liras' raised by public donations; check against a specialist source. Navy Society dates from 1909, so 'raised money after 1912-1913' is only partly accurate.
+- 1881-public-debt-administration: end date of the PDA (I wrote 'into the early republic'); Tobacco Regie 1883 (concession) vs 1884 (operations).
+- 1838-balta-limani-treaty / 1908-strike-wave: the 'deindustrialisation of crafts after 1838' thesis is contested (e.g. Quataert); texts state it as the main line.
+- 1889-cup-founded: membership listed as including Greeks, Bulgarians and Armenians; true only for a small number, and mostly in the Salonica network.
+- 1909-march-31-incident: 'about ten thousand officers, a third of the corps' purged and 'royal budget cut by two thirds'; verify figures. Hasan Fehmi murder date (6 April).
+- concept-women-public-space: sentence about modernising the curriculum of higher medreses and a compulsory European language does not clearly belong to women's history; check. Nezihe Muhiddin: I changed 'closed' to 'did not allow' (party refused permission in 1923; she left the Turkish Women's Union in 1927) - please confirm wording.
+- concept-national-economy / concept-women-public-space: I set `year` to 1908 to match the date_label (was 1913); please check that the timeline layout still looks right.
+- 1913-babiali-raid: detail of Enver having the word 'ahali' added to the resignation letter rests on memoir evidence.
+- 1915-armenian-deportations: title uses 'yok edilişi / destruction'; consider a more neutral 'tehcir ve toplu kıyımlar' if the instructor prefers. Diyarbakır census (73,000) vs Reşid's figure (120,000) is from one source. Link 1915 -> Mudros (Art. 24) is a weak 'led_to' (a diplomatic reference, not a result).
+- 1918-mudros-armistice: 'in practice a licence for partition' is the standard Turkish-historiography reading; some historians stress that the Allies' use of Art. 7 was opportunistic rather than planned.
+- Topic 2/overview: population 21 million (1906) vs 18.5 million (1914) refers to different borders; the drop is not all war losses.
+- 1911-tripoli-war: Ouchy signed 15 Oct preliminaries / 18 Oct 1912 treaty; date_label uses 18 Oct.
+
+## Observations
+
+- Overall the texts are accurate and well balanced; most problems were small: untranslated or mistranslated words (Enver komutayı kendisi aldı in the EN, 'Alıcılar' for boycott activists, a stray 'kayışı'), and meta references to 'the course'.
+- Main factual risks were Libya being 'lost in 1911', Cemal/Talat described as the pro-war/pro-German group in 1914, Enver becoming pasha, the Reval meeting as a partition discussion, Italy counted among powers at war in 1914, and refugee numbers for 1912-13.
+- 1915 was kept balanced: death toll range, both terminologies, and both explanations of motive; motive claims are now attributed ('many historians') instead of asserted.
+- Recommend a final read of week 3 detail texts for repeated use of 'the Unionists' wish' language.
