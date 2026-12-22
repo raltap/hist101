@@ -1,0 +1,941 @@
+{
+ "events": {
+  "concept-sadik-rifat-pasa": {
+   "why": {
+    "tr": "Devleti güçlü kılan nedir? Askerî reformla geçen onlarca yıldan sonra Sadık Rıfat cevabı başka yerde arıyordu. Viyana'da elçiyken Avrupa devletlerini yakından gördü ve güçlerinin, halkın can ve mal güvenliğinden beslendiği sonucuna vardı: güvende olan insan üretir, nüfus ve vergi artar. Bu fikir Mustafa Reşid Paşa'nın çevresine uyuyordu; çünkü paşalar da keyfî ceza ve müsadereden (malın devletçe alınması) korunmak istiyordu. 1840'ların hizip kavgasında Rıfat, Reşid'in yanında yer aldı ve arka planda kalıp yeni düzenin kurallarını yazanlardan oldu.",
+    "en": "What makes a state strong? After decades of military reform, Sadık Rıfat looked for the answer elsewhere. As ambassador in Vienna he watched European states closely and concluded that their strength grew from the security of people's lives and property: safe people produce, and population and taxes rise. The idea suited Mustafa Reşid Pasha's circle, because officials too wanted protection from arbitrary punishment and confiscation (müsadere, the state seizing property). In the faction fights of the 1840s Rıfat stood with Reşid, and he was one of those who worked in the background writing the rules of the new order."
+   },
+   "detail": {
+    "tr": "Sadık Rıfat Paşa (ö. 1857), Tanzimat tarihinde adı az anılan ama kalemi çok çalışan devlet adamlarındandır. Mustafa Reşid Paşa'nın yetiştirdiği ve yanında tuttuğu bir isimdi. Viyana'da yaklaşık üç yıl elçilik yaptı; dönemin Avrupa diplomasisinin merkezindeki isim olan Avusturya başbakanı Metternich'le yakından temas etti. Avrupa'nın hâli üzerine meşhur risalesini de 1837'de orada yazdı.\nRisalenin mantığı basittir. Avrupa devletleri yalnız ordularıyla güçlü değildir. Canından ve malından emin olan insan çalışır, ürettikçe zenginleşir, nüfus artar, vergi gelir, devlet güçlenir. Güvenlik yoksa insan üretmez, elindekini saklar. Demek ki reformun başlangıcı ordu ya da yeni vergi değil, hukuktur. Bu, 1839'da Gülhane'de can, mal ve namus güvenliği olarak verilen vaatlerle neredeyse birebir örtüşür. Rıfat'ın Gülhane metninin hazırlanmasında etkili olmuş olması kuvvetle muhtemeldir. Üstelik Avrupa, körü körüne kopyalanacak bir yabancı model olarak değil, İslam düzeninin de istediği adaletin uygulandığı yer olarak sunulur; Tanzimat'ın ihya (yeniden canlandırma) dili buradan beslenir. Kısacası güvenlik yalnız bireyin rahatı değil, hazinenin ve ordunun da kaynağıdır; devletin çıkarı ile halkın korunması aynı yere çıkar.\nRifat yalnız fikir yazmadı. Devletin en yüksek kurulu olan Meclis-i Vâlâ-yı Ahkâm-ı Adliye'ye birkaç kez başkanlık etti, nizamnameler ve reform layihaları (öneri raporları) kaleme aldı. Öteki Tanzimat paşaları geride bu kadar yazı bırakmadığı için, ilk dönemin hukuk dönüşümünü büyük ölçüde onun mektupları ve muhtıralarından izleyebiliyoruz.\nAçtığı soru da önemlidir. Güvenliği hukuka bağlarsanız, o hukuku kim koruyacaktır: sultanın ve paşaların iyi niyeti mi, yoksa onları denetleyen bir meclis mi? Bir sonraki kuşak, Yeni Osmanlılar, tam bu soruyu soracaktır.",
+    "en": "Sadık Rıfat Pasha (d. 1857) is a statesman who is rarely named in Tanzimat history but who wrote a great deal. He was a protégé and ally of Mustafa Reşid Pasha. He spent about three years as ambassador in Vienna, in close contact with Metternich, the Austrian chancellor at the centre of European diplomacy. There, in 1837, he wrote his well-known essay on the condition of Europe.\nIts logic is simple. European states are not strong only because of their armies. People who are sure of their lives and property work, grow richer as they produce, population rises, taxes come in and the state grows strong. Without security people do not produce, and they hide what they have. So reform does not begin with the army or a new tax. It begins with law. This matches, almost point by point, the promises of security of life, property and honour made at Gülhane in 1839, and it is very likely that Rıfat influenced that text. Europe also appears not as a foreign model to copy blindly, but as a place where the justice that Islamic order itself demands is being practised. The Tanzimat language of revival (ihya) draws on this. In short, security is not only the comfort of the individual but also the source of the treasury and the army; the interest of the state and the protection of the people lead to the same place.\nRıfat did more than write ideas. He several times chaired the Supreme Council of Judicial Ordinances (Meclis-i Vâlâ), the highest council of the government, and he drafted regulations and reform proposals. Other Tanzimat pashas left much less writing behind, so his letters and memoranda are one of our best windows on the early legal changes.\nHe also opened a question. If security depends on law, who protects the law: the goodwill of the sultan and the pashas, or an assembly that controls them? The next generation, the Young Ottomans, would ask exactly this."
+   },
+   "sources": [
+    "slides: 4th week (Mustafa Reşid with Sadık Rıfat)",
+    "general",
+    "lecture 2025-10-21"
+   ]
+  },
+  "concept-tanzimat-bureaucracy": {
+   "summary": {
+    "tr": "1839'dan sonra asıl iktidar padişahtan Bâb-ı Âli'ye, yani sadrazamlık çevresindeki bürokrasiye geçti. Devleti Mustafa Reşid, Âli ve Fuad Paşa yönetti. 18. yüzyıl sonunda yaklaşık 2.000 olan kâtip sayısı 1880'lerde 35.000'e ulaştı.",
+    "en": "After 1839 real power moved from the sultan to the Sublime Porte, the bureaucracy around the grand vizier. Mustafa Reşid, Âli and Fuad Pasha ran the state. The number of scribes grew from about 2,000 at the end of the 18th century to 35,000 by the 1880s."
+   },
+   "why": {
+    "tr": "II. Mahmud devleti kişisel iradesiyle yönetmişti; halefleri Abdülmecid (tahta çok genç çıktı) ve Abdülaziz siyasetin içinde onun yarısı kadar bile olmadı. Boşluğu, Mahmud'un kurduğu nezaretlerde (bakanlık) ve meclislerde yetişen memurlar doldurdu. Sürekli artan yönetmelik ve yazışmayı yürütmek için okumuş kadro gerekiyordu; rüşdiyeler (ortaokul) ve 1859'da Mülkiye bunun için açıldı. Ama ortada tek sesli bir devlet yoktu: paşalar kendi adamlarıyla hizipler kuruyor, büyük elçiliklerle ittifak yapıyordu. Kazanan hizip iktidarı paylaşmak istemedi. Soyu onlara hak vermeyen birkaç paşanın padişahı bile yönlendirmesi, sultanlıktan daha da zor savunulan bir yönetimdi.",
+    "en": "Mahmud II had ruled through his own will; his successors Abdülmecid (who came to the throne very young) and Abdülaziz were not even half as involved. The gap was filled by officials trained in the ministries and councils Mahmud had created. Running the growing mass of regulations and correspondence needed educated staff, so rüşdiye (secondary) schools and, in 1859, the Mülkiye (school of civil service) were opened. But the state did not speak with one voice: pashas built factions of their own people and allied with foreign embassies. The winning faction did not want to share power. A few pashas with no dynastic claim, steering even the sultan, were even harder to justify than a sultan's rule."
+   },
+   "detail": {
+    "tr": "Tanzimat'ın en kalıcı sonuçlarından biri iktidarın el değiştirmesidir. Asıl hükümet, saraydan Bâb-ı Âli'ye geçti. Bâb-ı Âli aslında sadrazamın çalıştığı binaydı; zamanla bugün \"Ankara\" dendiğinde anlaşılan şey gibi, hükümetin ve bütün bürokrasinin adı oldu. Padişahlar ise giderek Avrupai bir saray hayatına çekildi.\nBu bürokrasi tek parça değildi. 1840'larda Mustafa Reşid Paşa, daha yaşlı ve asker kafalı saydığı paşaları, özellikle Hüsrev ve Âkif Paşa'yı tasfiye etti. 1840 tarihli yeni ceza kanununa dayanarak yolsuzluktan yargılandılar; bu kadar yüksek rütbeli adamların mahkeme önüne çıkarılması yeni bir şeydi. İşin içinde hesaplaşma da vardı: Âkif, Reşid'in hamisi Pertev Paşa'nın 1837'deki ölümünden sorumlu tutuluyordu. Hizipler dış politikaya da bağlıydı. Hüsrev Rusya'ya, Reşid İngiltere'ye yakındı. 1850'lerin ortasında Fransa'ya yakın Âli ve Fuad Paşalar öne geçti. 1856'dan 1871'e kadar biri sadrazam olunca öteki çoğu zaman Hariciye'yi (dışişleri) aldı. İyi diplomat ve iyi hukukçuydular, ama gücü paylaşmayı sevmezlerdi. Eleştirmenleri bu düzene \"bürokratik istibdat\", yani paşaların keyfî yönetimi dedi.\nAşağıda ise yeni bir toplumsal sınıf doğuyordu. Maaşını devletten alan, İstanbul hayatını değiştiren kalabalık bir memur orta sınıfı ortaya çıktı; sivil memur ile asker ayrımı belirginleşti. Eskiden kâtipler de paşalar da \"askerî\" denen yönetici zümreden sayılırdı. Yine de eski usuller bir gecede kaybolmadı. Paşalar kalabalık konaklarını, yani kendilerine bağlı insan ağlarını koruyor, genç memurlar kurallar kadar bu himaye ilişkileriyle yükseliyordu. Yüksek maaşlar da bu kalabalığı geçindirmeye yarıyor ve hazineye ağır bir yük bindiriyordu.\nSonuç iki yönlüydü. Merkez, imparatorluğu daha düzenli kaydeden ve yöneten bir makineye dönüştü. Ama gücü denetleyen bir kurum yoktu; aynı okullardan çıkan bazı genç memurlar bunu eleştirmeye başladı.",
+    "en": "One of the most lasting results of the Tanzimat was a change of hands in power. Real government moved from the palace to the Sublime Porte (Bâb-ı Âli). This was at first the building where the grand vizier worked; in time it became the name for the government and the whole bureaucracy, as people now say \"Ankara\". The sultans withdrew more and more into a European-style palace life.\nThis bureaucracy was not one block. In the 1840s Mustafa Reşid Pasha removed older, military-minded pashas, above all Hüsrev and Akif. Relying on the new penal code of 1840, they were tried for corruption; putting men of such rank before a court was something new. There was also revenge in it: Akif was blamed for the death in 1837 of Reşid's patron, Pertev Pasha. Factions were also tied to foreign policy. Hüsrev was close to Russia, Reşid to Britain. In the mid-1850s Âli and Fuad Pasha, who were close to France, moved ahead. From 1856 to 1871, when one was grand vizier the other usually took the foreign ministry. They were skilled diplomats and lawmakers, but they did not like to share power. Their critics called this \"bureaucratic despotism\", the arbitrary rule of the pashas.\nLower down a new social class was born. A large middle class of officials, paid by the state, changed the life of Istanbul, and civil servants became clearly separate from soldiers. Before, scribes and pashas had all counted as members of the askeri (the ruling, tax-exempt class). Yet old habits did not vanish overnight. Pashas kept large households, networks of dependants, and young officials rose through these patronage ties as much as through rules. High salaries helped to support these households and weighed heavily on the treasury.\nThe result had two sides. The centre became a machine that recorded and ran the empire more systematically. But no institution checked its power, and some young officials from the same schools began to say so."
+   },
+   "sources": [
+    "slides: 4th week (bureaucracy and factions)",
+    "transcript 2024.11.14",
+    "lecture 2025-10-21",
+    "lecture 2025-10-23"
+   ]
+  },
+  "1853-crimean-war": {
+   "why": {
+    "tr": "Savaşın adı Kırım ama meselesi Kırım değildi: gayrimüslim Osmanlı tebaasını kimin \"koruyacağı\" sorusuydu. Fransa Katolikler, Rusya Ortodokslar adına hak iddia ediyordu ve Kutsal Yerler'deki anahtar-ayrıcalık kavgası kıvılcım oldu. Rusya bunu bahane edip Eflak ve Boğdan'a (bugünkü Romanya) girince, iş iki devletin davası olmaktan çıktı: İngiltere ve Fransa, Rusya'nın Boğazlar'a ve Akdeniz'e yaklaşmasını güç dengesi için tehlikeli görüyordu. Osmanlı bu yüzden tek başına değildi. Ama müttefik desteğinin bedeli de vardı: borç, gayrimüslimler konusunda reform sözü ve Avrupa'nın iç işlerine daha yakından bakması.",
+    "en": "The war is named after the Crimea, but the Crimea was not its cause: the question was who would \"protect\" the non-Muslim subjects of the empire. France claimed rights for Catholics, Russia for the Orthodox, and a quarrel over keys and privileges at the Holy Places was the spark. When Russia used it to move into Wallachia and Moldavia (today's Romania), it stopped being a two-state dispute: Britain and France saw a Russian advance toward the Straits and the Mediterranean as a danger to the balance of power. So the Ottomans did not stand alone. Allied help had a price, though: debt, a promise of reform for non-Muslims and closer European attention to domestic affairs."
+   },
+   "detail": {
+    "tr": "Kırım Savaşı'nın kökünde Şark Meselesi vardı: Osmanlı zayıfladıkça büyük devletler bu toprakların ne olacağı konusunda yarışıyordu. Doğrudan neden, Kudüs ve Beytüllahim'deki Kutsal Yerler'di. Fransa Katoliklerin, Rusya ise Küçük Kaynarca'dan (1774) beri Ortodoks tebaanın hamisi olduğunu öne sürüyordu. 1853'te Rus elçisi Prens Mençikov Ortodokslar için antlaşmayla güvence istedi. Bunu kabul etmek egemenliği fiilen paylaşmak demekti; Bâb-ı Âli reddetti. Rusya Temmuz 1853'te Eflak ve Boğdan'a girdi, Osmanlı ekimde savaş ilan etti, kasımda Rus donanması Sinop'ta Osmanlı filosunu yok etti.\nİngiltere ve Fransa 1854'te, Sardinya (Savoy) 1855'te Osmanlı'nın yanında savaşa katıldı. Ağırlık Sivastopol kuşatmasındaydı. Sanayi çağının ilk büyük savaşlarından biriydi: yeni tüfekler ve gelişen ikmal kayıpları büyüttü; telgraf sayesinde cephe haberleri İstanbul'a hemen ulaştı, halk savaşı gazetelerden gün gün izleyebildi. Florence Nightingale'in İstanbul'da örgütlediği hemşirelik ve yardım çalışması, modern sivil yardımın erken örneklerinden sayılır.\nSavaşın az konuşulan etkisi İstanbul'un gündelik hayatındadır. Üç yıl boyunca binlerce Fransız, İngiliz ve Sardinyalı asker, muhabir, doktor ve diplomat şehirden geçti ya da orada kaldı. Zaten kozmopolit olan başkent Avrupalılarla daha yakından kaynaştı. Giyim, tüketim ve adap değişti: elit erkekler ceket-pantolon, kravat ve bastonla, orta ve üst sınıf kadınlar Paris modasıyla daha çok görünür oldu. Ahmed Cevdet Paşa, hatıralarında özel hayattaki alışkanlıkların bile değiştiğini not eder.\n1856 Paris Antlaşması Karadeniz'i tarafsızlaştırdı, Osmanlı'yı Avrupa devletler topluluğuna kabul etti ve toprak bütünlüğünü güvenceye aldı. Karşılığında gayrimüslimlerin durumunu düzeltme taahhüdü doğdu. 1854'te ilk dış borç da alınmıştı. Güvence kâğıt üzerinde sağlamdı, ama ne kadar süreceği Avrupa siyasetine bağlıydı.",
+    "en": "At the root of the Crimean War lay the Eastern Question: as the Ottomans weakened, the great powers competed over what would happen to their lands. The direct cause was the Holy Places in Jerusalem and Bethlehem. France claimed to protect the Catholics, and Russia had claimed since Küçük Kaynarca (1774) to protect the Orthodox. In 1853 the Russian envoy Prince Menshikov demanded a treaty guarantee for the Orthodox. Accepting would have meant sharing sovereignty, so the Porte refused. Russia entered Wallachia and Moldavia in July 1853, the Ottomans declared war in October, and in November the Russian fleet destroyed an Ottoman squadron at Sinop.\nBritain and France joined the Ottomans in 1854, Sardinia (Savoy) in 1855. The fighting centred on the siege of Sevastopol. It was one of the first great wars of the industrial age: new rifles and better supply made it more deadly, and the telegraph brought news to Istanbul at once, so people could follow the war day by day in newspapers. The nursing and relief work that Florence Nightingale organised in Istanbul is seen as an early example of modern humanitarian aid.\nA less discussed effect was on daily life in Istanbul. For three years thousands of French, British and Sardinian soldiers, reporters, doctors and diplomats passed through or stayed in the city. The capital, already cosmopolitan, mixed with Europeans more closely. Dress, consumption and manners changed: elite men appeared in two-piece suits, ties and walking sticks, and middle- and upper-class women followed Paris fashion. Ahmed Cevdet Pasha notes in his memoirs that even private habits changed.\nThe Treaty of Paris of 1856 neutralised the Black Sea, admitted the Ottomans to the European concert of states and guaranteed their territory. In return came a commitment to improve the position of non-Muslims. The first foreign loan had also been taken in 1854. The guarantee looked firm on paper, but how long it lasted depended on European politics."
+   },
+   "sources": [
+    "slides: 4th week (Crimean War)",
+    "transcript 2024.11.07",
+    "transcript 2024.11.14",
+    "lecture 2025-10-23",
+    "lecture 2025-11-13"
+   ]
+  },
+  "1856-islahat-edict": {
+   "why": {
+    "tr": "Zamanlamayı Paris barış görüşmeleri belirledi. Bâb-ı Âli, Avrupalıların gayrimüslimler için reform isteyeceğini ve bunu antlaşmaya yazabileceğini gördü; onlardan önce davranıp fermanı kendisi ilan etti. Böylece hem Rusya'nın elindeki \"Ortodoksların koruyucusu\" kozunu zayıflatacak hem de Avrupa devletler topluluğuna eşit ortak olarak girecekti. İkinci etken içerideydi: eski düzende Müslüman askerlik yapar ve devlet hizmetinde öne geçer, gayrimüslim cizye öder ve kendi cemaat hukukuyla yaşardı; yabancı ticaret ve diplomasi arttıkça bu ayrımı savunmak zorlaşıyordu. 1839 ile karıştırmayın: Gülhane herkese adalet vaat etmiş, eşitlik (müsavat) sözünü hiç kullanmamıştı.",
+    "en": "The Paris peace talks set the timing. The Porte saw that the Europeans would demand reform for non-Muslims and might write it into the treaty, so it acted first and proclaimed the edict itself. This would weaken Russia's card as \"protector of the Orthodox\" and let the empire enter the European concert as a partner. A second factor was inside: in the old order Muslims served in the army and came first in state service, while non-Muslims paid the cizye (poll tax) and lived under their own community law; as foreign trade and diplomacy grew, this division became harder to defend. Do not confuse it with 1839: Gülhane promised justice for all and never used the word equality (müsavat)."
+   },
+   "detail": {
+    "tr": "Islahat Fermanı, Gülhane'nin söylemediği şeyi söyledi: Müslim ve gayrimüslim eşittir. Kırım Savaşı biterken müttefikler, barış masasına oturmadan önce gayrimüslimlerin durumunu düzelten bir belge bekliyordu. Âli ve Fuad Paşaların mimarlığını yaptığı ferman Şubat 1856'da ulema, patrikler, cemaat temsilcileri ve elçiler önünde okundu; Paris Antlaşması'ndan kısa süre önce.\nGetirdikleri somuttu. Gayrimüslimlerden alınan cizye kaldırıldı. Devlet okulları ve memuriyet onlara açıldı. Onları küçük düşüren sözlerle anmak yasaklandı. Herkes eşit olunca askerlik de herkesin yükü sayıldı. Uygulamada ise gayrimüslimler bedel-i askerî (askerlik yerine yıllık vergi) ödedi: devlet onları silahlandırmaya pek istekli değildi, onlar da orduya gitmek istemiyordu. Müslümanlar da bedelle kurtulabilirdi, ama çok daha pahalıya. Askere gidecek gençler her yerde kura ile seçildiği için yük yine ağırlıkla Müslüman köylerine bindi.\nTepkiler iki taraftan geldi. Ahmed Cevdet Paşa, Müslümanların \"artık gâvura gâvur denmeyecek mi\" diye yakındığını aktarır; birçoğu üstün konumunu yitirdiğini düşündü. Gayrimüslimler de tek blok değildi. Rum Ortodokslar kendilerini cemaatlerin en üstünü sayar, eski ayrıcalıklarını korumak isterdi; herkesle aynı sıraya girmek onları memnun etmedi. Ferman, cemaatlerden ayrıcalıklarını gözden geçirmelerini de istiyordu; 1860'ların cemaat nizamnameleri buradan çıktı. Müslümanlar için mesele yalnız sözler değildi: askerde ölen, tarlasını boş bırakan onlarken ayrıcalığın karşı tarafa verildiği düşünülüyordu.\nAnlamı büyüktü ama çelişkiliydi. Eşitlik artık yazılı hukuktaydı ve aynı zamanda uluslararası bir söz hâline gelmişti: Avrupa tutulup tutulmadığına bakacaktı. Üstelik 1856'yı 1839'dan 1876'ya uzanan hazır bir planın ara durağı gibi okumak yanıltır. Gülhane'yi yazanlar 1856'yı, fermanı yazanlar da anayasayı bilmiyordu. Her metin kendi krizinin, kendi hizip pazarlıklarının ve dış baskının ürünüydü.",
+    "en": "The Reform Edict said what Gülhane had not: Muslims and non-Muslims are equal. As the Crimean War ended, the allies expected a document improving the position of non-Muslims before the peace talks. The edict, whose architects were Âli and Fuad Pasha, was read in February 1856 before the ulema, patriarchs, community leaders and ambassadors, shortly before the Treaty of Paris.\nWhat it brought was concrete. The cizye, the poll tax on non-Muslims, was abolished. State schools and public office were opened to them. Insulting words for them were banned. Since all were equal, military service became everyone's burden. In practice non-Muslims paid the bedel-i askeri (a yearly tax instead of service): the state was not keen to arm them, and they did not want to serve. Muslims could also buy their way out, but at a much higher price. Recruits were chosen by drawing lots, and the burden still fell mainly on Muslim villages.\nReactions came from both sides. Ahmed Cevdet Pasha reports Muslims complaining, \"Can we no longer call an infidel an infidel?\"; many felt they had lost their higher place. Non-Muslims were not one block either. The Greek Orthodox saw themselves as first among the communities and wanted to keep old privileges; standing in the same line as everyone else did not please them. The edict also asked the communities to review their privileges, and the community regulations of the 1860s came from this. For Muslims it was not only a matter of words: they were the ones dying as soldiers and leaving fields empty, and now it seemed that the advantage had gone to the other side.\nIts meaning was large but contradictory. Equality was now in written law, and it had also become an international promise: Europe would watch whether it was kept. It is also misleading to read 1856 as one stop on a ready plan from 1839 to 1876. The authors of Gülhane did not know about 1856, and the authors of this edict did not know about the constitution. Each text came from its own crisis, its own bargaining between factions and its own foreign pressure."
+   },
+   "myth": {
+    "claim": {
+     "tr": "Gülhane, Islahat ve Kanun-ı Esasi baştan planlanmış tek bir reform programının sıralı adımlarıdır; Gülhane de eşitlik vaat etmiştir.",
+     "en": "Gülhane, the Reform Edict and the Constitution were planned steps of one programme, and Gülhane already promised equality."
+    },
+    "answer": {
+     "tr": "Gülhane'de eşitlik (müsavat) sözü yoktur; adalet ve güvenlik vaadi vardır. Üç metin, sonucu önceden bilmeyen farklı kadroların hizip mücadelesi, pazarlık ve Avrupa baskısı altında verdiği ayrı cevaplardır.",
+     "en": "Gülhane does not mention equality (müsavat); it promises justice and security. The three texts were separate answers given under factional fights, bargaining and European pressure, by people who did not know what would come next."
+    }
+   },
+   "sources": [
+    "slides: 4th week (legal reforms, Reform Edict)",
+    "transcript 2024.11.07",
+    "transcript 2024.11.14",
+    "transcript 2024.11.19",
+    "lecture 2025-10-21",
+    "lecture 2025-11-13"
+   ]
+  },
+  "1859-kuleli-plot": {
+   "why": {
+    "tr": "Şeyh Ahmed, Kırım'a gönüllü toplayıp devlet için savaşmış bir adamdı. İstanbul'a dönünce gördüğü şey israf, lüks, Avrupalılaşan bir elit ve kulağa gelen ama tutulmayan vaatlerdi. Islahat Fermanı birçok Müslümanda üstünlüğünü yitirme duygusu yaratmıştı. Üstelik şikâyet edecek bir meclis ya da serbest basın yoktu; muhalefet bu yüzden gizli cemiyete ve komploya dönüştü. İlginç olan dili: sanıklar adalet, hakkaniyet, temsil ve şeriata uyulmamasından yakındı, yani Tanzimat'ı kendi vaatleriyle suçladılar.",
+    "en": "Şeyh Ahmed had raised volunteers for the Crimea and fought for the state. Back in Istanbul he saw waste, luxury, a westernising elite and promises that were announced but not kept. The Reform Edict had left many Muslims feeling that they had lost their place. There was also no assembly and no free press to complain to, so opposition turned into a secret society and a plot. Its language is the striking part: the accused spoke of the lack of justice, fairness, representation and respect for the sharia, so they judged the Tanzimat by its own promises."
+   },
+   "detail": {
+    "tr": "1859'da ortaya çıkarılan Kuleli Vakası, Tanzimat döneminde Müslümanlardan hükümete karşı bilinen ilk örgütlü kalkışma girişimidir. Adını, tutukluların sorgulandığı Kuleli Kışlası'ndan alır.\nBaşında genç bir adam, Nakşibendî çevresinden Şeyh Ahmed Efendi vardı. İyi eğitimli bir âlimdi; Macar şarkiyatçı Vámbéry, Arapça ve Farsça klasikleri ondan okuduğunu hatıralarında anlatır. Kırım Savaşı'nda yaklaşık 3.000 gönüllüyle cepheye gitmişti. Dönüşte başkentte hayal ettiği devleti bulamadı: israf, gösterişli tüketim, hızlı Avrupalılaşma onu rahatsız etti.\nÇevresine toplananlar tek tip değildi: bazı memurlar ve subaylar, medrese mensupları, Balkanlar'dan ve Kafkasya'dan gelen Müslüman muhacirler. Fedailer Cemiyeti denen bu grubun, padişahı ortadan kaldırıp yönetimi bir meclise bırakmayı düşündüğü ileri sürülür. Planın ne kadar olgunlaştığı belli değildir; bildiklerimiz büyük ölçüde soruşturma kayıtlarından gelir. Kayıtlarda ortak şikâyetler nettir: adaletsizlik, hakkaniyetsizlik, temsil yokluğu, şeriattan uzaklaşma. Sorumlu olarak Tanzimat gösterilir, ama kullanılan ölçüler de Tanzimat'ın adalet vaadinden beslenir.\nCezalar da dönemi anlatır. Böyle bir girişim normalde idamla sonuçlanabilirdi. Hükümet yeni tepkileri kışkırtmaktan çekindi ve ölüm cezaları sürgüne çevrildi. Şeyh Ahmed'in yıllar sonra Magosa'da sürgündeki Namık Kemal'le tanışıp iyi anlaştığı anlatılır.\nKuleli küçük bir komploydu ama bir işaretti. Hoşnutsuzluk yalnız gayrimüslim tebaada ve uzak vilayetlerde değil, başkentin Müslümanları arasında da vardı. Sonraki yirmi yılda hükümeti ya da hanedanı devirmeyi hedefleyen başka planlar da çıkacak; aynı şikâyetlerin bir kısmını Yeni Osmanlılar gazeteyle savunacaktır. Devletin vaat ettiği ile yaptığı arasındaki mesafe açıldıkça, o vaatleri ezberleyen halk hesap sormaya başlıyordu. İlan edilen her ferman, tutulmadığında eleştirinin ölçüsü hâline geliyordu.",
+    "en": "The Kuleli Incident, uncovered in 1859, is the first known organised attempt by Muslims of the Tanzimat period to rise against the government. It takes its name from the Kuleli Barracks, where the suspects were questioned.\nIts leader was a young man, Şeyh Ahmed Efendi, from Naqshbandi circles. He was a well-educated scholar; the Hungarian orientalist Vámbéry writes in his memoirs that he studied Arabic and Persian classics with him. He had gone to the Crimean front with about 3,000 volunteers. Back in the capital he did not find the state he had imagined: waste, showy consumption and fast westernisation disturbed him.\nThose who gathered around him were mixed: some officials and officers, men from the madrasas (religious colleges), and Muslim refugees from the Balkans and the Caucasus. The group, called the Society of Devotees, is said to have planned to remove the sultan and hand government to a council. How developed the plan was is unclear, since most of what we know comes from the investigation. The shared complaints in the records are clear: injustice, unfairness, no representation, distance from the sharia. The Tanzimat is named as the culprit, yet the standards used also draw on the Tanzimat's promise of justice.\nThe punishment tells us about the time too. Such an attempt could normally end in execution. The government was afraid of provoking more reaction, and the death sentences were turned into exile. It is told that years later Şeyh Ahmed met Namık Kemal, then in exile at Famagusta, and that the two got on well.\nKuleli was a small plot but a sign. Discontent existed not only among non-Muslims and in distant provinces but also among Muslims in the capital. More plans against the government or the dynasty would appear in the next twenty years, and the Young Ottomans would defend some of the same complaints through newspapers. As the distance grew between what the state promised and what it did, people who had learnt those promises began to ask for an account. Every edict, when not kept, became a standard for criticism."
+   },
+   "sources": [
+    "slides: 4th week (Kuleli Plot)",
+    "lecture 2025-10-23"
+   ]
+  },
+  "1860-lebanon-civil-strife": {
+   "why": {
+    "tr": "Lübnan'da kavganın birkaç katmanı vardı: Mehmed Ali Paşa ile İstanbul arasındaki savaşlar bölgenin eski dengesini bozmuş, Kitab-ı Mukaddes coğrafyasına akan Katolik ve Protestan misyonerler cemaat sınırlarını keskinleştirmiş, toprak ve vergi gerilimi eklenmişti. Büyük güçlerin hemen devreye girmesi, her cemaatin dışarıda bir \"hami\" bulabilmesindendi. Girit, Eflak ve Boğdan'da ise ortak nokta şuydu: idari kötüye kullanım ve vergi şikâyeti olan isyancılar, Tanzimat'ın adalet ve temsil vaatlerini hatırlatıyordu. Devlet söz verdiği için artık o söze göre yargılanabiliyordu.",
+    "en": "In Lebanon the conflict had several layers: the wars between Mehmed Ali Pasha and Istanbul had broken the old local balance, Catholic and Protestant missionaries flocking to the lands of the Bible had sharpened community lines, and tension over land and taxes came on top. The great powers stepped in quickly because each community could find a \"protector\" abroad. Crete, Wallachia and Moldavia share another point: rebels with complaints about bad administration and taxes reminded the state of the Tanzimat's promises of justice and representation. Because the state had made a promise, it could now be judged by it."
+   },
+   "detail": {
+    "tr": "Tanzimat'ın ilk sınavlarından biri Cebel-i Lübnan'dı (Lübnan Dağı). Hristiyan Marunîler ile Dürzîler burada yüzyıllardır yan yana yaşıyordu. 1830'larda Mısır yönetimi ve ardından Osmanlı'nın dönüşü için yapılan savaşlar halkı silahlandırdı, eski düzeni bozdu. Misyoner faaliyeti hızla arttı. 1841'den itibaren mezhep çatışmaları başladı; İstanbul üst düzey paşalar gönderdi, dağı iki kaymakamlığa böldü, ama sorun sönmedi. 1860'ta şiddet katliama döndü, binlerce Hristiyan öldürüldü ve olaylar Şam'a sıçradı. Fransa asker gönderdi; 1861'de dağ, büyük güçlerin onayıyla Hristiyan bir mutasarrıfın (ayrıcalıklı sancak valisi) yönettiği özel bir idareye dönüştü.\nGirit'te 1866-69 isyanı Yunanistan'la krize yol açtı; Atina adayı kendine katmak istiyordu. Ama bu kez Avrupa basınının önemli bir bölümü Yunanistan'dan bıkmıştı ve büyük güçler Osmanlı'nın aleyhine müdahaleye pek yanaşmadı. Paris Antlaşması'nın toprak bütünlüğü güvencesi burada Osmanlı'nın işine yaradı. Demek ki \"Avrupa\" hep aynı tarafta değildi.\nEflak ve Boğdan'da (yazışmalarda \"Memleketeyn\", iki memleket) sorun çoğunlukla Osmanlı ile Rusya arasında yürüyordu. 1848 devrimleri sırasında Eflaklı devrimciler Rus nüfuzuna karşı Tanzimat İstanbul'undan destek aradı; Bâb-ı Âli görüşmeye yatkındı, ama hareket Rus baskısı altında bastırıldı. İki eyalet 1861'de birleşti, 1878'de bağımsız oldu.\nBu olayların ortak dersi, hepsini baştan \"milliyetçi ayrılık savaşı\" saymamak gerektiğidir. İsyancılar çoğu zaman somut yönetim ve vergi şikâyetleriyle yola çıkıyor, adalet, hakkaniyet ve temsil gibi Tanzimat ilkelerine başvuruyordu. Devlet sözünü tutamadıkça yerel mesele büyük güçlerin gündemine giriyor ve ayrılık ihtimali güçleniyordu. Yani söz verilen hak, devlete karşı kullanılabilecek bir dayanak olmuştu.",
+    "en": "One of the first tests of the Tanzimat was Mount Lebanon. Christian Maronites and Druze had lived there side by side for centuries. Egyptian rule in the 1830s, and the war that brought the Ottomans back, armed the people and broke the old order. Missionary activity grew fast. Sectarian clashes began in 1841; Istanbul sent high-ranking pashas and split the mountain into two districts, but the problem did not die down. In 1860 violence turned into massacre, thousands of Christians were killed and it spread to Damascus. France sent troops; in 1861, with the approval of the great powers, the mountain received a special government under a Christian mutasarrıf (governor of a privileged district).\nIn Crete the revolt of 1866-69 caused a crisis with Greece, which wanted to annex the island. This time, however, much of the European press was tired of Greece, and the great powers were not eager to intervene against the Ottomans. The guarantee of territory in the Treaty of Paris worked in their favour. So \"Europe\" was not always on the same side.\nIn Wallachia and Moldavia (called the Memleketeyn, the two principalities, in Ottoman papers) the question was mostly between the Ottomans and Russia. In the revolutions of 1848, Wallachian revolutionaries sought support from Tanzimat Istanbul against Russian influence; the Porte was ready to talk, but the movement was crushed under Russian pressure. The two provinces united in 1861 and became independent in 1878.\nThe common lesson is that these events should not all be read as nationalist wars of separation from the start. Rebels often began with concrete complaints about government and taxes and appealed to Tanzimat principles such as justice, fairness and representation. When the state could not keep its word, a local problem moved onto the agenda of the great powers and separation became more likely. In other words, a promised right had become a ground that could be used against the state."
+   },
+   "myth": {
+    "claim": {
+     "tr": "Tanzimat dönemindeki her isyan, baştan ayrılmayı hedefleyen milliyetçi bir ayaklanmaydı.",
+     "en": "Every revolt of the Tanzimat period was a nationalist rising that aimed at separation from the start."
+    },
+    "answer": {
+     "tr": "Birçoğunun çıkış noktası vergi ve kötü yönetim şikâyetiydi; isyancılar devleti kendi Tanzimat vaatleriyle sıkıştırdı. Ayrılık, dış müdahale ve çözümsüzlükle çoğu zaman sonradan güçlendi.",
+     "en": "Many began with complaints about taxes and bad government, and rebels pressed the state with its own Tanzimat promises. Separation often grew stronger later, through foreign intervention and failure to solve the problem."
+    }
+   },
+   "sources": [
+    "slides: 4th week (War and Civil Strife)",
+    "general",
+    "lecture 2025-10-23"
+   ]
+  },
+  "1860-millet-regulations": {
+   "why": {
+    "tr": "Sanıldığı gibi yüzyıllardır işleyen tek tip bir \"millet sistemi\" yoktu; Rumlar, Ermeniler ve Yahudiler sarayla ayrı ayrı, kendine özgü düzenlemelerle ilişki kuruyordu. Tanzimat her şeyi yazılı ve standart hale getirmek istiyordu. 1856 Fermanı cemaatlerden ayrıcalıklarını gözden geçirmelerini isteyince bu fırsat doğdu. Devlet eşitlik ilan ederken toplulukları denetlenebilir kurumlar olarak tutmak da istiyordu. Cemaatlerin içinde ise eğitimli tüccarlar ve daha seküler gençler din adamlarının yetkisini sınırlamak istiyordu.",
+    "en": "There was no single, centuries-old \"millet system\", as is often thought; Greeks, Armenians and Jews each dealt with the palace through separate arrangements of their own. The Tanzimat wanted everything written and standardised. The chance came when the 1856 edict asked the communities to review their privileges. While declaring equality, the state also wanted to keep the communities as bodies it could control. Inside them, educated merchants and more secular young people wanted to limit the power of the clergy."
+   },
+   "detail": {
+    "tr": "Osmanlı'da gayrimüslimler dinî cemaatler olarak yaşıyordu; her birinin başında Rum Ortodoks patriği, Ermeni patriği ya da hahambaşı vardı. Bunlar eğitim, evlilik ve miras işlerini yürütür, devletle cemaat arasında aracılık ederdi. \"Millet sistemi\" denince eskiden beri aynı kurallarla işleyen bir düzen akla gelir. Oysa her cemaatin ilişkisi ayrı gelişmişti; bunları yazılı ve birbirine benzer bir sisteme dönüştüren büyük ölçüde Tanzimat oldu.\n1856 Islahat Fermanı cemaatlerden ayrıcalıklarını gözden geçirip \"ilerlemenin gerektirdiği\" değişiklikleri önermelerini istedi. Rum Ortodokslar nizamnamelerini (iç tüzük) 1860-62'de, Gregoryen Ermeniler 1863'te, Yahudiler 1864'te hazırladı. Seçilmiş kurullar kuruldu; din adamı olmayan üyeler okul, hayır ve maliye işlerinde söz aldı. Ermeni metni, geniş genel meclisi ve ayrı dinî ve sivil kurullarıyla \"millî anayasa\" diye de anıldı.\nSonuç iki yönlüydü. Bir yandan cemaat içinde katılım ve sekülerleşme başladı. Öte yandan bu metinler, dinî önderin başında durduğu cemaati devletle ilişkinin resmî kanalı olarak pekiştirdi. Kilise otoritesinden rahatsız genç ve seküler Rumlar ile Ermeniler için bu yeterli değildi; tartışma sürdü.\nBurada Tanzimat'ın temel çelişkisi görülür. Devlet herkesi aynı hukuka sahip tek tek yurttaşlar yapmak istiyor, ama onları yönetirken yine cemaatlere ayırıyordu. Müslümanlar açısından tablo daha da çarpıcıydı: gayrimüslimlerin yazılı tüzükleri ve temsil kurulları vardı, Müslüman toplumun devlet karşısında böyle bir metni ya da merkezde bir meclisi yoktu. 1869 Tâbiiyet Kanunu kimin Osmanlı olduğunu cemaatten bağımsız tanımlayacak, anayasa talebi ise bu temsil boşluğunu hedef alacaktır. Bu durum birçok Müslümana neredeyse bir hakaret gibi geliyordu.",
+    "en": "Non-Muslims in the Ottoman Empire lived as religious communities, each headed by the Greek Orthodox patriarch, the Armenian patriarch or the chief rabbi. These leaders ran education, marriage and inheritance and acted between the state and the community. \"The millet system\" suggests an order that had always worked by the same rules. In fact each community's relation had grown separately; it was largely the Tanzimat that turned them into a written, similar system.\nThe Reform Edict of 1856 asked the communities to review their privileges and propose the changes \"required by progress\". The Greek Orthodox prepared their regulations (nizamname) in 1860-62, the Gregorian Armenians in 1863 and the Jews in 1864. Elected councils were set up, and members who were not clergy gained a voice in schools, charity and finance. The Armenian text, with its large general assembly and separate religious and civil councils, was also called a \"national constitution\".\nThe result had two sides. Inside the communities participation and secularisation began. At the same time these texts confirmed the community, headed by its religious leader, as the official channel to the state. For young and secular Greeks and Armenians who disliked church authority this was not enough, and the argument went on.\nHere the basic contradiction of the Tanzimat appears. The state wanted to make everyone individual citizens under the same law, but it still governed them as separate communities. For Muslims the picture was even sharper: non-Muslims had written regulations and representative councils, while Muslim society had no such text before the state and no assembly at the centre. The Nationality Law of 1869 would define who was Ottoman without reference to community, and the demand for a constitution would aim at this gap in representation. To many Muslims this felt almost like an insult."
+   },
+   "sources": [
+    "slides: 4th week (Constitution(s))",
+    "transcript 2024.11.14",
+    "lecture 2025-10-21"
+   ]
+  },
+  "1875-bankruptcy": {
+   "why": {
+    "tr": "Reform pahalıydı: büyük ordu, on binlerce memur, yüksek paşa maaşları, okullar ve Dolmabahçe gibi saraylar. Gelir aynı hızla artmadı; vergi toplamak zordu, 1838 ticaret antlaşması gümrüğü sınırlamıştı. Açık borçla kapatıldı. Avrupalı bankerler devlete güvenmediği için ağır şartlarla borç verdi; bir süre sonra yeni borçlar esas olarak eskilerin faizine gidiyordu. 1869-70'te memur maaşları aylarca gecikiyordu. Bu kısır döngüye 1873-75 Anadolu kıtlığı eklenince vergi geliri düştü ve ödeme durdu. Yani 1875 ani bir kaza değil, yıllardır görülen bir sonun gerçekleşmesiydi.",
+    "en": "Reform was expensive: a large army, tens of thousands of officials, high salaries for pashas, schools and palaces such as Dolmabahçe. Revenue did not grow as fast; taxes were hard to collect and the 1838 trade treaty had limited customs duties. Borrowing covered the gap. European bankers did not trust the state and lent on harsh terms; after a while new loans went mainly to pay interest on old ones. In 1869-70 official salaries were months late. When the Anatolian famine of 1873-75 was added to this vicious circle, tax income fell and payment stopped. So 1875 was not a sudden accident but an end that had been visible for years."
+   },
+   "sources": [
+    "slides: 3rd week (Economy)",
+    "slides: 4th week (Dolmabahçe)",
+    "general",
+    "lecture 2025-10-21",
+    "lecture 2025-10-28",
+    "lecture 2025-11-04"
+   ]
+  },
+  "concept-ottomanism": {
+   "summary": {
+    "tr": "Osmanlıcılık, dini ne olursa olsun bütün tebaayı ortak bir Osmanlı yurttaşlığında birleştirme fikridir. 1876'ya kadar açık ve bütünlüklü bir devlet politikası olmadı; devlet krizden krize ayrı ayrı adımlar attı: 1856 Fermanı, cemaat nizamnameleri, 1869 Tâbiiyet Kanunu.",
+    "en": "Ottomanism is the idea of uniting all subjects, whatever their religion, in a common Ottoman citizenship. Until 1876 it was not a clear, complete state policy; the state took separate steps from crisis to crisis: the 1856 edict, the community regulations and the 1869 Nationality Law."
+   },
+   "why": {
+    "tr": "Yunan bağımsızlığından sonra devlet gayrimüslimlerin bağlılığından kuşku duyuyor, büyük güçler de onların haklarını müdahale gerekçesi yapıyordu. Her krize ayrı bir cevap verildi; bu yüzden bir adım ileri, bir adım geri gidildi: cizye kaldırıldı ama bedel geldi, eşitlik ilan edildi ama cemaatler ayrı kurallarla yönetildi. Padişah ailesi için \"Osmanlı\" hâlâ hanedanın adıydı; bu adı bütün halka vermek kolay değildi. Gerçek eşitlik temsil isterdi, devlet ise meclisten, özellikle de asker ve vergi yükünü taşıyan Müslüman çoğunluğun sesinden çekiniyordu.",
+    "en": "After Greek independence the state doubted the loyalty of non-Muslims, and the great powers used their rights as a reason to interfere. Each crisis got its own answer, so policy moved one step forward and one step back: the cizye was abolished but an exemption tax arrived; equality was declared but communities were ruled by separate rules. For the ruling family \"Ottoman\" was still the name of the dynasty, and giving it to the whole people was not easy. Real equality needed representation, and the state was wary of an assembly, above all of the voice of the Muslim majority that carried the burden of army and taxes."
+   },
+   "detail": {
+    "tr": "Okul kitaplarında Osmanlıcılık çoğu zaman II. Mahmud'dan itibaren uygulanan, herkesi eşit yurttaş yapmayı amaçlayan bir devlet politikası gibi anlatılır. Oysa 1876'ya kadar adı konmuş, tutarlı bir politika yoktu. Ortada ad hoc (olaya göre, duruma özel) kararlar vardı.\nÖrnekler bunu gösterir. 1856 Fermanı eşitlik ilan etti ve gayrimüslimleri de askerliğe çağırdı; aynı anda bedel ödeyip gitmeme yolu açıldı. 1860'ların cemaat nizamnameleri herkesi yine dinî toplulukları içinde yönetti. 1869 Tâbiiyet Kanunu ise cemaatten bağımsız bir Osmanlı uyrukluğu tanımladı; bunun acil bir nedeni, birçok Osmanlı Rumunun Yunan pasaportu da taşımasıydı. Her adım ayrı bir soruna cevaptı ve birbirine tam oturmuyordu.\nEşitsizlik iki yönde de hissediliyordu. Müslümanlar uzun askerliği ve can kaybını büyük oranda tek başına taşıyordu. Mahkemede hakkını alamayan bir Hristiyan patrikhaneye, oradan Rus ya da Fransız elçiliğine başvurabilirdi; Müslümanın gidebileceği böyle bir kapı yoktu. Bu yüzden Müslümanlar verilenleri eşit hak (hukuk) değil, gayrimüslimlere tanınan imtiyaz (ayrıcalık) olarak gördü. Gayrimüslimler ise eşitliğin kâğıtta kaldığından yakındı.\nYeni Osmanlılar bu ikili oyunu eleştirdi ve çözümü ortak bir mecliste aradı. 1876'da bile tartışma bitmedi: Teodor Kasap, sandalyelerin Müslim ve gayrimüslim kotalarıyla bölünmesine karşı çıkıp herkese yalnızca Osmanlı denmesini savundu; halkı birleştirmek isterken sürekli ayırmanın anlamı yoktu.\nKanun-ı Esasi'nin 8. maddesi sonunda bütün tebaayı din farkı olmaksızın Osmanlı saydı. 1877'de meclisi açan nutukta II. Abdülhamid tebaanın tümüne resmen Osmanlı olarak seslendi. Ne var ki bu an, Balkanlar'ın elden çıkmakta olduğu bir ana denk geldi ve proje kısa sürede ağır darbe aldı.",
+    "en": "Textbooks often present Ottomanism as a state policy, applied since Mahmud II, to make everyone an equal citizen. In fact there was no named, consistent policy before 1876. There were ad hoc decisions, taken case by case.\nExamples show this. The edict of 1856 proclaimed equality and called non-Muslims to military service; at the same time it left them a way to pay instead. The community regulations of the 1860s still governed people inside religious communities. The Nationality Law of 1869 defined an Ottoman subject without reference to community; one urgent reason was that many Ottoman Greeks also held Greek passports. Each step answered a separate problem, and they did not fit together well.\nInequality was felt in both directions. Muslims carried long military service and its deaths largely alone. A Christian who could not get justice in court could turn to the patriarchate, and from there to the Russian or French embassy; a Muslim had no such door. So many Muslims saw what was given not as equal rights (hukuk) but as privileges (imtiyaz) for non-Muslims. Non-Muslims, for their part, complained that equality stayed on paper.\nThe Young Ottomans criticised this double game and looked for the answer in a shared assembly. Even in 1876 the argument was not over: Teodor Kasap opposed splitting seats into Muslim and non-Muslim quotas and argued that everyone should simply be called Ottoman, since there was no sense in dividing people while trying to unite them.\nArticle 8 of the Constitution finally counted all subjects as Ottomans whatever their religion. In his speech opening parliament in 1877, Abdülhamid II officially addressed the whole population as Ottomans. But this moment came just as the Balkans were slipping away, and the project soon took a heavy blow."
+   },
+   "myth": {
+    "claim": {
+     "tr": "II. Mahmud'dan itibaren devletin, herkesi eşit Osmanlı yurttaşı yapan net bir Osmanlıcılık politikası vardı.",
+     "en": "From Mahmud II on, the state had a clear policy of Ottomanism that made everyone an equal Ottoman citizen."
+    },
+    "answer": {
+     "tr": "1876'ya kadar tek ve tutarlı bir politika yoktu; krizlere göre alınmış, bazen birbiriyle çelişen önlemler vardı. Eşitlik ilan edilirken bedel, ayrı cemaat kuralları ve temsilsizlik sürdü.",
+     "en": "Before 1876 there was no single, consistent policy, only measures taken crisis by crisis that sometimes contradicted each other. While equality was declared, the exemption tax, separate community rules and lack of representation continued."
+    }
+   },
+   "sources": [
+    "slides: 5.1 Political Opposition",
+    "reading: Namık Kemal, The Question of Equality",
+    "general",
+    "lecture 2025-10-28",
+    "lecture 2025-10-30",
+    "lecture 2025-11-13"
+   ]
+  },
+  "1863-community-constitutions": {
+   "why": {
+    "tr": "1856'da eşitlik ilan eden devlet aynı zamanda büyük güçlerin Hristiyanlar üzerindeki gözünü de hesaba katmak zorundaydı. Yazılı cemaat tüzükleri, reformun işlediğini gösterirken toplulukları belirli bir hukuk çerçevesinde denetlemeye yarıyordu. Cemaatlerin içinden de baskı vardı: yükselen tüccar ve meslek sahipleri ruhban karşısında söz istiyordu. Ama bu çözüm, herkesin tek tek yurttaş sayılacağı fikriyle çelişiyordu ve Müslümanlara benzer bir temsil vermiyordu.",
+    "en": "A state that declared equality in 1856 also had to reckon with the great powers watching over the Christians. Written community rules showed that reform was working and at the same time let the state supervise the communities within a legal frame. There was pressure from inside too: rising merchants and professionals wanted a voice against the clergy. But this solution clashed with the idea that every person counts as an individual citizen, and it gave Muslims no similar representation."
+   },
+   "sources": [
+    "slides: 5.1 Political Opposition (community constitutions 1862, 1863, 1864)",
+    "general",
+    "lecture 2025-10-21",
+    "lecture 2025-10-28"
+   ]
+  },
+  "1865-young-ottomans": {
+   "summary": {
+    "tr": "1865'te Namık Kemal, Ziya Bey, Ali Suavi ve arkadaşlarının çevresinde Bâb-ı Âli paşalarına karşı bir muhalefet oluştu. Gazetelerle, 1867'den sonra da Avrupa'daki sürgünden, iktidarın bir anayasa ve meclisle sınırlanmasını istediler.",
+    "en": "In 1865 an opposition to the pashas of the Porte formed around Namık Kemal, Ziya Bey, Ali Suavi and their friends. Through newspapers, and after 1867 from exile in Europe, they demanded that power be limited by a constitution and a parliament."
+   },
+   "why": {
+    "tr": "Neden 1860'larda? Tanzimat, Fransızca bilen, Avrupa'yı okuyan bir memur-yazar kuşağı yetiştirmişti. Özel gazete, ilk kez geniş bir okura seslenme imkânı verdi. İktidar iki paşanın, Âli ve Fuad'ın elinde toplanmıştı; borç büyüyor, maaşlar gecikiyor, Balkanlar ve Girit kaynıyordu. Namık Kemal'e göre asıl boşluk daha eskiydi: Yeniçeriler kaldırılınca hükümeti frenleyebilecek güç kalmamıştı. Aradıkları yeni fren meclis ve anayasaydı.",
+    "en": "Why in the 1860s? The Tanzimat had trained a generation of official-writers who knew French and read about Europe. The private newspaper let them speak to a wide public for the first time. Power had gathered in the hands of two pashas, Âli and Fuad; debt was growing, salaries were late, the Balkans and Crete were restless. For Namık Kemal the deeper gap was older: once the Janissaries were abolished, no force was left that could brake the government. The new brake they sought was a parliament and a constitution."
+   },
+   "detail": {
+    "tr": "Kendilerine Yeni Osmanlılar diyorlardı. \"Genç Osmanlılar\" adı, Fransızca Jeune Turquie (Genç Türkiye) ifadesi üzerinden sonradan yerleşti; 1890'ların Jön Türkleriyle karıştırılmamalıdır. Onlardan esinlenen Jön Türkler meslekleri, toplumsal yapıları ve öncelikleri bakımından ayrı bir harekettir.\nÇekirdek kadro renkliydi. Namık Kemal (1840-1888) Tercüme Odası'nda yetişmiş, klasik eğitim almış, Fransızca bilen bir memur, şair ve gazeteciydi. Ziya Bey (1825-1880) ünlü bir şair ve eski saray kâtibiydi. Ali Suavi (1839-1878) medrese kökenli, keskin dilli bir hatip ve gazeteciydi. Teodor Kasap, Kayserili bir Karamanlı Rumuydu; Fransa'da romancı Alexandre Dumas'nın yanında çalışmıştı, ileride ilk Osmanlı mizah gazetelerinden Diyojen'i çıkaracaktı. İbrahim Şinasi ise ilk özel gazetecilik yolunu açtı ama siyasi muhalefetin parçası sayılmaz.\nOnları edebiyat topluluğundan ayıran, siyasi muhalefetleriydi. Yine de dil devrimi işin ayrılmaz parçasıdır. Osmanlı resmî ve sanatlı düzyazısı bitmek bilmeyen cümlelerle yazılırdı. Namık Kemal, 1865'te Tasvir-i Efkâr'ın başına geçince kolera salgını, İstanbul yangınları, Balkanlar, Avrupa diplomasisi gibi herkesi ilgilendiren konularda kısa ve açık, tartışan bir nesirle yazdı. Soyut siyasi fikirler ilk kez bu kadar anlaşılır hâle geldi; okur buna bayıldı.\nOrtak hedefleri Abdülaziz'den çok Âli ve Fuad Paşa'ydı: gücü kimseyle paylaşmadıklarını ve padişahı yönlendirdiklerini düşünüyorlardı. Ziya Paşa şiirlerinde bile onları hedef aldı. İstedikleri, Tanzimat'ın vaatlerinin tutulması ve bunun kişilerin iyi niyetine değil kurumlara bağlanmasıydı: hürriyet, adalet, meşveret (danışma ve temsil), hesap verme. Yaklaşık on yıl gibi kısa bir sürede bu kelimeleri geniş bir kesimin diline soktular; 1876 Kanun-ı Esasi'sinin fikir zemini buradan hazırlandı. Hareket tek bir parti gibi davranmadı; üyeleri arasında üslup ve öncelik farkları vardı, sürgün yıllarında dağıldılar.",
+    "en": "They called themselves Yeni Osmanlılar (New Ottomans). The name \"Young Ottomans\" (Genç Osmanlılar) settled later, by way of the French Jeune Turquie (Young Turkey); do not confuse them with the Young Turks of the 1890s. The Young Turks were inspired by them but were a different movement in professions, social make-up and priorities.\nThe core was mixed. Namık Kemal (1840-1888) was an official, poet and journalist who had worked in the Translation Office, had a classical education and knew French. Ziya Bey (1825-1880) was a famous poet and former palace secretary. Ali Suavi (1839-1878) came from a religious education and was a sharp speaker and journalist. Teodor Kasap was a Karamanlı Greek from Kayseri who had worked in France with the novelist Alexandre Dumas and would later publish Diyojen, one of the first Ottoman humour papers. İbrahim Şinasi opened the way in private journalism but is not counted as part of the political opposition.\nWhat set them apart from a literary circle was political opposition. Still, a revolution in language was part of it. Official and artful Ottoman prose ran in endless sentences. When Namık Kemal took over the paper Tasvir-i Efkâr in 1865, he wrote about things that touched everyone, such as cholera, Istanbul's fires, the Balkans and European diplomacy, in a clearer, argumentative prose. Abstract political ideas became easy to follow as never before, and readers loved it.\nTheir shared target was Âli and Fuad Pasha more than Abdülaziz: they believed the two shared power with no one and steered the sultan. Ziya Pasha attacked them even in poems. They wanted the promises of the Tanzimat kept, and tied to institutions instead of the goodwill of individuals: liberty, justice, meşveret (consultation and representation) and accountability. In only about ten years they put these words into the language of a wide public, preparing the ground of ideas for the Constitution of 1876. The movement did not act as a single party; its members differed in style and priorities and scattered during the years of exile."
+   },
+   "myth": {
+    "claim": {
+     "tr": "Yeni Osmanlılar, vatan ve hürriyet şiirleri yazan bir edebiyat topluluğuydu.",
+     "en": "The Young Ottomans were a literary circle that wrote poems about homeland and liberty."
+    },
+    "answer": {
+     "tr": "Şair ve yazardılar, ama onları birleştiren şey siyasi muhalefetti: paşaların denetimsiz iktidarına karşı anayasa ve meclis istediler. Edebiyat ve gazete bu programı yayma aracıydı.",
+     "en": "They were poets and writers, but what united them was political opposition: they wanted a constitution and parliament against the unchecked power of the pashas. Literature and newspapers were the tools that spread this programme."
+    }
+   },
+   "sources": [
+    "transcript 2024.12.05",
+    "slides: 5.1 Political Opposition",
+    "lecture 2025-10-28",
+    "lecture 2025-10-30",
+    "lecture 2025-11-13"
+   ]
+  },
+  "1867-mustafa-fazil-letter": {
+   "why": {
+    "tr": "Muhalefetin parası ve güvenli yeri yoktu; ikisini de küskün bir prens sağladı. Mısır Hidivi İsmail, 1866'da veraseti kendi oğullarına aktarınca kardeşi Mustafa Fazıl valilik şansını yitirdi ve bunda Âli ile Fuad Paşaları sorumlu gördü. Öte yandan İstanbul'da sansür sıkılaşmıştı; hükümet Kemal, Ziya ve Suavi'yi taşra görevleriyle merkezden uzaklaştırmak istiyordu. Avrupa'da ise hem serbest basılabiliyor hem de Avrupa kamuoyuna seslenilebiliyordu.",
+    "en": "The opposition had no money and no safe base; an aggrieved prince gave both. When the Khedive of Egypt, İsmail, moved the succession to his own sons in 1866, his brother Mustafa Fazıl lost his chance to govern Egypt and blamed Âli and Fuad Pasha. Meanwhile censorship in Istanbul was tightening, and the government wanted to move Kemal, Ziya and Suavi away with posts in the provinces. In Europe they could print freely and also reach European public opinion."
+   },
+   "detail": {
+    "tr": "1867'de Yeni Osmanlılar'ın kaderini değiştiren bir mektup geldi. Mısır hanedanından, Mehmed Ali Paşa'nın torunu Mustafa Fazıl Paşa, Paris'te Sultan Abdülaziz'e hitaben Fransızca uzun bir açık mektup yayımladı. Mektup, hakikatin saraylara en zor giren şey olduğunu hatırlatıyor, devletin durumunu eleştiriyor, Âli ve Fuad Paşaları yetkiyi elde tutmakla suçluyor ve meşrutiyete, yani padişahın gücünü sınırlayan bir düzene yakın reformlar öneriyordu.\nPrensin saiki yalnız ilke değildi. Kardeşi İsmail veraseti değiştirince Mısır'ın başına geçme umudunu kaybetmişti. Ama mektubun etkisi niyetini aştı. Namık Kemal ve arkadaşları metni hemen Türkçeye çevirdi, bastırdı ve İstanbul'da dağıttı; Fransızca bir diplomatik çıkış, Osmanlı okurunun tartıştığı bir manifestoya dönüştü.\nHükümet sertleşti. Muhalifler resmî görev kılığında sürgüne atandı: Namık Kemal Erzurum'a, Ziya Bey Kıbrıs'a, Ali Suavi Kastamonu'ya. İstanbul'dan uzakta kalmak siyaseten susmak demekti. Fazıl Paşa onları Avrupa'ya çağırdı, parasıyla destekledi. Böylece muhalefet imparatorluğun dışına taşındı.\nParis, Londra ve Cenevre'de gazeteler çıktı: Suavi'nin Muhbir'i ve cemiyetin yayın organı olarak Kemal ile Ziya'nın Londra'da Haziran 1868'den itibaren çıkardığı Hürriyet. Hürriyet, memleketin yararı için olduğu belirtilerek parasız dağıtılıyor, yalnız posta ücreti isteniyordu; yasaklı olduğu için yabancı postaneler aracılığıyla zarf içinde İstanbul'a sokuluyordu. Suavi'nin üslubu ve çizgisi ötekilerle uyuşmadı, anlaşmazlıklar başladı. Bir süre sonra Fazıl Paşa desteğini çekti; Âli Paşa 1871'de ölünce sürgündekilerin dönüş yolu açıldı. Yine de birkaç yıl içinde yurt dışından yürütülen basın, İstanbul'daki siyasi tartışmanın gündemini belirlemeyi başardı. Sürgün, muhalefeti susturmak yerine ona sansürsüz bir kürsü vermişti.",
+    "en": "In 1867 a letter changed the fortunes of the Young Ottomans. Mustafa Fazıl Pasha, a prince of the Egyptian ruling house and grandson of Mehmed Ali Pasha, published in Paris a long open letter in French to Sultan Abdülaziz. It reminded him that truth is what finds it hardest to enter palaces, criticised the state of affairs, accused Âli and Fuad Pasha of holding all authority, and proposed reforms close to constitutional rule, an order that limits the sovereign's power.\nThe prince did not act from principle alone. When his brother İsmail changed the succession, he had lost his hope of ruling Egypt. But the letter went further than his motives. Namık Kemal and his friends quickly translated it into Turkish, printed it and spread it in Istanbul, so a diplomatic statement in French became a manifesto that Ottoman readers argued about.\nThe government hit back. The opponents were given official posts that were really exile: Namık Kemal to Erzurum, Ziya Bey to Cyprus, Ali Suavi to Kastamonu. Staying far from Istanbul meant political silence. Fazıl Pasha invited them to Europe and paid their way. The opposition thus moved outside the empire.\nNewspapers appeared in Paris, London and Geneva: Suavi's Muhbir, and Hürriyet (Liberty), which Kemal and Ziya published in London from June 1868 as the organ of their society. Hürriyet announced that, being for the good of the country, it was given free and only postage was asked; since it was banned, it entered Istanbul in envelopes through the foreign post offices. Suavi's style and line did not match the others', and quarrels began. After a while Fazıl Pasha withdrew his support; when Âli Pasha died in 1871, the road home opened for the exiles. Still, within a few years a press run from abroad managed to set the agenda of political debate in Istanbul. Instead of silencing the opposition, exile had given it a platform without censorship."
+   },
+   "sources": [
+    "slides: 5.1 Political Opposition",
+    "transcript 2024.12.05",
+    "lecture 2025-10-28",
+    "lecture 2025-10-30"
+   ]
+  },
+  "1868-mesele-i-musavat": {
+   "why": {
+    "tr": "Hükümet, Yeni Osmanlılar'ı Avrupa'ya \"gayrimüslim düşmanı bağnazlar\" diye tanıtıyordu; eşitlik konusunda açık bir cevap gerekiyordu. Kemal iki şeyi ayırdı. Hukuk önünde eşitliği kabul etti. Şeref ve itibarda eşitliği ise kabul etmedi; ona göre imparatorluğu ayakta tutmak için savaşıp ölen ağırlıkla Müslümanlardı. Asıl itirazı başkaydı: Müslüman da gayrimüslim de hükümeti denetleyemiyordu; gayrimüslimlerin patrikhane ve elçilik gibi kapıları varken Müslümanların yoktu. Çözümü bu yüzden meclise bağladı.",
+    "en": "The government presented the Young Ottomans to Europe as fanatics hostile to non-Muslims, so a clear answer on equality was needed. Kemal separated two things. He accepted equality before the law. He did not accept equality in honour and standing, because in his view it was mainly Muslims who had fought and died to hold the empire together. His main objection lay elsewhere: neither Muslims nor non-Muslims could check the government, and non-Muslims had doors such as patriarchates and embassies while Muslims had none. So he tied the solution to a parliament."
+   },
+   "sources": [
+    "reading: Namık Kemal, The Question of Equality (Hürriyet no. 15, 1868)",
+    "slides: 5.1 Political Opposition (Equality: in what?)",
+    "lecture 2025-10-30"
+   ]
+  },
+  "1869-nationality-law": {
+   "why": {
+    "tr": "Bundan önce insanlar dini cemaate göre sayılıyordu. Özellikle birçok Osmanlı Rumu aynı zamanda Yunan pasaportu taşıyordu. Kapitülasyonlar ve yabancı himaye (berat) sistemi birçok Osmanlı Hıristiyanının ve Yahudisinin başka devletlerin 'korumalısı' olmasına, Osmanlı mahkemelerinden ve vergilerden kaçmasına imkân veriyordu. Devlet, yabancıların 1867'den sonra Osmanlı topraklarında mülk edinebilmesiyle kendi nüfusu üzerindeki denetimi yitirmekten de çekiniyordu. Net bir Osmanlı tebaası kategorisi, devletin kimin içeride kimin dışarıda olduğunu söylemesini sağladı. Bu, hukuki biçimde Osmanlıcılıktır: kimlik dine değil devlet üyeliğine dayanır. Yabancı ebeveynden doğan çocuğun durumu ve kişinin imparatorlukta ne kadar yaşaması gerektiği gibi gerçek sorunlar ise açık kaldı.",
+    "en": "Before this, people were counted by religious community. Many Ottoman Greeks in particular also held Greek passports. Capitulations and foreign protection (berats) let many Ottoman Christians and Jews become 'protected persons' of other states and escape Ottoman courts and taxes. The state also feared losing control over its own population as foreigners gained the right to buy land in 1867. A clear legal category of Ottoman subject let the state say who was inside and who was outside. This is Ottomanism in legal form: identity by state membership, not by religion. Real questions stayed open, such as the status of a child born to foreign parents or how long a person must live in the empire."
+   },
+   "sources": [
+    "slides: 5.1 Political Opposition",
+    "transcript 2024.12.10",
+    "general",
+    "lecture 2025-10-28"
+   ]
+  },
+  "concept-meshveret": {
+   "summary": {
+    "tr": "Meşveret (danışma), Yeni Osmanlılar'ın denetimsiz yönetime cevabıydı. Onu hem ayet ve hadislere hem de Avrupa tipi meclise bağladılar; çevresine hürriyet, mesuliyet, vatan, adalet ve ilerleme gibi bir siyasi sözlük kurdular.",
+    "en": "Meşveret (consultation) was the Young Ottomans' answer to unchecked rule. They linked it both to Quranic and prophetic sayings and to a European-style parliament, and built around it a political vocabulary of liberty, responsibility, homeland, justice and progress."
+   },
+   "why": {
+    "tr": "Osmanlı'da meclisler ve danışma eskiden de vardı; yeni olan, halkın hükümete katılacağı resmî ve sürekli bir temsil istemekti. Bunu meşru kılmanın en güçlü yolu İslam geleneğiydi. Muhaliflerine göre bu fikirler şeriata aykırıydı; onlar ise tam tersini savundu, çünkü siyasi tartışma \"asıl İslami olan hangisi\" sorusu üzerinden yürüyordu. Kemal'in meclisi neden şart gördüğü de açıktır: Yeniçeriler gittikten ve ulema devlete bağlandıktan sonra hükümeti durduracak bir güç kalmamıştı.",
+    "en": "Councils and consultation had existed in the Ottoman state before; what was new was to demand official, lasting representation through which people would take part in government. The strongest way to justify it was Islamic tradition. Opponents said these ideas broke the sharia; the Young Ottomans argued the opposite, since political debate turned on what was truly Islamic. Why Kemal thought a parliament essential is also clear: after the Janissaries were gone and the ulema tied to the state, no force was left to stop the government."
+   },
+   "detail": {
+    "tr": "Yeni Osmanlılar'ın siyasi programının merkezinde meşveret, yani danışma vardı. Dayanakları Kur'an'daki \"iş konusunda onlara danış\" buyruğu, \"ümmetimin ihtilafı rahmettir\" sözü ve halifelerden aktarılan sözlerdi. Fikir ayrılığı bir tehlike değil, bir imkândı; Namık Kemal'in ünlü ifadesiyle hakikatin parıltısı fikirlerin çarpışmasından doğar. Kemal tarihi de tanık gösterdi: erken Osmanlı'da ulema ve askerî ocak, yazılı bir anayasa olmasa da hükümdarın gücünü sık sık sınırlamıştı.\nÖnerdiği düzen somuttu. Devletin mevcut Şûra-yı Devlet'i (Danıştay'ın atası olan, yasa hazırlayan kurul) yanında halkın seçtiği ikinci bir meclis, Şûra-yı Ümmet olacaktı. Padişah yürütmenin başında kalacak, seçilmiş meclis hem onu hem devlet kurulunu anayasaya uygunluk bakımından denetleyecekti. Bu bir kuvvetler ayrılığı fikriydi ve anayasa olmadan işlemezdi.\nÇevresindeki sözlük de yeniydi. Hürriyet hem kişi güvenliği demekti (keyfî sürgün, işkence ve müsadereye karşı Tanzimat'ın verdiği sözler tutulmalıydı) hem de hükümeti denetleme hakkı. Mesuliyet, yöneticinin hesap vermesiydi. Adalet; yıllarca süren davalara, rüşvete ve nüfuzlunun suçunun örtülmesine karşı bir itirazdı. Vatan eskiden \"doğduğun yer\" demekken, ortak sorumluluk duyulan bütün ülkeye dönüştü; Londra'daki Hürriyet'in ilk yazısı \"vatan sevgisi imandandır\" başlığını taşıyordu. Medeniyet ve terakki (ilerleme) ise tarihin dönüp duran bir çember olmadığını, devletlerin yaşlanıp ölmeye mahkûm olmadığını, iyi kurumlarla ömrünün uzayabileceğini söylüyordu.\nBu kavramların anlamı henüz oturmamıştı; ümmet ile millet bile bazen birbirinin yerine kullanılıyordu. Yine de sözlük tuttu: 1876'da anayasa tartışmasını, 1908'de ise Jön Türklerin dilini besledi. Üstelik bu kelimeler yalnız makalelerle değil, gizlice ezberlenen şiirlerle de yayıldı.",
+    "en": "At the centre of the Young Ottomans' programme stood meşveret, consultation. They rested it on the Quranic command to \"consult them in the matter\", on the saying \"difference of opinion in my community is a mercy\", and on words attributed to the early caliphs. Disagreement was not a danger but a resource; in Namık Kemal's well-known phrase, the light of truth comes from the clash of ideas. Kemal also called history as a witness: in the earlier empire the ulema and the military corps had often limited the ruler's power, even without a written constitution.\nWhat he proposed was concrete. Beside the existing Council of State (Şûra-yı Devlet, which prepared laws) there would be a second assembly elected by the people, the Şûra-yı Ümmet. The sultan would remain head of the executive, and the elected assembly would check both him and the council against the constitution. This was an idea of separation of powers, and it could not work without a constitution.\nThe vocabulary around it was new too. Hürriyet (liberty) meant personal security (the Tanzimat's promises against arbitrary exile, torture and confiscation must be kept) and also the right to control the government. Mesuliyet was the accountability of rulers. Adalet (justice) was a protest against trials that lasted for years, bribery and the covering up of crimes of the powerful. Vatan had meant the place where you were born; now it became the whole country for which people share responsibility, and the first article of the London Hürriyet was headed \"love of the homeland is part of faith\". Medeniyet and terakki (civilisation and progress) said that history is not a circle that keeps turning, that states are not doomed to grow old and die, and that good institutions can prolong their life.\nThe meanings were still unsettled; even ümmet and millet were sometimes used for each other. Yet the vocabulary held: it fed the constitutional debate of 1876 and, in 1908, the language of the Young Turks. These words also spread not only through articles but through poems memorised in secret."
+   },
+   "myth": {
+    "claim": {
+     "tr": "Yeni Osmanlılar Avrupa fikirlerini satabilmek için İslam'ı yalnızca bir kılıf olarak kullandı.",
+     "en": "The Young Ottomans used Islam only as a cover to sell European ideas."
+    },
+    "answer": {
+     "tr": "Avrupa liberalizminden açıkça etkilendiler, ama fikirlerinin İslami olduğuna inanarak yazdılar. Asıl tartışma samimiyet değil, neyin İslami sayılacağıydı; hükümet yanlıları da aynı kaynaklarla karşı tez kuruyordu.",
+     "en": "They were clearly influenced by European liberalism, but they wrote believing that their ideas were Islamic. The real debate was not about sincerity but about what counted as Islamic; the government side argued from the same sources."
+    }
+   },
+   "sources": [
+    "slides: 5.1 Political Opposition (Concepts and Ideas)",
+    "transcript 2024.12.05",
+    "general",
+    "lecture 2025-10-30"
+   ]
+  },
+  "1873-vatan-yahut-silistre": {
+   "why": {
+    "tr": "Temsil kurumu yoktu, ama bir kamuoyu vardı: gazete okuyan, kahvehanede tartışan, tiyatroya giden bir şehirli kalabalık. Sürgünden dönen Namık Kemal bu kalabalığa sahneden seslendi; vatan ve hamiyet (yurt için fedakârlık duygusu) gibi kelimeler makaleden çok daha geniş kesime duyguyla ulaşabiliyordu. Hükümeti korkutan da buydu: kendi denetimi dışında coşan bir halk. Kemal için vatan, etnik bir ulusun değil, Osmanlı'nın ortak toprağıydı.",
+    "en": "There was no representative institution, but there was public opinion: a city crowd that read newspapers, argued in coffee houses and went to the theatre. Back from exile, Namık Kemal spoke to this crowd from the stage; words such as vatan (homeland) and hamiyet (readiness to sacrifice for it) could reach, through feeling, far more people than an article. That is what frightened the government: a public roused outside its control. For Kemal, vatan was the shared Ottoman land, not the land of an ethnic nation."
+   },
+   "consequence": {
+    "tr": "Kemal'in sürgünü onu hürriyetin simgesi yaptı. Yasaklanan şiirleri gizlice ezberlenip okundu ve sonraki kuşakları siyasete çekti. 1876'da döndü ve anayasa çalışmalarına katıldı.",
+    "en": "Exile made Kemal a symbol of liberty. His banned poems were memorised and recited in secret and drew later generations into politics. He returned in 1876 and joined the work on the constitution."
+   },
+   "sources": [
+    "slides: 5.1 (concepts: vatan-hamiyet)",
+    "general",
+    "lecture 2025-10-28",
+    "lecture 2025-11-04"
+   ]
+  },
+  "1875-herzegovina-revolt": {
+   "why": {
+    "tr": "1873-75 kıtlığı köylüyü ezmişti; maliyesi çöken devlet ise vergiyi gevşetemiyordu. Balkanlar'daki yerel şikâyet bu yüzden hızla isyana döndü. İsyanı büyüten dış ortamdı: Rusya ve Avusturya-Macaristan arkadaydı, borcunu ödeyemeyen Osmanlı Avrupa'da itibar kaybetmişti ve ordunun sert bastırması İngiliz kamuoyunu da karşıya geçirdi. Büyük güçler Balkan eyaletlerine özerklik isteyince Osmanlı devlet adamları başka bir cevap aradı: halklar İstanbul'da temsil edilirse ayrı ayrıcalığa gerek kalmazdı.",
+    "en": "The famine of 1873-75 had crushed villagers, and a state with collapsed finances could not ease taxes. So local complaints in the Balkans quickly turned into revolt. The outside setting made it bigger: Russia and Austria-Hungary stood behind it, an empire that could not pay its debts had lost standing in Europe, and the army's harsh repression turned British opinion too. When the great powers asked for autonomy for the Balkan provinces, Ottoman statesmen looked for another answer: if the peoples were represented in Istanbul, no separate privileges would be needed."
+   },
+   "detail": {
+    "tr": "1875'te Hersek'te başlayan ayaklanma, 1870'lerin ortasındaki bunalımın en tehlikeli parçasıdır. Nedenler iç içeydi. 1873-75 kıtlığı köylüyü yoksullaştırmıştı. Vergi, mültezimlerin (vergiyi toplama hakkını satın alan kişiler) ve yerel güçlülerin elinde ağır bir yüktü; devlet mali sıkışıklık içinde baskıyı azaltamadı ve sıkışıklık Ekim 1875'te iflasla sonuçlandı. İsyan kısa sürede Bosna'ya yayıldı. Nisan 1876'da Bulgaristan'da ayaklanma çıktı; kötü örgütlenmişti ve başıbozuk birliklerle düzenli askerlerce çok sert biçimde bastırıldı. Binlerce kişi öldü. İki taraf da şiddete başvurdu.\nKriz hızla uluslararası hâle geldi. İngiltere'de 1850'ler ve 60'larda çoğunlukla Osmanlı'dan yana olan kamuoyu keskin biçimde döndü; William Gladstone Eylül 1876'da \"Bulgar Vahşeti\" adlı broşürüyle Osmanlı hükümetini suçladı ve metin büyük yankı yaptı. Avrupa basını Hristiyan kurbanları öne çıkarırken, Hristiyan isyancıların öldürdüğü Müslümanları çoğunlukla görmedi. Oysa İstanbul bunu görüyordu: Balkanlar'dan gelen Müslüman muhacirler yaşadıklarını başkente taşıyor, halktaki öfkeyi artırıyordu. Sırbistan ve Karadağ 1876 yazında savaş açtı.\nBüyük güçler Andrassy Notası ve Berlin Muhtırası gibi girişimlerle reform, ardından Balkan eyaletleri için ayrıcalık ve özerklik istedi. Bâb-ı Âli yeni özerk bölgelerin ayrılığın ilk adımı olacağını biliyordu. Anayasa bu noktada bir çözüm gibi göründü: Bosnalı da Bulgar da İstanbul'daki mecliste temsil edilirse özel imtiyaza gerek kalmaz, Avrupa'ya \"reform içeriden geliyor\" denirdi. Böylece Hersek'teki isyan, bir sultanın tahttan indirilmesine, İstanbul Konferansı'na ve 1877-78 savaşına uzanan zinciri başlattı. Ama bu çözümün işlemesi için hem güçlerin hem de isyancıların onu yeterli bulması gerekiyordu. İkisi de olmadı: güçler güvenceli tavizlerde ısrar etti, silahlar da susmadı.",
+    "en": "The revolt that began in Herzegovina in 1875 was the most dangerous part of the crisis of the mid-1870s. Its causes were tangled together. The famine of 1873-75 had made villagers poorer. Taxes in the hands of tax farmers (people who bought the right to collect them) and local strongmen were a heavy load; in fiscal distress the state could not ease the pressure, and the distress ended in the default of October 1875. The revolt soon spread to Bosnia. In April 1876 a rising broke out in Bulgaria; it was badly organised and was put down very harshly by irregular and regular troops. Thousands died. Both sides used violence.\nThe crisis quickly became international. British opinion, which had mostly favoured the Ottomans in the 1850s and 60s, turned sharply; in September 1876 William Gladstone accused the Ottoman government in his pamphlet on the \"Bulgarian Horrors\", which made a great stir. The European press put the Christian victims forward and mostly did not see the Muslims killed by Christian insurgents. Istanbul did see it: Muslim refugees from the Balkans brought their experience to the capital and raised public anger. Serbia and Montenegro declared war in summer 1876.\nThrough moves such as the Andrássy Note and the Berlin Memorandum the great powers demanded reform, and then privileges and autonomy for Balkan provinces. The Porte knew that new autonomous regions would be a first step toward separation. A constitution now looked like a solution: if Bosnians and Bulgarians sat in a parliament in Istanbul, no special privileges would be needed, and Europe could be told that \"reform is coming from within\". So the revolt in Herzegovina started a chain that led to the deposing of a sultan, the Istanbul Conference and the war of 1877-78. But for this solution to work, both the powers and the rebels had to find it enough. Neither did: the powers insisted on guaranteed concessions and the fighting did not stop."
+   },
+   "sources": [
+    "slides: 5.2 The First Ottoman Constitution",
+    "general",
+    "lecture 2025-11-04",
+    "lecture 2025-11-13"
+   ]
+  },
+  "1876-abdulaziz-deposed": {
+   "why": {
+    "tr": "Kriz üstüne kriz vardı: iflas, kıtlık, Balkan isyanları. Halkta Abdülaziz israfla ve halktan kopuklukla anılıyordu; Rusya'ya yakınlığı yüzünden \"Nedimov\" denen Mahmud Nedim Paşa'yı tekrar tekrar sadrazam yapması öfkeyi artırdı. Meclis olmadığı için hoşnutsuzluk sokağa ve \"efkâr-ı umumiye\" (kamuoyu) adına konuşan paşalara aktı. Padişahı indirebileceklerini biliyorlardı; asıl mesele, yenisini bu kez yazılı kurallarla bağlamaktı.",
+    "en": "Crisis piled on crisis: default, famine, Balkan revolts. Abdülaziz was known to the public for extravagance and distance from the people, and his repeated choice of Mahmud Nedim Pasha as grand vizier, nicknamed \"Nedimov\" for his closeness to Russia, deepened the anger. With no parliament, discontent flowed into the streets and into pashas who spoke in the name of efkâr-ı umumiye (public opinion). They knew they could remove a sultan; the real aim was to bind the next one with written rules."
+   },
+   "detail": {
+    "tr": "1876 baharında İstanbul'da en çok kullanılan kelimelerden biri \"efkâr-ı umumiye\", yani kamuoyuydu. Temsil kurumu olmadığı için hoşnutsuzluk bu kavramla dile geliyordu. Abdülaziz'in adı saray harcamaları ve keyfine düşkünlükle anılıyor, horoz dövüşleri üzerine hikâyeler dolaşıyordu. Sadrazam Mahmud Nedim Paşa ise belki daha da sevilmiyordu.\nMayısta softalar (medrese öğrencileri) sokağa döküldü. Padişah Mahmud Nedim'i görevden aldı, ama artık yetmiyordu. Midhat Paşa gibi reformcular, Serasker (savaş bakanı) Hüseyin Avni Paşa'nın temsil ettiği subaylar, şeyhülislam ve öğrenciler birleşti. 30 Mayıs 1876'da fetvayla Abdülaziz tahttan indirildi; ona halkın kendisini artık istemediği bildirildi. Birkaç gün sonra bilekleri kesilmiş halde bulundu. Resmî açıklama intihardı; suikast olduğunu öne sürenler de oldu, ruh hâli düşünülünce intihar daha olası görünür, ama tartışma sürer.\nYeni padişah V. Murad, Yeni Osmanlı çevreleriyle iyi ilişkiler içindeydi; umutlar yüksekti. Ancak ruh sağlığı hızla bozuldu ve yaklaşık üç ay sonra o da fetvayla indirildi. Muhalifler II. Abdülhamid'e tam güvenmiyordu. Ama kriz ortasında hanedanı bir kenara bırakmak gerçekçi değildi; pazarlık yapmak zorundaydılar. Abdülhamid anayasa ve meclis sözü verdi ve 31 Ağustos 1876'da tahta çıktı.\nO yaz Magosa'dan dönen Namık Kemal büyük ilgiyle karşılandı; o, Ziya Paşa ve Midhat Paşa kamuoyuna yön verenler oldu. Anayasayı korumak ve savaşta yardım etmek için gönüllü bir milis de (Asâkir-i Milliye) gündeme geldi. Olay bu yüzden yalnız bir saray-ordu darbesi değildir: arkasında geniş bir hoşnutsuzluk ve yıllardır yayılan fikirler vardı. Yine de koalisyon, ne tür bir anayasa istediği konusunda birleşmiş değildi.",
+    "en": "In spring 1876 one of the most used words in Istanbul was efkâr-ı umumiye, public opinion. With no representative institution, discontent was voiced through this idea. Abdülaziz was linked with palace spending and self-indulgence, and stories about his cockfights went round. The grand vizier, Mahmud Nedim Pasha, was perhaps liked even less.\nIn May the softas (students of the religious colleges) took to the streets. The sultan dismissed Mahmud Nedim, but that was no longer enough. Reformers such as Midhat Pasha, officers represented by the war minister Hüseyin Avni Pasha, the şeyhülislam (chief religious authority) and the students came together. On 30 May 1876 Abdülaziz was deposed by a fatwa (legal opinion); he was told that the public no longer wanted him. A few days later he was found with his wrists cut. The official account was suicide; some claimed murder. Given his state of mind suicide seems more likely, but the argument continues.\nThe new sultan, Murad V, had good relations with Young Ottoman circles, and hopes were high. But his mental health broke down quickly, and after about three months he too was removed by fatwa. The opposition did not fully trust Abdülhamid II. In the middle of a crisis, however, setting the dynasty aside was not realistic; they had to bargain. Abdülhamid promised a constitution and a parliament and came to the throne on 31 August 1876.\nThat year Namık Kemal's return from Famagusta was a great event; he, Ziya Pasha and Midhat Pasha led public opinion. A volunteer citizen militia (Asâkir-i Milliye) was also raised as an idea, to defend the constitution and help in the war. So the event was not only a palace and army coup: behind it stood wide discontent and ideas that had been spreading for years. Still, the coalition did not agree on what kind of constitution it wanted."
+   },
+   "sources": [
+    "slides: 5.2 The First Ottoman Constitution",
+    "transcript 2024.12.10",
+    "lecture 2025-11-04"
+   ]
+  },
+  "1876-first-constitution": {
+   "why": {
+    "tr": "Anayasa için birden çok neden birikmişti. İçeride borç, kıtlık ve keyfî yönetim herkesi \"bu böyle gitmez\" noktasına getirmişti; meşveret ve hürriyet on yıldır tartışılıyordu. Dışarıda ise güçler Balkan eyaletlerine özerklik istiyor, Bâb-ı Âli bütün halkları İstanbul'da temsil ederek bu talebi boşa çıkarmayı umuyordu. Metnin bir uzlaşma olması da bundandır: yazanlar padişaha muhtaçtı, kendi aralarında anlaşamıyordu (en başta gayrimüslimlerin temsili) ve savaş kapıdaydı.",
+    "en": "Several reasons for a constitution had piled up. At home, debt, famine and arbitrary rule had brought many to the point of \"this cannot go on\"; consultation and liberty had been debated for ten years. Abroad, the powers wanted autonomy for Balkan provinces, and the Porte hoped to defeat that demand by representing all peoples in Istanbul. This is also why the text was a compromise: its authors needed the sultan, did not agree among themselves (above all on representing non-Muslims) and war was at the door."
+   },
+   "detail": {
+    "tr": "Kanun-ı Esasi 23 Aralık 1876'da ilan edildi. Hazırlayan komisyonda Midhat Paşa, Said Paşa, Ziya Paşa ve Namık Kemal öne çıktı; farklı ellerden çıkan taslaklar tartışılıp birleştirildi. Son hâlinde padişahın ve Midhat Paşa'nın pazarlığı belirleyici oldu.\nEn sert tartışmalardan biri gayrimüslimlerin meclise girip girmeyeceğiydi. Anlatıldığına göre bir paşa, Müslümanların hazinesi olan beytülmalın denetimi Rumlara ve Ermenilere mi bırakılacak diye itiraz etti. Ziya Paşa'nın cevabı yeni devleti özetler: artık beytülmal değil devlet hazinesi vardır, çünkü tütün ve içkiden alınan vergiler de oraya girmekte ve paşaların maaşı oradan ödenmektedir. Namık Kemal ve arkadaşları herkesin temsil edilmesini şeriata uygun sayıyordu; herkes aynı fikirde değildi.\nMetin iki meclisli bir yapı kurdu: seçilen Meclis-i Mebusan (milletvekilleri) ve padişahın atadığı Ayan (senato). 8. madde bütün tebaayı din farkı olmaksızın Osmanlı saydı. Kişi hürriyeti, mülk güvenliği ve ilköğretim zorunluluğu yer aldı.\nAynı metin padişahı çok güçlü bıraktı. Vekilleri (bakanları) o atar ve azlederdi; hükümet meclise değil ona karşı sorumluydu. Savaş ve antlaşma yetkisi ondaydı, meclisi dağıtabilirdi. 113. madde, devlete zararlı gördüğü kişiyi sürgün etme hakkı veriyordu.\nAnayasanın ilk Osmanlı tarihyazımında az çalışılmış olması, onu birkaç bürokrat ve subayın halktan kopuk darbesi gibi göstermiştir. Oysa arkasında yıllarca süren bir tartışma, gazeteler, ezberlenen şiirler ve yaygın bir hoşnutsuzluk vardı. Zayıflığı halk desteğinin yokluğundan çok, savaş koşullarında padişahı bağlayacak güçlü güvencelerin olmamasıydı. Metin askıya alındı ama kaldırılmadı; 1908'de yeniden yürürlüğe girdi. Üstelik kamuoyunun büyük bölümü eski yönetime karşı olsa da, yerine nasıl bir düzen kurulacağında uzlaşma yoktu; bu dağınıklık padişahın elini güçlendirdi.",
+    "en": "The Kanun-ı Esasi (Basic Law) was proclaimed on 23 December 1876. In the commission that prepared it, Midhat Pasha, Said Pasha, Ziya Pasha and Namık Kemal stood out; drafts from different hands were debated and combined. The final form was decided in bargaining between the sultan and Midhat Pasha.\nOne of the sharpest arguments was whether non-Muslims should sit in parliament. It is told that a pasha objected: would control of the beytülmal, the treasury of the Muslims, be left to Greeks and Armenians? Ziya Pasha's reply sums up the new state: there was no longer a beytülmal but a state treasury, because taxes on tobacco and alcohol also flowed into it and pashas were paid from it. Namık Kemal and his friends held that representing everyone agreed with the sharia; not everyone thought so.\nThe text set up two houses: an elected Chamber of Deputies (Meclis-i Mebusan) and a Senate (Ayan) appointed by the sultan. Article 8 counted all subjects as Ottomans whatever their religion. It included personal liberty, security of property and compulsory primary education.\nThe same text left the sultan very strong. He appointed and dismissed ministers, and the government answered to him, not to parliament. He decided on war and treaties and could dissolve the chamber. Article 113 gave him the right to exile anyone he judged harmful to the state.\nBecause the first constitution has been little studied, it often looks like a coup by a few officials and officers cut off from the people. Yet behind it were years of debate, newspapers, memorised poems and wide discontent. Its weakness lay less in a lack of public support than in the absence of firm guarantees to bind the sultan in wartime. It was suspended but never abolished, and returned in 1908. Moreover, although much of public opinion opposed the old rule, there was no agreement on what should replace it; this division strengthened the sultan's hand."
+   },
+   "myth": {
+    "claim": {
+     "tr": "1876 Anayasası birkaç paşa ve subayın, toplumda hiçbir karşılığı olmayan bir darbesinin ürünüydü.",
+     "en": "The 1876 Constitution came from a coup by a few pashas and officers, with no basis in society."
+    },
+    "answer": {
+     "tr": "Sultanı bir bürokrat-asker ittifakı indirdi, ama anayasa talebinin arkasında on yıllık bir basın tartışması, sokağa dökülen öğrenciler, iflas, kıtlık ve yaygın hoşnutsuzluk vardı. \"İstibdat bitsin\" diyenler çoktu; nasıl biteceğinde ise anlaşılmış değildi.",
+     "en": "An alliance of officials and soldiers removed the sultan, but behind the demand for a constitution lay ten years of press debate, students in the streets, default, famine and wide discontent. Many wanted despotism to end; they did not agree on how."
+    }
+   },
+   "sources": [
+    "transcript 2024.12.10",
+    "transcript 2024.11.28",
+    "transcript 2024.12.05",
+    "slides: 5.2 The First Ottoman Constitution",
+    "lecture 2025-11-04",
+    "lecture 2025-11-13"
+   ]
+  },
+  "1876-istanbul-conference": {
+   "why": {
+    "tr": "Balkan isyanları ve Sırbistan-Karadağ savaşından sonra büyük güçler Bosna-Hersek ve Bulgaristan için özerkliğe yaklaşan düzenlemeler istiyordu. Osmanlı yönetimi yeni ayrıcalıklı bölgeler yaratmak istemiyordu. Anayasa, bu isteği reddetmenin gerekçesi olabilirdi: bütün halklar mecliste temsil edilecekse ayrıca ayrıcalığa ne gerek vardı? Güçler anayasa istememişti; istedikleri yabancı güvenceli somut tavizlerdi.",
+    "en": "After the Balkan revolts and the war with Serbia and Montenegro, the great powers wanted arrangements close to autonomy for Bosnia-Herzegovina and Bulgaria. The Ottoman government did not want to create new privileged regions. A constitution could be the ground for refusing: if all peoples were to be represented in parliament, why give separate privileges? The powers had not asked for a constitution; they asked for concrete concessions under foreign guarantee."
+   },
+   "myth": {
+    "claim": {
+     "tr": "Osmanlı, anayasayı Avrupa devletleri istediği için ilan etti.",
+     "en": "The Ottomans declared a constitution because the European powers wanted it."
+    },
+    "answer": {
+     "tr": "Ne İngiltere ne Fransa resmen anayasa istedi; Rusya zaten karşıydı. Güçler Balkanlar'da özerklik ve güvence bekliyordu; anayasayı bu talebe karşı savunma olarak Osmanlı devlet adamları öne sürdü. Elçi Henry Elliot gibi onları teşvik eden tek tek diplomatlar ise vardı.",
+     "en": "Neither Britain nor France officially asked for a constitution, and Russia was against it. The powers expected autonomy and guarantees in the Balkans; it was Ottoman statesmen who put forward the constitution as a defence against this. Some individual diplomats, such as ambassador Henry Elliot, did encourage them."
+    }
+   },
+   "sources": [
+    "slides: 5.2 (Constitution as an international necessity)",
+    "transcript 2024.12.10",
+    "general",
+    "lecture 2025-11-04",
+    "lecture 2025-11-13"
+   ]
+  },
+  "1877-first-parliament": {
+   "summary": {
+    "tr": "İlk meclis Mart 1877'de 69 Müslüman, 46 gayrimüslim olmak üzere 115 mebusla açıldı. Savaşın ortasında bakanları eleştirdi ve bütçeyi tartıştı. Abdülhamid Şubat 1878'de meclisi tatil etti; otuz yıl bir daha toplanmadı.",
+    "en": "The first parliament opened in March 1877 with 115 deputies: 69 Muslims and 46 non-Muslims. In the middle of war it criticised ministers and debated the budget. In February 1878 Abdülhamid suspended it, and it did not meet again for thirty years."
+   },
+   "why": {
+    "tr": "Meclis, Balkan halklarını İstanbul'da temsil ederek ayrılığı önleme umudunun sonucuydu ve ilk kez farklı cemaatleri aynı çatı altında topladı. Kısa sürmesi iki şeye bağlıdır. Meclis gerçekten hesap sormaya başladı; savaşın sorumluluğunu üstlenmeyi reddetti. Rus ordusunun İstanbul önlerine gelmesi de padişaha olağanüstü hâl gerekçesi verdi. Ayrıca anayasanın mimarları daha açılıştan önce merkezden uzaklaştırılmıştı; meclisi savunacak örgütlü bir güç kalmamıştı.",
+    "en": "The parliament grew from the hope of preventing separation by representing the Balkan peoples in Istanbul, and it brought different communities under one roof for the first time. Its short life depended on two things. It really began to hold the government to account and refused to take responsibility for the war. And the Russian army's arrival near Istanbul gave the sultan the reason of emergency. Also, the makers of the constitution had been sent away before the opening, so no organised force was left to defend the parliament."
+   },
+   "detail": {
+    "tr": "İlk Osmanlı meclisi Mart 1877'de toplandı. Seçimler dolaylıydı. Mebusan Meclisi'nin 115 üyesinden 69'u Müslüman, 46'sı gayrimüslimdi; bu, Yeni Osmanlılar'ın istediği ortak temsilin ilk uygulamasıydı. Açılış nutkunda II. Abdülhamid istibdadın (keyfî yönetim) sona erdiğini duyurdu ve tebaanın tümüne Osmanlılar diye seslendi. Mebuslar da konuşmalarında istibdat devrinin kapandığını sık sık tekrarladı. O günlerde bu sözden anlaşılan, Abdülaziz ve Bâb-ı Âli paşalarının yönetimiydi.\nMeclis kısa ömrüne karşın canlıydı. Bakanlar sorgulandı, bütçe ve yolsuzluk tartışıldı, savaşın nasıl yürütüldüğü eleştirildi. 93 Harbi (Rumi 1293 yılına denk gelen 1877-78 Osmanlı-Rus Savaşı) kötü gidince mebuslar sorumluluğu üzerlerine almadı: savaşa girme kararı kendilerinin değil, hükümetin ve sarayındı. Abdülhamid buna çok öfkelendi.\nBu arada anayasayı getiren kadro dağıtılmıştı. Midhat Paşa daha Şubat 1877'de 113. madde uyarınca yurt dışına sürüldü; Ziya Paşa taşraya valiliğe gönderildi, Namık Kemal yargılandı ve adaya sürgün edildi. Anayasaya yakın başka paşalar ve subaylar da çeşitli gerekçelerle İstanbul'dan uzaklaştırıldı.\n1878 başında Rus ordusu Yeşilköy'e kadar geldi; top sesleri şehirden duyuluyordu. Avrupa devletleri Osmanlı'nın yardımına koşmadı: borç krizi ve Balkanlar yüzünden kamuoyu karşıydı, anayasa ise onlar için bir şey değiştirmemişti. Şubat 1878'de Abdülhamid meclisi tatil etti. Anayasa kâğıt üzerinde kaldı ama uygulanmadı. Padişah bundan sonra her işe kendisi karışan, sadrazamları sık sık değiştirip gücün hiçbir yerde birikmesine izin vermeyen bir yönetim kurdu. Meclis 1908'e kadar toplanmadı. Başkentte anayasayı savunacak önde gelen kimse kalmayınca, tatil kararına karşı örgütlü bir direniş de çıkmadı.",
+    "en": "The first Ottoman parliament met in March 1877. Elections were indirect. Of the 115 members of the Chamber of Deputies, 69 were Muslim and 46 non-Muslim; it was the first practice of the shared representation the Young Ottomans had asked for. In the opening speech Abdülhamid II announced that istibdad (despotism) was over and addressed all subjects as Ottomans. Deputies too often repeated that the age of despotism had closed. What people meant by it then was the rule of Abdülaziz and the pashas of the Porte.\nDespite its short life the parliament was lively. Ministers were questioned, the budget and corruption were debated, and the conduct of the war was criticised. When the '93 War (the Russo-Ottoman war of 1877-78, named after the Rumi calendar year 1293) went badly, deputies did not accept the blame: the decision to go to war was not theirs but the government's and the palace's. This made Abdülhamid furious.\nMeanwhile the group that had brought the constitution was broken up. Midhat Pasha was sent abroad under Article 113 already in February 1877; Ziya Pasha was sent to the provinces as governor, and Namık Kemal was put on trial and exiled to an island. Other pashas and officers who favoured the constitution were also removed from Istanbul on various grounds.\nIn early 1878 the Russian army came as far as Yeşilköy, and guns could be heard in the city. The European states did not rush to help: opinion was hostile because of the debt crisis and the Balkans, and the constitution had changed nothing for them. In February 1878 Abdülhamid suspended the parliament. The constitution stayed on paper but was not applied. From then on the sultan built a rule in which he took a hand in everything, changed grand viziers often and let power gather nowhere. Parliament did not meet until 1908. With no leading defender of the constitution left in the capital, there was also no organised resistance to the suspension."
+   },
+   "myth": {
+    "claim": {
+     "tr": "İlk meclis, padişahın her dediğini onaylayan göstermelik bir kurumdu.",
+     "en": "The first parliament was a showpiece that approved whatever the sultan wanted."
+    },
+    "answer": {
+     "tr": "Bakanları sorguladı, bütçeyi ve savaşın yürütülüşünü eleştirdi ve sorumluluğu saraya bıraktı. Tatil edilmesinin nedenlerinden biri tam da bu denetim girişimiydi.",
+     "en": "It questioned ministers, criticised the budget and the conduct of the war and left the responsibility with the palace. This attempt to hold power to account was one reason it was suspended."
+    }
+   },
+   "sources": [
+    "slides: 5.2 The First Ottoman Constitution",
+    "transcript 2024.12.10",
+    "lecture 2025-11-04",
+    "lecture 2025-11-13"
+   ]
+  }
+ },
+ "new_events": [
+  {
+   "id": "1840-provincial-councils",
+   "year": 1840,
+   "end": null,
+   "date_label": {
+    "tr": "1840 ve sonrası",
+    "en": "1840 onwards"
+   },
+   "title": {
+    "tr": "Taşra meclisleri: vilayetlerde ilk temsil",
+    "en": "Provincial councils: a first voice for the provinces"
+   },
+   "week": 5,
+   "threads": [
+    "center",
+    "equal"
+   ],
+   "importance": 2,
+   "summary": {
+    "tr": "Tanzimat, kaza ve sancak merkezlerinde yerel ileri gelenlerden ve sınırlı sayıda gayrimüslimden oluşan meclisler kurdu. Vergi ve yönetim işlerine yerelin sesini kattılar; başkentte ise benzer bir temsil yoktu.",
+    "en": "The Tanzimat set up councils in district and provincial centres made of local notables and a limited number of non-Muslims. They brought local voices into tax and administration, while the capital had nothing similar."
+   },
+   "why": {
+    "tr": "Gülhane düzenli vergi ve adil yönetim vaat etmişti, ama İstanbul taşrayı tanımadan ve yerel güçlülerin işbirliği olmadan bunu yürütemezdi. Meclis, ileri gelenleri devlet düzeninin içine alıyor, gayrimüslimlere de bir yer veriyor, merkeze bilgi ve rıza sağlıyordu. Amaç halk egemenliği değil, yönetimi kolaylaştırmaktı.",
+    "en": "Gülhane had promised orderly taxation and fair government, but Istanbul could not deliver this without knowing the provinces and without the cooperation of local strongmen. A council drew the notables into the state order, gave non-Muslims a seat and supplied the centre with information and consent. The aim was not popular rule but easier government."
+   },
+   "consequence": {
+    "tr": "Temsil ve seçim alışkanlığı taşrada başkentten önce başladı. 1864 Vilayet Kanunu meclisleri yeniden düzenledi.",
+    "en": "Habits of representation and election began in the provinces before the capital. The Vilayet Law of 1864 reorganised the councils."
+   },
+   "detail": {
+    "tr": "Tanzimat'ı düşününce akla İstanbul'daki fermanlar gelir. Oysa reformun sınandığı yer taşraydı: vergiyi kim, ne kadar ödeyecek, şikâyet nereye götürülecek?\nBunun için 1840'tan itibaren merkezlerde meclisler kuruldu. Örneğin Erzurum gibi bir sancakta (vilayetten küçük idari bölge) yönetici ve kadı ile birlikte yerli ileri gelenlerden seçilen üyeler oturuyor, belli sayıda gayrimüslim de yer alıyordu. Vergi dağıtımı, imar işleri ve yerel davalar burada görüşülüyordu. Seçim herkese açık değildi; pratikte varlıklı ve nüfuzlu aileler öne çıkıyor, meclisi kendi çıkarları için kullanabiliyordu. Yine de merkezin atadığı yöneticinin yanında yerelin sesini duyuran kalıcı bir kurum doğmuştu.\nBu kurumlar Tanzimat'ın karma niteliğini gösterir. Devlet aynı yıllarda Meclis-i Vâlâ'da kural yapıyor, 1840 ceza kanunu gibi metinlerle her yerde aynı hukuku uygulamaya çalışıyordu. Ama eski usuller de sürüyordu: iltizam (vergi toplama hakkının ihaleyle satılması) kaldırılacağı ilan edildiği hâlde imparatorluğun sonuna kadar bazı bölgelerde devam etti.\nAsıl çelişki merkezdeydi. Bir Erzurumlu, sancak meclisinde temsilci bulabilirdi; ama Bâb-ı Âli'nin kanunlarını, borçlanmasını ya da askerlik politikasını denetleyecek hiçbir seçilmiş kurum yoktu. Devlet güçlenirken toplumun devlete karşı söz söyleyecek araçları zayıf kalıyordu. 1860'larda Yeni Osmanlılar merkezde bir meclis istediğinde bu boşluğa işaret edecek; 1877'de mebus seçimlerinde taşra meclisleri devreye girecektir. Ahmed Cevdet Paşa'nın aktardığı bir konuşma bu boşluğu gösterir: yeni bir uygulamanın halkta hoşnutsuzluk yaratacağı söylendiğinde, Abdülaziz halkın sesini önemsemediğini belli eder. Devletin üst katı, özellikle hanedan, kalabalıklardan çekiniyor ve gücü paylaşmak istemiyordu; sansürün sertliği de bundandı. Taşrada tanınan söz hakkının merkeze taşınması bu yüzden uzun süre gecikti.",
+    "en": "When we think of the Tanzimat we think of edicts in Istanbul. But reform was tested in the provinces: who would pay tax and how much, and where could a complaint go?\nFor this, councils were set up in local centres from 1840. In a sancak (a district below the province) such as Erzurum, the governor and the judge sat with members chosen from local notables, and a certain number of non-Muslims had a place too. They discussed the sharing out of taxes, public works and local cases. Choosing members was not open to everyone; in practice wealthy and influential families came forward and could use the council for their own interest. Still, a lasting body had appeared that carried local voices beside the official sent from the centre.\nThese bodies show the mixed nature of the Tanzimat. In the same years the state was making rules in the Supreme Council (Meclis-i Vâlâ) and trying, with texts such as the penal code of 1840, to apply the same law everywhere. Old ways also went on: tax farming (iltizam, selling the right to collect taxes by auction), though declared abolished, continued in some regions until the end of the empire.\nThe real contradiction was at the centre. A person from Erzurum could find a representative in the local council, but no elected body checked the laws, borrowing or conscription policy of the Porte. The state grew stronger while society's means of answering it stayed weak. In the 1860s the Young Ottomans, asking for an assembly at the centre, would point to this gap, and in the elections of 1877 the provincial councils played a part in choosing deputies. A conversation reported by Ahmed Cevdet Pasha shows this gap: when told that a new measure would cause discontent among the people, Abdülaziz makes clear that their voice does not matter to him. The top of the state, above all the dynasty, was wary of crowds and did not want to share power; the harsh censorship came from this too. That is why the voice allowed in the provinces took so long to reach the centre."
+   },
+   "caused_by": [
+    "1839-gulhane"
+   ],
+   "led_to": [
+    "1864-vilayet-law",
+    "1877-first-parliament"
+   ],
+   "link_notes": {
+    "1839-gulhane": {
+     "tr": "Gülhane'nin vergi ve adalet vaadini taşrada yürütecek bir araç gerekiyordu.",
+     "en": "A tool was needed to carry Gülhane's promises on tax and justice into the provinces."
+    },
+    "1864-vilayet-law": {
+     "tr": "Vilayet Kanunu meclisleri yeni idari düzen içinde yeniden kurdu.",
+     "en": "The Vilayet Law rebuilt the councils inside a new provincial order."
+    },
+    "1877-first-parliament": {
+     "tr": "İlk mebus seçiminde taşra meclisleri rol oynadı.",
+     "en": "Provincial councils played a part in electing the first deputies."
+    }
+   },
+   "terms": [
+    {
+     "term": "Sancak",
+     "en": "district below the province",
+     "tr": "vilayetten küçük idari bölge"
+    },
+    {
+     "term": "İltizam",
+     "en": "tax farming: the right to collect a tax, sold by auction",
+     "tr": "vergi toplama hakkının ihaleyle satılması"
+    }
+   ],
+   "people": [
+    "Mustafa Reşid Paşa"
+   ],
+   "exam_angle": {
+    "tr": "Tanzimat'ta temsil neden taşrada vardı da merkezde yoktu?",
+    "en": "Why did the Tanzimat allow representation in the provinces but not at the centre?"
+   },
+   "image_query": "Ottoman provincial council members Tanzimat photograph",
+   "sources": [
+    "lecture 2025-10-21",
+    "general"
+   ],
+   "place": {
+    "name": {
+     "tr": "Erzurum",
+     "en": "Erzurum"
+    },
+    "lat": 39.905,
+    "lon": 41.27
+   }
+  },
+  {
+   "id": "1878-ciragan-incident",
+   "year": 1878,
+   "end": null,
+   "date_label": {
+    "tr": "20 Mayıs 1878",
+    "en": "20 May 1878"
+   },
+   "title": {
+    "tr": "Çırağan Baskını: Ali Suavi'nin darbe girişimi",
+    "en": "The Çırağan Raid: Ali Suavi's attempted coup"
+   },
+   "week": 7,
+   "threads": [
+    "consult",
+    "center"
+   ],
+   "importance": 2,
+   "summary": {
+    "tr": "Ali Suavi, çoğu Balkan muhaciri bir grupla Çırağan Sarayı'na girip tahttan indirilmiş V. Murad'ı yeniden padişah yapmaya çalıştı. Suavi öldürüldü, girişim bastırıldı.",
+    "en": "Ali Suavi, with a group made mostly of Balkan refugees, broke into Çırağan Palace to put the deposed Murad V back on the throne. Suavi was killed and the attempt was crushed."
+   },
+   "why": {
+    "tr": "Meclis üç ay önce kapatılmış, anayasayı savunan isimler sürgüne gönderilmişti. İstanbul savaştan kaçan, yurdunu yitirmiş ve öfkeli muhacirlerle doluydu. Açık muhalefet yolu kalmayınca geriye padişahı değiştirme yolu görünüyordu; üstelik iki yıl önce iki padişah indirilmişti.",
+    "en": "Parliament had been closed three months earlier and the defenders of the constitution sent into exile. Istanbul was full of angry refugees who had lost their homes in the war. With no open road for opposition, changing the sultan seemed the remaining way, and two sultans had been removed only two years before."
+   },
+   "consequence": {
+    "tr": "Abdülhamid'in komplo korkusu güçlendi; gözetim ve sansür sıkılaştı.",
+    "en": "Abdülhamid's fear of conspiracy grew, and surveillance and censorship tightened."
+   },
+   "detail": {
+    "tr": "Mayıs 1878'de İstanbul gergindi. Rus ordusu şehrin kapısındaydı, meclis kapalıydı, sokaklar Balkanlar'dan gelen muhacirlerle doluydu.\nAli Suavi, Yeni Osmanlılar'ın en ayrıksı ismiydi: medrese kökenli, ateşli bir hatip ve gazeteciydi. Avrupa'daki yıllarında arkadaşlarıyla yolları ayrılmış, İstanbul'a geç dönmüştü. Sonradan \"sarıklı ihtilalci\" diye anılacaktı. 20 Mayıs'ta, çoğu muhacirlerden oluşan bir kalabalıkla Çırağan Sarayı'na baskın yaptı. Amaç, orada tutulan V. Murad'ı çıkarıp yeniden tahta oturtmak ve Abdülhamid'i devirmekti.\nPlan hızla çöktü. Muhafızlar yetişti; Suavi başına aldığı bir darbeyle olay yerinde öldü, yandaşlarının bir kısmı da öldürüldü, kalanlar tutuklandı. Suavi'nin tam olarak ne tasarladığı ve ruh sağlığı bozuk olduğu bilinen Murad'ın neden daha iyi bir seçenek olacağını düşündüğü bugün de belirsizdir.\nOlay küçük ama sonuçları büyüktü. Abdülhamid zaten kendisine karşı sürekli bir komplo hazırlandığına inanıyordu ve bunu yabancı diplomatlara da söylüyordu. Kuşkusu temelsiz değildi: iki yıl içinde iki padişah indirilmiş, şimdi de sarayın kapısı zorlanmıştı. Bundan sonra Yıldız Sarayı'na çekildi, istihbarat ağını ve sansürü büyüttü, gücün başka ellerde toplanmasına izin vermedi. Abdülhamid bir yandan da kendisini halkı için çalışan dindar bir halife olarak sunmaya özen gösterdi. Kişiliğini öne çıkararak sarayın meşruiyetini yeniden kurmaya çalıştı; her işe bizzat karışması bakımından II. Mahmud'u andırıyordu. Bakanları sık sık değiştirmesinin nedeni de hiç kimsenin kendisine rakip olacak bir güç biriktirmesini istememesiydi.\nBu baskın, 1865'te başlayan Yeni Osmanlı hikâyesinin de acı kapanışı sayılır. Kurucu kadro dağılmış, sürgün edilmiş ya da susturulmuştu. Fikirleri ise şiirler ve gizlice okunan metinlerle yaşamayı sürdürdü.",
+    "en": "In May 1878 Istanbul was tense. The Russian army stood at the gates, parliament was closed and the streets were full of refugees from the Balkans.\nAli Suavi was the most unusual of the Young Ottomans: a man of religious education, a fiery speaker and journalist. In the European years he had broken with his friends, and he returned to Istanbul late. He was later called \"the revolutionary in a turban\". On 20 May he led a crowd, mostly refugees, in a raid on Çırağan Palace. The aim was to free Murad V, who was held there, seat him on the throne again and overthrow Abdülhamid.\nThe plan collapsed quickly. Guards arrived; Suavi died on the spot from a blow to the head, some of his followers were also killed and the rest arrested. What exactly Suavi intended, and why he thought Murad, known to be mentally unwell, would be a better choice, is still unclear.\nThe event was small but its results were large. Abdülhamid already believed that plots were being prepared against him all the time, and he told foreign diplomats so. His suspicion was not without ground: two sultans had been removed within two years, and now his own palace had been stormed. He withdrew to Yıldız Palace, enlarged his intelligence network and censorship, and let no one else gather power. At the same time Abdülhamid took care to present himself as a pious caliph working for his people. He tried to rebuild the legitimacy of the palace around his own person; in taking a hand in everything he resembled Mahmud II. He also changed ministers often because he did not want anyone to gather enough power to rival him.\nThe raid can also be seen as the bitter end of the Young Ottoman story that began in 1865. The founders were scattered, exiled or silenced. Their ideas went on living in poems and texts read in secret."
+   },
+   "caused_by": [
+    "1878-parliament-suspended",
+    "1876-abdulaziz-deposed"
+   ],
+   "led_to": [
+    "concept-hamidian-despotism"
+   ],
+   "link_notes": {
+    "1878-parliament-suspended": {
+     "tr": "Meclis kapanınca açık muhalefet yolu da kapandı.",
+     "en": "With parliament closed, the open road for opposition closed too."
+    },
+    "1876-abdulaziz-deposed": {
+     "tr": "1876'daki taht değişiklikleri Murad'ı geri getirme fikrini mümkün gösterdi.",
+     "en": "The changes of sultan in 1876 made bringing Murad back seem possible."
+    },
+    "concept-hamidian-despotism": {
+     "tr": "Baskın, padişahın kuşkusunu ve gözetim düzenini büyüttü.",
+     "en": "The raid fed the sultan's suspicion and system of surveillance."
+    }
+   },
+   "terms": [
+    {
+     "term": "Muhacir",
+     "en": "Muslim refugee or migrant arriving from lost lands",
+     "tr": "elden çıkan topraklardan gelen Müslüman göçmen"
+    }
+   ],
+   "people": [
+    "Ali Suavi",
+    "V. Murad",
+    "II. Abdülhamid"
+   ],
+   "exam_angle": {
+    "tr": "Çırağan Baskını, II. Abdülhamid'in kişisel yönetimini anlamaya nasıl yardım eder?",
+    "en": "How does the Çırağan raid help explain Abdülhamid II's personal rule?"
+   },
+   "image_query": "Çırağan Palace Istanbul 19th century Ali Suavi",
+   "sources": [
+    "lecture 2025-11-04",
+    "general"
+   ],
+   "place": {
+    "name": {
+     "tr": "Çırağan Sarayı, İstanbul",
+     "en": "Çırağan Palace, Istanbul"
+    },
+    "lat": 41.0433,
+    "lon": 29.0161
+   }
+  }
+ ],
+ "topics": {
+  "5": {
+   "intro": {
+    "tr": "1839'dan sonra devleti padişahtan çok Bâb-ı Âli'nin paşaları yönetir. Büyüyen bürokrasi her şeyi kurala bağlamaya çalışır; Kırım Savaşı imparatorluğu Avrupa siyasetine ve borca bağlar. 1856 Islahat Fermanı eşitlik ilan eder; ne Müslümanlar ne gayrimüslimler tam memnun olur. Borç 1875'te ödenemez hâle gelir.",
+    "en": "After 1839 the empire is run less by the sultan than by the pashas of the Sublime Porte. A growing bureaucracy tries to put everything under rules; the Crimean War ties the empire to European politics and to debt. The 1856 Reform Edict proclaims equality, and neither Muslims nor non-Muslims are fully content. By 1875 the debt can no longer be paid."
+   },
+   "context": {
+    "tr": "Abdülmecid ve ardından Abdülaziz, gündelik siyasetten uzak, Avrupai saraylarda yaşıyordu; pahalı Dolmabahçe bu yeni hayatın simgesiydi. Asıl hükümet Bâb-ı Âli'de, birbirine rakip paşa hiziplerindeydi: önce Reşid Paşa, sonra Âli ve Fuad Paşalar. Devlet ordusunu ve memur kadrosunu büyütmek için paraya muhtaçtı ve 1854'te ilk dış borcunu aldı. Köylü vergi ve askerlik yükünü taşıyor, merkezde ise sesini duyuracak bir meclis bulunmuyordu. Rusya Balkanlar'da ve Karadeniz'de bastırıyor, İngiltere ve Fransa Rusya'ya karşı Osmanlı'nın ayakta kalmasını istiyor, ama bunun karşılığında iç reform bekliyordu.",
+    "en": "Abdülmecid and then Abdülaziz lived away from daily politics in European-style palaces; costly Dolmabahçe was the symbol of this new life. Real government sat at the Sublime Porte, among rival factions of pashas: first Reşid Pasha, then Âli and Fuad Pasha. The state needed money to enlarge its army and officialdom, and took its first foreign loan in 1854. Villagers carried the burden of tax and conscription, and there was no assembly at the centre to hear them. Russia pressed in the Balkans and on the Black Sea; Britain and France wanted the Ottomans to stand against Russia, but expected reform at home in return."
+   },
+   "story": {
+    "tr": "Bu dönemi okurken bir tuzaktan kaçınmak gerekir: Gülhane'den Islahat'a, oradan anayasaya giden hazır bir plan yoktu. Her metin kendi krizinin, hizip pazarlığının ve dış baskının ürünüydü. Ortak olan yön, devleti dağınık, olaya göre verilen kararlardan yazılı ve standart kurallara taşıma çabasıydı. Ceza kanunu, taşra meclisleri, arazi kanunu, cemaat nizamnameleri ve yayımlanan kanun derlemeleri (Düstur) bunun parçalarıdır.\nBu işi bürokrasi yürüttü. Kâtip sayısı 18. yüzyıl sonunda yaklaşık 2.000 iken 1880'lerde 35.000'i buldu. Maaşlı bir memur orta sınıfı doğdu; yine de konak ve himaye ilişkileri kurallarla yan yana sürdü. Tepede paşa hizipleri yarışıyordu: Reşid Paşa İngiltere'ye dayanarak eski kuşağı tasfiye etti; 1850'lerde Fransa'ya yakın Âli ve Fuad Paşalar öne geçti. Padişah geri çekildikçe birkaç paşanın yönetimi \"bürokratik istibdat\" diye eleştirildi.\nKırım Savaşı (1853-56) bu düzeni Avrupa'ya bağladı. İmparatorluk Avrupa devletler topluluğuna alındı, ama karşılığında gayrimüslimler için söz verdi ve borçlanmaya başladı. 1856 Islahat Fermanı eşitliği ilan etti. Cizye kalktı, yerine bedel-i askerî geldi; Müslümanlar üstünlüklerini, bazı gayrimüslim cemaatler eski ayrıcalıklarını yitirdiklerini düşündü.\nAsıl gerilim devlet ile toplum arasındaydı. Devlet güçleniyor, toplumun ona karşı ses çıkaracağı kurumlar zayıf kalıyordu. Kuleli'deki komplocular, Lübnan, Girit ve Eflak'taki isyancılar devleti kendi adalet vaadiyle sorguladı. Bu arada ordu, memurlar ve saray harcamaları borcu büyüttü; 1875'te faizin yarısı nakit ödenemedi. Geriye güçlü bir bürokrasi, Avrupa'ya bağlı bir maliye ve çözülmemiş bir soru kaldı: bu devleti kim denetleyecek?",
+    "en": "Reading this period, avoid one trap: there was no ready plan leading from Gülhane to the Reform Edict and on to a constitution. Each text came from its own crisis, bargaining between factions and foreign pressure. What they shared was an effort to move the state from scattered, case-by-case decisions to written, standard rules. The penal code, provincial councils, the Land Code, community regulations and published collections of laws (Düstur) are parts of this.\nThe bureaucracy did the work. Scribes numbered about 2,000 at the end of the 18th century and 35,000 by the 1880s. A salaried middle class of officials appeared, though households and patronage lived on beside the rules. At the top, factions of pashas competed: Reşid Pasha, leaning on Britain, pushed out the older generation; in the 1850s Âli and Fuad Pasha, close to France, moved ahead. As the sultan stepped back, the rule of a few pashas was attacked as \"bureaucratic despotism\".\nThe Crimean War (1853-56) tied this order to Europe. The empire was admitted to the European concert, but in return it made promises for non-Muslims and it began to borrow. The Reform Edict of 1856 proclaimed equality. The cizye ended and an exemption tax took the place of service; Muslims felt they had lost their higher place, and some non-Muslim communities felt they had lost old privileges.\nThe deepest tension was between state and society. The state grew stronger while society's means of answering it stayed weak. The plotters of Kuleli and rebels in Lebanon, Crete and Wallachia questioned the state by its own promise of justice. Meanwhile army, officials and palaces swelled the debt; in 1875 half the interest could not be paid in cash. What remained was a strong bureaucracy, finances tied to Europe and an open question: who would control this state?"
+   }
+  },
+  "6": {
+   "intro": {
+    "tr": "Bütün tebaa eşitse onları ne bir arada tutacak? Osmanlıcılığın cevabı ortak bir Osmanlı yurttaşlığıdır. Ama 1876'ya kadar bu, bütünlüklü bir politikadan çok parça parça adımlardır. Yeni Osmanlılar eşitliğin ancak herkesin temsil edildiği bir meclisle gerçek olacağını savunur.",
+    "en": "If all subjects are equal, what holds them together? Ottomanism answers: a common Ottoman citizenship. Yet until 1876 it is a set of separate steps more than a complete policy. The Young Ottomans argue that equality becomes real only with a parliament in which all are represented."
+   },
+   "context": {
+    "tr": "1860'ların ortasında Osmanlı, dışarıdan bakınca Avrupa devletler topluluğunun üyesiydi; içeride ise iktidar Âli ve Fuad Paşaların elindeydi. Islahat Fermanı eşitlik vaat etmişti, ama askerlikte, mahkemede ve temsilde eşitsizlik sürüyordu. Gayrimüslimlerin cemaat kurulları ve dışarıda hamileri vardı; Müslüman çoğunluk askerlik yükünden ve sesinin duyulmamasından yakınıyordu. İstanbul'da özel gazeteler çıkmaya, okuyan bir orta sınıf oluşmaya başlamıştı; sansür de sıkıydı. Devlet Girit ve Balkanlar'daki krizlerle uğraşıyor, ağır faizle borç alıyor ve dinlere göre ayrılmış bir toplumu \"Osmanlı\" kimliği altında tutmanın yolunu arıyordu.",
+    "en": "In the mid-1860s the empire, seen from outside, was a member of the European concert; inside, power lay with Âli and Fuad Pasha. The Reform Edict had promised equality, but inequality continued in military service, in the courts and in representation. Non-Muslims had community councils and protectors abroad; the Muslim majority complained of the burden of service and of not being heard. In Istanbul private newspapers had appeared and a reading middle class was forming, under tight censorship. The state was busy with crises in Crete and the Balkans, borrowed at high interest and looked for a way to keep a society divided by religion under one \"Ottoman\" identity."
+   },
+   "story": {
+    "tr": "Osmanlıcılık hazır bir proje olarak doğmadı. 19. yüzyılda her kriz ayrı bir cevap doğurdu: 1856 Fermanı eşitlik ilan etti, 1860'larda gayrimüslim cemaatler kendi nizamnamelerini yaptı, 1869 Tâbiiyet Kanunu kimin Osmanlı uyruğu olduğunu tanımladı. Adımlar birbirini tam tutmuyordu. Devlet bir elle herkesi eşit sayarken öteki elle cemaatleri ayrı ayrı yönetiyordu; cizyeyi kaldırırken bedel koyuyordu.\nBu yarım eşitlik iki tarafta da kırgınlık yarattı. Müslümanlar ölen askerin, boş kalan tarlanın yükünü taşırken gayrimüslimlerin kayırıldığını düşündü; üstelik patrikhane ya da elçilik gibi bir kapıları da yoktu. Gayrimüslimler ise mahkemede ve yönetimde eşitliği hâlâ göremiyordu. \"Osmanlı\" adı bile sorunluydu: hanedan için o, ailenin adıydı.\nBoşluğa Tanzimat'ın yetiştirdiği bir kuşak girdi. Şinasi'nin açtığı gazetecilik yolundan yürüyen Namık Kemal, Ziya Bey, Ali Suavi, Teodor Kasap ve arkadaşları Âli ve Fuad Paşaların denetimsiz iktidarını hedef aldı. 1867'de Mustafa Fazıl Paşa'nın mektubu ve sürgün kararı muhalefeti Avrupa'ya taşıdı; Muhbir ve Hürriyet orada çıktı. Kemal 1868'de \"Mesele-i Müsavat\"ta hukuk önünde eşitliği savundu, imtiyaz dağıtan Avrupa güdümlü siyaseti eleştirdi ve çözümü meclise bağladı. Bunun Müslümanı gayrimüslimden tamamen aynı \"şerefte\" saymadığını da açıkça söyledi; Osmanlıcılığının sınırı buradaydı.\nSorunun düğümü şuydu: ortak yurttaşlık ortak temsil ister, devlet ise temsilden çekiniyordu. Yeni Osmanlılar bu temsili İslam'ın meşveret ilkesiyle savunacaktı.",
+    "en": "Ottomanism was not born as a ready project. In the 19th century each crisis produced its own answer: the 1856 edict proclaimed equality, in the 1860s non-Muslim communities made their own regulations, and the 1869 Nationality Law defined who was an Ottoman subject. The steps did not quite match. With one hand the state counted everyone equal, with the other it ruled the communities separately; it removed the cizye and set an exemption tax.\nThis half equality left resentment on both sides. Muslims, carrying the dead soldiers and the empty fields, felt non-Muslims were favoured; nor had they a door like a patriarchate or an embassy. Non-Muslims still did not see equality in courts and government. Even the name \"Ottoman\" was a problem: for the dynasty it was the family's name.\nA generation trained by the Tanzimat stepped into the gap. Following the road Şinasi had opened in journalism, Namık Kemal, Ziya Bey, Ali Suavi, Teodor Kasap and their friends took aim at the unchecked power of Âli and Fuad Pasha. In 1867 Mustafa Fazıl Pasha's letter and the government's exile orders moved the opposition to Europe, where Muhbir and Hürriyet appeared. In \"The Question of Equality\" (1868) Kemal defended equality before the law, attacked a European-driven policy that handed out privileges and tied the solution to a parliament. He also said openly that this did not make non-Muslims equal to Muslims in \"honour\"; here lay the limit of his Ottomanism.\nThe knot was this: shared citizenship needs shared representation, and the state was afraid of representation. The Young Ottomans would defend it through the Islamic principle of consultation."
+   }
+  },
+  "7": {
+   "intro": {
+    "tr": "Yeni Osmanlılar denetimsiz yönetime karşı meşveret, hürriyet ve hesap verme ister. 1875-76'da iflas, isyanlar ve diplomatik kriz bu fikirleri siyasete taşır: sultan indirilir, anayasa ilan edilir, meclis toplanır. 1878'de II. Abdülhamid meclisi tatil eder.",
+    "en": "Against unchecked rule the Young Ottomans ask for consultation, liberty and accountability. In 1875-76 default, revolts and a diplomatic crisis carry these ideas into politics: a sultan is deposed, a constitution is proclaimed and a parliament meets. In 1878 Abdülhamid II suspends it."
+   },
+   "context": {
+    "tr": "Fuad (1869) ve Âli Paşa (1871) ölünce tepede bir boşluk doğdu. Abdülaziz yönetimi eline almaya çalıştı, sadrazamlar hızla değişti; Mahmud Nedim Paşa en sevilmeyen isimlerden oldu. Dış borç birikmişti, 1873-75'te Anadolu'da kıtlık vardı ve 1875'te devlet ödemelerini kısmak zorunda kaldı. Balkanlar'da isyanlar başladı; Avrupa kamuoyu Osmanlı aleyhine döndü, muhacirler İstanbul'a aktı. Başkentte gazeteler, kahvehaneler, tiyatro ve medrese öğrencileri saray dışında bir kamuoyu oluşturmuştu. Devlet hem parasız, hem güvensiz, hem de dışarıdan sıkı gözetim altındaydı.",
+    "en": "The deaths of Fuad (1869) and Âli Pasha (1871) left a gap at the top. Abdülaziz tried to take government into his own hands and grand viziers changed quickly; Mahmud Nedim Pasha became one of the most disliked. Foreign debt had piled up, famine struck Anatolia in 1873-75, and in 1875 the state had to cut its payments. Revolts began in the Balkans; European opinion turned against the Ottomans and refugees poured into Istanbul. In the capital newspapers, coffee houses, theatre and religious students had formed a public opinion outside the palace. The state was short of money and security, and closely watched from outside."
+   },
+   "story": {
+    "tr": "1876 Anayasası sık sık birkaç paşanın halktan kopuk darbesi gibi anlatılır. Oysa arkasında on yıllık bir fikir mücadelesi vardı. Yeni Osmanlılar meşveret, hürriyet, mesuliyet ve vatan kelimelerini dolaşıma soktu. Gazeteleri yasaklansa da okundu; Namık Kemal'in şiirleri ezberlendi. 1873'te \"Vatan yahut Silistre\" seyirciyi coşturunca hükümet korktu ve Kemal'i Magosa'ya sürdü.\nSonra krizler üst üste geldi. Borç 1875'te ödenemez oldu. Hersek'te, ardından Bosna ve Bulgaristan'da isyan çıktı; iki tarafın şiddeti, ordunun sert bastırması ve Gladstone'un broşürü Avrupa'yı Osmanlı'ya karşı çevirdi. Muhacirler İstanbul'daki öfkeyi artırdı. 1876 baharında softalar sokağa döküldü, Mahmud Nedim düştü, Abdülaziz tahttan indirildi. V. Murad'ın sağlığı elvermeyince anayasa sözü veren II. Abdülhamid tahta çıktı.\nAnayasa iki işe birden yarayacaktı: içeride yönetimi sınırlayacak, dışarıda Balkanlar için istenen özerkliklere karşı \"herkes mecliste temsil ediliyor\" cevabını verecekti. 23 Aralık 1876'da, İstanbul Konferansı'nın açıldığı gün ilan edildi. Güçler yine de ikna olmadı; savaş 1877'de başladı.\nMeclis gerçek bir denetim denemesi yaptı: bakanları sorguladı, savaşın sorumluluğunu üstlenmedi. Öncü kadro ise çoktan sürgüne gönderilmişti. Rus ordusu şehrin kapısına gelince Abdülhamid Şubat 1878'de meclisi tatil etti. Mayısta Ali Suavi'nin Çırağan Baskını kanla bitti. Anayasa rafa kalktı ama kaldırılmadı; dili 1908'e kadar gizlice yaşadı.",
+    "en": "The 1876 Constitution is often told as a coup by a few pashas cut off from the people. Behind it, however, lay ten years of struggle over ideas. The Young Ottomans put consultation, liberty, accountability and homeland into circulation. Their papers were banned and still read; Namık Kemal's poems were memorised. When \"Vatan yahut Silistre\" roused its audience in 1873, the government took fright and exiled Kemal to Famagusta.\nThen crises piled up. In 1875 the debt could not be paid. Revolt broke out in Herzegovina, then in Bosnia and Bulgaria; violence on both sides, the army's harsh repression and Gladstone's pamphlet turned Europe against the Ottomans. Refugees raised anger in Istanbul. In spring 1876 religious students took to the streets, Mahmud Nedim fell and Abdülaziz was deposed. Murad V's health failed, and Abdülhamid II, who promised a constitution, took the throne.\nThe constitution was to do two jobs: limit government at home, and answer the demands for Balkan autonomy abroad by saying that everyone was represented in parliament. It was proclaimed on 23 December 1876, the day the Istanbul Conference opened. The powers were still not persuaded, and war began in 1877.\nThe parliament made a real attempt at control: it questioned ministers and refused to take responsibility for the war. But the leading group had already been sent away. When the Russian army reached the city's doors, Abdülhamid suspended parliament in February 1878. In May Ali Suavi's raid on Çırağan ended in blood. The constitution was shelved but not abolished; its language lived on in secret until 1908."
+   }
+  }
+ },
+ "tours": {
+  "5": [
+   {
+    "event": "concept-tanzimat-bureaucracy",
+    "tr": "Gülhane güvenlik ve adalet vaat etti. Peki bu sözü kim tutacaktı? Padişah siyasetten çekilirken iş Bâb-ı Âli'nin memurlarına ve birbiriyle yarışan paşalara kaldı. Kâtipler hızla çoğaldı; devlet ilk kez her yere yazıyla ulaşmaya çalıştı.",
+    "en": "Gülhane promised security and justice. But who would keep the promise? As the sultan stepped back from politics, the job fell to the officials of the Porte and to rival pashas. Scribes multiplied fast, and for the first time the state tried to reach everywhere in writing."
+   },
+   {
+    "event": "1840-provincial-councils",
+    "tr": "Kâğıttaki kural taşraya inmeden işe yaramazdı. Bu yüzden vilayet ve sancaklarda, yerli ileri gelenlerle birkaç gayrimüslimin oturduğu meclisler kuruldu. Taşra söz almaya başladı; başkentte ise hâlâ hesap soracak bir meclis yoktu.",
+    "en": "A rule on paper was useless until it reached the provinces. So councils were set up there, with local notables and some non-Muslims. The provinces gained a voice, while the capital still had no assembly that could ask for an account."
+   },
+   {
+    "event": "1845-education-council",
+    "tr": "Meclis ve nizamname çoğaldıkça asıl eksik ortaya çıktı: bunları okuyup uygulayacak insan. Abdülmecid 1845'te ordu dışında bir şey yapılmadığından yakındı. Devlet kendi okul düzenini kurmaya girişti ve farkında olmadan geleceğin eleştirmenlerini de yetiştirdi.",
+    "en": "As councils and regulations grew, the real gap showed: people able to read and apply them. In 1845 Abdülmecid complained that nothing had been done outside the army. The state began to build its own schools and, without knowing it, trained its future critics."
+   },
+   {
+    "event": "1853-crimean-war",
+    "tr": "Bu iç dönüşüm sürerken dış baskı patladı. Rusya Ortodoksları koruma iddiasıyla yüklendi; İngiltere ve Fransa güç dengesi için Osmanlı'nın yanına geçti. Zafer pahalıydı: ilk dış borç alındı ve müttefikler gayrimüslimler için reform bekledi.",
+    "en": "While this change went on, outside pressure exploded. Russia pushed with its claim to protect the Orthodox; Britain and France joined the Ottomans to keep the balance of power. Victory was costly: the first foreign loan was taken and the allies expected reform for non-Muslims."
+   },
+   {
+    "event": "1856-islahat-edict",
+    "tr": "Bâb-ı Âli, reformu Avrupa dayatmadan kendisi ilan etti: herkes eşitti, cizye kalkıyordu. Ama askerlik bedele bağlandı, cemaatler ayrı kaldı. Birçok Müslüman yerini kaybettiğini düşündü; bazı gayrimüslimler de eski ayrıcalıklarını aradı.",
+    "en": "The Porte proclaimed reform itself before Europe could impose it: all were equal and the cizye ended. Yet military service became payable, and communities stayed separate. Many Muslims felt they had lost their place, and some non-Muslims missed their old privileges."
+   },
+   {
+    "event": "1859-kuleli-plot",
+    "tr": "Tepki önce gizli bir komploya dönüştü. Kırım gazisi Şeyh Ahmed ve çevresi adaletsizlikten, temsilsizlikten ve şeriattan uzaklaşmaktan yakınıyordu. Şikâyet edecek meclis olmayınca padişaha karşı plan kurdular; hükümet onları idam etmeyip sürdü.",
+    "en": "The reaction first took the form of a secret plot. Şeyh Ahmed, a Crimean veteran, and his circle complained of injustice, lack of representation and distance from the sharia. With no assembly to complain to, they plotted against the sultan; the government exiled rather than executed them."
+   },
+   {
+    "event": "1860-lebanon-civil-strife",
+    "tr": "Vaatler yalnız İstanbul'da tartışılmadı. Lübnan'da mezhep şiddeti Fransız askerini getirdi; Girit'te ve Eflak'ta isyancılar devlete kendi adalet sözünü hatırlattı. Her yerel kriz Avrupa'nın masasına çıkabiliyordu; bu da devleti daha çok harcamaya ve asker tutmaya zorladı.",
+    "en": "The promises were not debated only in Istanbul. In Lebanon sectarian violence brought French troops; in Crete and Wallachia rebels reminded the state of its own word on justice. Any local crisis could reach Europe's table, which forced the state to spend more and keep more soldiers."
+   },
+   {
+    "event": "1875-bankruptcy",
+    "tr": "Ordu, memurlar, saraylar ve krizler borçla döndü; yeni borç eskisinin faizine gitti. Kıtlık vergiyi kurutunca 1875'te ödeme aksadı. Artık herkes şunu soruyordu: parayı ve gücü bu kadar harcayan yönetimden kim hesap soracak?",
+    "en": "Army, officials, palaces and crises ran on borrowed money, and new loans paid the interest on old ones. When famine dried up taxes, payment failed in 1875. Now the question was open: who would call to account a government that spent money and power like this?"
+   }
+  ],
+  "6": [
+   {
+    "event": "1856-islahat-edict",
+    "tr": "Bir devletin tebaası farklı dinlerden ve dillerden geliyorsa onları ne bir arada tutar? 1856'da verilen cevap eşitlikti. Ama cevap hazır bir plandan değil, savaşın ve Avrupa baskısının içinden çıktı; nasıl uygulanacağı belli değildi.",
+    "en": "If a state's subjects have different religions and languages, what holds them together? The answer given in 1856 was equality. But it came not from a ready plan; it came out of war and European pressure, and nobody was sure how it would work."
+   },
+   {
+    "event": "1863-community-constitutions",
+    "tr": "Eşitlik ilan edilince cemaatlerden kendi düzenlerini yazmaları istendi. Rumlar, Ermeniler ve Yahudiler seçilmiş kurullar kurdu. İçeride katılım arttı, ama insanlar devlete yine cemaatleri üzerinden bağlı kaldı. Müslümanların ise böyle bir temsil kapısı yoktu.",
+    "en": "Once equality was declared, communities were asked to write their own rules. Greeks, Armenians and Jews set up elected councils. Participation grew inside, but people were still linked to the state through their communities. Muslims had no such door of representation."
+   },
+   {
+    "event": "concept-ottomanism",
+    "tr": "Devlet böylece bir adım ileri, bir adım geri yürüdü: cizye kalktı, bedel geldi; herkes eşit sayıldı, herkes ayrı yönetildi. Ortak Osmanlı kimliği fikri vardı ama bütünlüklü politika yoktu. Kırgınlık iki tarafta da birikti.",
+    "en": "So the state moved one step forward and one back: the cizye went and an exemption tax came; all were counted equal and all were governed separately. The idea of a common Ottoman identity existed, but no complete policy did. Resentment piled up on both sides."
+   },
+   {
+    "event": "1865-young-ottomans",
+    "tr": "Bu boşluğu Tanzimat'ın kendi yetiştirdiği memur-yazarlar gördü. Namık Kemal ve arkadaşları gazetede sade ve keskin bir dille sorunun paşaların denetimsiz iktidarı olduğunu savundu. Gerçek eşitlik ve adalet için hükümete hesap soracak bir kurum gerekiyordu.",
+    "en": "Writer-officials trained by the Tanzimat itself saw this gap. In a clear and sharp newspaper style, Namık Kemal and friends argued that the problem was the unchecked power of the pashas. Real equality and justice needed an institution that could hold government to account."
+   },
+   {
+    "event": "1867-mustafa-fazil-letter",
+    "tr": "İstanbul'da bunu söylemek giderek imkânsızlaştı. Küskün prens Mustafa Fazıl'ın padişaha açık mektubu ortalığı karıştırdı, hükümet muhalifleri sürgün görevlerine atadı. Onlar da Avrupa'ya kaçtı; prensin parasıyla serbestçe basmaya başladılar.",
+    "en": "Saying this in Istanbul became harder and harder. The open letter of the aggrieved prince Mustafa Fazıl to the sultan caused a stir, and the government sent critics off to posts that meant exile. They left for Europe instead and, with the prince's money, began to print freely."
+   },
+   {
+    "event": "1868-mesele-i-musavat",
+    "tr": "Avrupa'dan Kemal eşitlik sorusunu açıkça tartıştı. Hukuk önünde eşitliğe evet, şeref eşitliğine ve gruplara imtiyaza hayır dedi. Ona göre asıl eksik, ne Müslümanın ne gayrimüslimin hükümeti denetleyebilmesiydi; çözüm ortak bir meclisti.",
+    "en": "From Europe Kemal took on the question of equality openly. He said yes to equality before the law, no to equality of honour and to privileges for groups. In his view the real lack was that neither Muslim nor non-Muslim could check the government; the answer was a shared assembly."
+   },
+   {
+    "event": "1869-nationality-law",
+    "tr": "Aynı sırada Bâb-ı Âli kendi yolundan ilerledi. Birçok tebaa yabancı pasaport ve himaye kullanıyordu. 1869 kanunu dinden bağımsız bir Osmanlı uyrukluğu tanımladı. Kimin Osmanlı olduğu belli oldu; o Osmanlı'nın siyasi hakları ise hâlâ belirsizdi.",
+    "en": "Meanwhile the Porte went its own way. Many subjects used foreign passports and protection. The law of 1869 defined Ottoman nationality without regard to religion. It was now clear who was an Ottoman; what political rights that Ottoman had was still open."
+   },
+   {
+    "event": "concept-meshveret",
+    "tr": "Ortak yurttaşlık ortak temsil istiyordu. Ama meclis fikri \"Avrupa taklidi\" diye reddedilebilirdi. Yeni Osmanlılar bu yüzden İslam'ın meşveret, yani danışma ilkesine dayandı. Bu kelime onları anayasaya götüren yolu açacaktı.",
+    "en": "Shared citizenship called for shared representation. But the idea of a parliament could be rejected as copying Europe. So the Young Ottomans rested it on the Islamic principle of meşveret, consultation. That word would open the road to the constitution."
+   }
+  ],
+  "7": [
+   {
+    "event": "concept-meshveret",
+    "tr": "Yeniçeriler gitmiş, ulema devlete bağlanmıştı; hükümeti kim frenleyecekti? Yeni Osmanlılar'ın cevabı meşveretti: halkın seçtiği bir meclis, hesap veren yöneticiler, yazılı bir anayasa. Fikir hazırdı; eksik olan onu siyasete sokacak andı.",
+    "en": "The Janissaries were gone and the ulema tied to the state; who would brake the government? The Young Ottomans answered with consultation: an elected assembly, accountable rulers and a written constitution. The idea was ready; what was missing was the moment to make it politics."
+   },
+   {
+    "event": "1873-vatan-yahut-silistre",
+    "tr": "Fikirler önce duygu olarak yayıldı. Namık Kemal'in Silistre savunmasını anlatan oyunu seyirciyi vatan ve hürriyet heyecanıyla doldurdu. Hükümet kalabalıktan korkup Kemal'i sürdü; sürgün onu daha da ünlü yaptı ve şiirleri elden ele dolaştı.",
+    "en": "The ideas first spread as feeling. Namık Kemal's play on the defence of Silistre filled its audience with excitement for homeland and liberty. Afraid of the crowd, the government exiled him; exile made him even more famous and his poems passed from hand to hand."
+   },
+   {
+    "event": "1875-herzegovina-revolt",
+    "tr": "Ardından krizler üst üste bindi: kıtlık, iflas ve Balkan isyanları. Sert bastırma Avrupa'yı karşıya geçirdi, güçler özerklik istemeye başladı. Devlet adamları için anayasa artık yalnız muhalefetin hayali değil, dağılmayı önleyecek bir araç gibi görünüyordu.",
+    "en": "Then the crises piled up: famine, default and Balkan revolts. Harsh repression turned Europe against the empire, and the powers began to ask for autonomy. To statesmen a constitution now looked less like an opposition dream and more like a tool against break-up."
+   },
+   {
+    "event": "1876-abdulaziz-deposed",
+    "tr": "Abdülaziz ve sadrazamı bu krizin yüzü oldu. Softalar sokağa çıktı, paşalar, subaylar ve şeyhülislam birleşti. Sultan indirildi; ardından gelen V. Murad dayanamadı. Tahta, anayasa sözü veren II. Abdülhamid çıkarıldı.",
+    "en": "Abdülaziz and his grand vizier became the face of the crisis. Students took to the streets, and pashas, officers and the şeyhülislam joined forces. The sultan was deposed; Murad V, who followed, could not cope. Abdülhamid II, who promised a constitution, was put on the throne."
+   },
+   {
+    "event": "1876-first-constitution",
+    "tr": "Söz tutuldu: meclis, eşit Osmanlılık ve kişi hürriyeti yazıya geçti. Ama yazanlar padişaha muhtaçtı ve savaş yaklaşıyordu. Bu yüzden bakanlar sultana bağlı kaldı, ona sürgün yetkisi bile tanındı. Zafer, içinde kendi zayıflığını taşıyordu.",
+    "en": "The promise was kept: a parliament, equal Ottomanness and personal liberty were put in writing. But the authors needed the sultan and war was near. So ministers stayed bound to him, and he even received the power to exile. The victory carried its own weakness."
+   },
+   {
+    "event": "1876-istanbul-conference",
+    "tr": "Anayasa, büyük güçler İstanbul'da toplandığı gün top atışlarıyla duyuruldu. Mesaj açıktı: herkes temsil edilecekse Balkanlar'a ayrıcalık gerekmez. Güçler bunu yeterli bulmadı, Bâb-ı Âli planı reddetti ve savaş yolu açıldı.",
+    "en": "The constitution was announced by cannon fire on the day the great powers met in Istanbul. The message was clear: if all are represented, the Balkans need no privileges. The powers did not accept this, the Porte refused their plan and the road to war opened."
+   },
+   {
+    "event": "1877-first-parliament",
+    "tr": "Meclis savaşın gölgesinde toplandı ve susmadı: bakanları sorguladı, yenilginin sorumluluğunu üstlenmedi. Anayasayı getiren kadro ise sürülmüştü. Rus ordusu İstanbul'a dayanınca Abdülhamid, olağanüstü hâl gerekçesiyle meclisi tatil etti.",
+    "en": "Parliament met under the shadow of war and did not stay silent: it questioned ministers and refused to own the defeat. But those who had brought the constitution had been sent away. When the Russians reached Istanbul, Abdülhamid pleaded emergency and suspended it."
+   },
+   {
+    "event": "1878-ciragan-incident",
+    "tr": "Açık yol kapanınca Ali Suavi eski padişah Murad'ı geri getirmek için Çırağan'ı bastı ve öldürüldü. Abdülhamid'in komplo korkusu büyüdü. Bundan sonra gücü tek elde, Yıldız Sarayı'nda toplayacak; sıradaki hikâye onun otuz yıllık yönetimidir.",
+    "en": "With the open road closed, Ali Suavi stormed Çırağan to bring back the former sultan Murad, and was killed. Abdülhamid's fear of plots grew. From now on he would gather power into one hand at Yıldız Palace; the next story is his thirty years of rule."
+   }
+  ]
+ },
+ "decisions": [
+  {
+   "id": "ali-1856",
+   "event": "1856-islahat-edict",
+   "year": 1856,
+   "who": {
+    "tr": "Âli Paşa",
+    "en": "Âli Pasha"
+   },
+   "title": {
+    "tr": "Barış masasından önce",
+    "en": "Before the peace table"
+   },
+   "scene": {
+    "tr": "Yıl 1856. Kırım'da savaş bitiyor, Paris'te barış konuşulacak. Müttefiklerin askeri ve parası olmadan Rusya'yı durduramazdın. Onlar gayrimüslimlerin durumunun düzeltilmesini istiyor; Rusya Ortodoksların koruyuculuğundan vazgeçmek istemiyor. İçeride ise birçok Müslüman eşitliği kendi yerinin elinden alınması sayacak. Vereceğin cevap, devletin Avrupa'daki yerini de belirleyecek. Ne yaparsın?",
+    "en": "It is 1856. The Crimean War is ending and peace will be talked over in Paris. Without the allies' soldiers and money you could not have stopped Russia. They want the position of non-Muslims improved; Russia does not want to give up its role as protector of the Orthodox. At home many Muslims will see equality as the loss of their place. Your answer will also decide the state's place in Europe. What do you do?"
+   },
+   "options": [
+    {
+     "label": {
+      "tr": "Konu iç işimiz de, hiçbir yeni söz verme",
+      "en": "Call it a domestic matter and promise nothing new"
+     },
+     "result": {
+      "tr": "Müttefik desteği zayıflar, Rusya'nın koruma iddiası canlı kalırdı. Güçler büyük olasılıkla barış metnine kendi şartlarını yazdırmaya çalışacaktı; toprak bütünlüğü güvencesi de tehlikeye girerdi. Üstelik savaştan yeni çıkmış, borçlanmaya başlamış bir devlet olarak pazarlık gücün çok sınırlı olurdu.",
+      "en": "Allied support would likely weaken and Russia's claim to protect would stay alive. The powers would probably have tried to write their own terms into the peace, and the guarantee of territory would be at risk. As a state just out of war and newly in debt, you would also have very little bargaining power."
+     },
+     "history": false
+    },
+    {
+     "label": {
+      "tr": "Antlaşmadan önce eşitliği kendi fermanınla ilan et",
+      "en": "Proclaim equality in your own edict before the treaty"
+     },
+     "result": {
+      "tr": "Reform padişahın kendi iradesi olarak sunuldu, Osmanlı Avrupa devletler topluluğuna girdi. Bedeli, Müslümanlarda kırgınlık ve Avrupa'nın bundan sonra sözün tutulmasını izlemesiydi. Kâğıttaki eşitliği mahkemede, orduda ve dairelerde uygulamak ise ayrı ve uzun bir mücadele olacaktı.",
+      "en": "Reform was presented as the sultan's own will and the empire entered the European concert. The price was Muslim resentment and Europe watching from then on whether the promise was kept. Applying the written equality in courts, army and offices would be a separate and long struggle."
+     },
+     "history": true
+    },
+    {
+     "label": {
+      "tr": "Reformu antlaşma maddesi yap, uygulamayı güçler denetlesin",
+      "en": "Make reform a treaty clause supervised by the powers"
+     },
+     "result": {
+      "tr": "Destek kolaylaşabilirdi, ama her mahkeme ve vergi şikâyeti yabancı devletlerin hakkı hâline gelirdi. Egemenliği fiilen paylaşmak demekti; Osmanlı'nın savaşa girme nedeni de tam buna direnmekti. Her cemaat yerel kavgasını yabancı elçiliğe taşımaya daha da özenirdi.",
+      "en": "Support might have come more easily, but every complaint about courts or taxes would become a right of foreign states. It would mean sharing sovereignty, and resisting that was why the Ottomans had gone to war. Each community would be even more tempted to take local quarrels to a foreign embassy."
+     },
+     "history": false
+    }
+   ],
+   "lesson": {
+    "tr": "Dışarıdan destek alan devlet, iç reformunu da uluslararası bir söze dönüştürür; seçim çoğu zaman sözü kimin yazacağıdır.",
+    "en": "A state that depends on outside support turns domestic reform into an international promise; the choice is often who writes it."
+   }
+  },
+  {
+   "id": "kemal-1867",
+   "event": "1867-mustafa-fazil-letter",
+   "year": 1867,
+   "who": {
+    "tr": "Namık Kemal",
+    "en": "Namık Kemal"
+   },
+   "title": {
+    "tr": "Erzurum mu, Avrupa mı?",
+    "en": "Erzurum or Europe?"
+   },
+   "scene": {
+    "tr": "1867, İstanbul. Yazıların paşaları kızdırdı. Hükümet seni Erzurum'a resmî bir görevle gönderiyor; bunun sürgün olduğunu biliyorsun. Gazeteler sansür altında. Paris'ten Mustafa Fazıl Paşa seni çağırıyor ve masraflarını karşılayacağını söylüyor. Ama onun da kendi hesabı var. Ailen, işin ve dönüş ihtimalin burada. Kalemin susarsa kurduğun çevre de dağılabilir. Ne yaparsın?",
+    "en": "1867, Istanbul. Your writing has angered the pashas. The government is sending you to Erzurum with an official post, and you know it is exile. The press is censored. From Paris Mustafa Fazıl Pasha invites you and offers to pay your way. But he has plans of his own. Your family, your career and your chance of return are here. If your pen falls silent, the circle you built may break up too. What do you do?"
+   },
+   "options": [
+    {
+     "label": {
+      "tr": "Görevi kabul et, Erzurum'a git",
+      "en": "Accept the post and go to Erzurum"
+     },
+     "result": {
+      "tr": "Geçimin ve dönüş yolun korunurdu. Ama başkentten ve matbaadan uzakta, vali denetiminde siyaset yapman çok zor olurdu; muhalefetin sesi büyük olasılıkla kesilirdi. Seninle aynı anda başka yerlere atanan arkadaşlarınla bağın da kopabilirdi.",
+      "en": "Your income and your road back would be safer. But far from the capital and its presses, under official eyes, politics would be very hard; the opposition would probably fall silent. Your tie with friends posted elsewhere at the same time could also break."
+     },
+     "history": false
+    },
+    {
+     "label": {
+      "tr": "İstanbul'da kal, gizlice yaz ve örgütlen",
+      "en": "Stay in Istanbul, write and organise in secret"
+     },
+     "result": {
+      "tr": "Emre uymayan bir memur olarak tutuklanabilirdin. Matbaalar denetim altındaydı; gizli basılan az sayıda metin dar bir çevrede kalır, örgüt Kuleli gibi açığa çıkma tehlikesi taşırdı. Hamisiz ve parasız bir gazeteyi uzun süre yaşatmak da güç olurdu.",
+      "en": "As an official who refused orders you could be arrested. The presses were watched; a few secretly printed texts would reach a small circle, and a society risked being uncovered, as at Kuleli. Keeping a paper alive for long without a patron or money would also be hard."
+     },
+     "history": false
+    },
+    {
+     "label": {
+      "tr": "Avrupa'ya kaç ve gazeteni orada çıkar",
+      "en": "Leave for Europe and publish there"
+     },
+     "result": {
+      "tr": "Kemal bunu yaptı. Hürriyet Londra'dan yayımlanıp postayla İstanbul'a sızdı ve muhalefetin programını yaydı. Ama bir hamiye bağımlılık, parasızlık ve grup içi kavgalar da geldi. Fazıl Paşa bir süre sonra desteğini çektiğinde bu kırılganlık açıkça görüldü.",
+      "en": "This is what Kemal did. Hürriyet was published from London, slipped into Istanbul by post and spread the opposition's programme. It also brought dependence on a patron, shortage of money and quarrels. This weakness showed clearly when Fazıl Pasha later withdrew his support."
+     },
+     "history": true
+    }
+   ],
+   "lesson": {
+    "tr": "Sansür altında fikri yaşatmak için matbaa, para ve güvenli yer gerekir; bunu sağlayanın kendi çıkarı da vardır.",
+    "en": "Keeping an idea alive under censorship needs a press, money and a safe place, and whoever provides them has interests too."
+   }
+  },
+  {
+   "id": "midhat-1876",
+   "event": "1876-istanbul-conference",
+   "year": 1876,
+   "who": {
+    "tr": "Midhat Paşa",
+    "en": "Midhat Pasha"
+   },
+   "title": {
+    "tr": "Güçler İstanbul'da",
+    "en": "The Powers are in Istanbul"
+   },
+   "scene": {
+    "tr": "Aralık 1876. Sadrazamsın. Büyük güçler İstanbul'da, Balkan vilayetleri için özerkliğe yakın düzenlemeler ve dış denetim hazırlıyorlar. Hazine boş, Avrupa kamuoyu aleyhinde, Rusya savaşa hazır. Anayasa taslağı ise tamam gibi; padişah çok hevesli değil. Yeni özerk bölgelerin ayrılığa yol açacağından korkuyorsun. Kararın hem savaşı hem de anayasanın kaderini etkileyecek. Ne yaparsın?",
+    "en": "December 1876. You are grand vizier. The great powers are in Istanbul preparing near-autonomy and foreign supervision for the Balkan provinces. The treasury is empty, European opinion is against you, Russia is ready for war. The draft constitution is nearly done; the sultan is not eager. You fear new autonomous regions will lead to separation. Your decision will affect both war and the fate of the constitution. What do you do?"
+   },
+   "options": [
+    {
+     "label": {
+      "tr": "Güçlerin planını kabul et, zaman kazan",
+      "en": "Accept the powers' plan and buy time"
+     },
+     "result": {
+      "tr": "Savaş büyük olasılıkla ertelenirdi. Ama yabancı denetimli özerk bölgeler merkezin yetkisini daraltır, başka eyaletlere örnek olurdu; Müslüman kamuoyu ve muhacirler bunu teslimiyet sayabilirdi. Sadrazamlığın da anayasa için pazarlık gücün de büyük olasılıkla zayıflardı.",
+      "en": "War would probably have been put off. But supervised autonomous regions would shrink the centre's authority and set an example for other provinces; Muslim opinion and refugees might see surrender. Your position as grand vizier and your bargaining power for the constitution would probably weaken too."
+     },
+     "history": false
+    },
+    {
+     "label": {
+      "tr": "Anayasayı ilan et ve planı reddet",
+      "en": "Proclaim the constitution and reject the plan"
+     },
+     "result": {
+      "tr": "Osmanlı bunu yaptı: herkes mecliste temsil ediliyorsa ayrıcalığa gerek yok dedi. Güçler ikna olmadı; Nisan 1877'de Rusya savaş açtı ve imparatorluk müttefiksiz kaldı. Anayasa kâğıtta bir diplomatik kalkan sunuyordu, ama orduyu güçlendirmiyor, hazineyi de doldurmuyordu.",
+      "en": "This is what the Ottomans did, arguing that no privileges were needed if all were represented. The powers were not persuaded; Russia declared war in April 1877 and the empire had no ally. The constitution offered a diplomatic shield on paper, but it did not strengthen the army or fill the treasury."
+     },
+     "history": true
+    },
+    {
+     "label": {
+      "tr": "Anayasayı ertele, güçlerle tek tek pazarlık et",
+      "en": "Delay the constitution and bargain with each power"
+     },
+     "result": {
+      "tr": "Güçler arasındaki görüş ayrılıklarından yararlanmayı denerdin. Ama İngiliz kamuoyu dönmüştü ve borç güveni bitirmişti; içeride de anayasa bekleyen müttefiklerini kaybedebilirdin. Zaman uzadıkça padişahın anayasadan büsbütün vazgeçmesi de kolaylaşabilirdi.",
+      "en": "You could try to use differences among the powers. But British opinion had turned and the default had destroyed trust; at home you might lose the allies who were waiting for a constitution. The longer it took, the easier it might also become for the sultan to drop the constitution altogether."
+     },
+     "history": false
+    }
+   ],
+   "lesson": {
+    "tr": "İç reformu dış baskıya kalkan yapmak, karşı tarafın onu yeterli saymasına bağlıdır.",
+    "en": "Using domestic reform as a shield against foreign pressure only works if the other side accepts it as enough."
+   }
+  }
+ ]
+}

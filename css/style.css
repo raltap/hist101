@@ -156,6 +156,10 @@ html{scrollbar-color:#b9b4aa transparent}
 .chip i{width:9px;height:9px;background:currentColor;display:inline-block}
 .why{background:#fff8de;border:2px solid var(--madder);padding:18px 20px 6px;margin:4px 0 22px;max-width:70ch}
 .why h3{color:var(--madder)}
+.myth{background:var(--wash);padding:16px 20px 18px;margin:0 0 22px;max-width:70ch;font-family:var(--serif);font-size:17px;line-height:1.55}
+.myth h3{color:var(--madder);margin:0 0 6px;font-family:var(--sans)}
+.myth p{margin:0}
+.myth .claim{font-style:italic;font-weight:600;margin-bottom:8px}
 .exam{border:2px dashed var(--ink);padding:14px 18px;margin:8px 0 22px;max-width:70ch;font-size:15.5px}
 .exam h3{color:var(--ink)}
 .terms{display:grid;grid-template-columns:minmax(120px,max-content) 1fr;gap:6px 18px;margin:0 0 20px;font-size:15px;max-width:70ch}
@@ -308,3 +312,9 @@ abbr.kw{font-weight:700;text-decoration:underline dotted var(--muted);text-decor
 .gl-ev{display:block;font-size:13.5px;color:var(--muted);margin-top:4px}
 .gl-ev a{color:inherit}
 @media (max-width:640px){.gl-item{grid-template-columns:1fr}}
+
+/* ---------- link to the 3D version ---------- */
+.bar-tools .v2-btn{background:var(--ink);color:#fff;padding:0 12px;white-space:nowrap}
+.bar-tools .v2-btn:hover{background:var(--madder);border-color:var(--madder)}
+.bar-tools .v2-btn .short{display:none}
+@media (max-width:1100px){.bar-tools .v2-btn .long{display:none}.bar-tools .v2-btn .short{display:inline}}

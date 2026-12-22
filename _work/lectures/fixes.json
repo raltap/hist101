@@ -1,0 +1,13 @@
+{"replace": [
+ ["Örneğin Erzurum gibi bir sancakta", "Örneğin Bursa gibi bir merkezde, yani bir sancakta"],
+ ["Bir Erzurumlu, sancak meclisinde", "Bir Bursalı, sancak meclisinde"],
+ ["such as Erzurum, the governor", "such as Bursa, the governor"],
+ ["A person from Erzurum could", "A person from Bursa could"],
+ ["öncesinde her şey durgundu.", "ondan önce her şey durgundu."]
+],
+"places": {"1840-provincial-councils": {"name": {"tr": "Bursa", "en": "Bursa"}, "lat": 40.19, "lon": 29.06}},
+"v2_replace": [
+ ["Mart 1920'desin. İngilizler", "Mart 1920. İngilizler"],
+ ["Ekim 1922'desin. Ordu", "Ekim 1922. Ordu"],
+ ["Konu iç işimiz de, hiçbir yeni söz verme", "'Bu bizim iç işimiz' de, hiçbir yeni söz verme"]
+]}

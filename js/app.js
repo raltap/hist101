@@ -22,7 +22,7 @@
       hideStrip: "Şeridi gizle", showStrip: "Şeridi göster", stripAria: "Kronoloji şeridi; kaydırmak için sürükleyin",
       stripHint: "Sürükleyerek kaydır · Ctrl + tekerlek ile yakınlaştır · olaya tıkla, okları takip et",
       week: "Hafta", why: "Neden o zaman?", consequence: "Sonucu", exam: "Sınavda nasıl çıkar?", terms: "Kavramlar",
-      people: "Kişiler", causes: "Neden oldu? (öncesi)", results: "Neye yol açtı? (sonrası)", sources: "Kaynak",
+      myth: "Yaygın yanılgı", see3d: "3B'de gör", story3d: "Bu konuyu 3B hikâye olarak izle", v2: "v2: 3B harita", v2short: "v2", v2note: "1. dönem için üç boyutlu harita: toprak, zaman ve sebepler tek modelde", v2home: "Yeni: imparatorluğu 3B gez", people: "Kişiler", causes: "Neden oldu? (öncesi)", results: "Neye yol açtı? (sonrası)", sources: "Kaynak",
       prev: "Önceki olay", next: "Sonraki olay", markRead: "Okudum olarak işaretle", isRead: "Okundu",
       readingList: "Okumalar", eventsIn: "Bu konudaki olaylar", conceptsIn: "Bu konudaki kavramlar ve süreçler",
       noResults: "Sonuç yok.", results_n: "sonuç", homeTitle: "1768'den 1923'e: imparatorluk nasıl ayakta kalmaya çalıştı?",
@@ -47,7 +47,7 @@
       hideStrip: "Hide timeline", showStrip: "Show timeline", stripAria: "Timeline; drag to scroll",
       stripHint: "Drag to scroll · Ctrl + wheel to zoom · click an event and follow the arrows",
       week: "Week", why: "Why then?", consequence: "What it changed", exam: "How it can appear in the exam", terms: "Key terms",
-      people: "People", causes: "What led to it", results: "What it led to", sources: "Source",
+      myth: "Common misreading", see3d: "See it in 3D", story3d: "Follow this topic as a 3D story", v2: "v2: 3D map", v2short: "v2", v2note: "A 3D map for term 1: land, time and causes in one model", v2home: "New: explore the empire in 3D", people: "People", causes: "What led to it", results: "What it led to", sources: "Source",
       prev: "Previous event", next: "Next event", markRead: "Mark as read", isRead: "Read",
       readingList: "Readings", eventsIn: "Events in this topic", conceptsIn: "Ideas and processes in this topic",
       noResults: "No results.", results_n: "results", homeTitle: "1768 to 1923: how the empire tried to survive",
@@ -408,6 +408,8 @@
     });
     return html;
   }
+  /* the 3D version (v2/) covers term 1 */
+  var HAS3D = C.span[0] === 1768, CUBE = '<svg viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9zM4 7.5l8 4.5 8-4.5M12 12v9"/></svg>';
   /* turn raw source notes ("transcript 2024.10.08", "slides 12b", "general") into readable labels */
   function srcLabels(list) {
     var tr = S.lang === "tr", MON = tr ? ["Oca","Şub","Mar","Nis","May","Haz","Tem","Ağu","Eyl","Eki","Kas","Ara"] : ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
@@ -417,6 +419,7 @@
       if (/^general$/i.test(x)) lab = tr ? "Genel tarih kaynakları" : "Standard reference works";
       else if (/^notes$/i.test(x)) lab = tr ? "Öğrenci ders notları" : "Student course notes";
       else if ((m = x.match(/^transcript\s+(\d{4})\.(\d{2})\.(\d{2})/i))) lab = (tr ? "Ders kaydı, " : "Lecture, ") + (+m[3]) + " " + MON[+m[2] - 1] + " " + m[1];
+      else if ((m = x.match(/^lecture\s+(\d{4})-(\d{2})-(\d{2})/i))) lab = (tr ? "Ders anlatımı, " : "Class lecture, ") + (+m[3]) + " " + MON[+m[2] - 1] + " " + m[1];
       else if ((m = x.match(/^transcript\s+0*(\d+)/i))) lab = (tr ? "Ders kaydı, " : "Lecture, ") + wk(+m[1]);
       else if ((m = x.match(/^slides:?\s+0*(\d+)(?:st|nd|rd|th|[a-c]|\.\d)/i))) lab = (tr ? "Ders sunumu, " : "Lecture slides, ") + wk(+m[1]);
       else if (/^slides/i.test(x)) lab = tr ? "Ders sunumu" : "Lecture slides";
@@ -439,7 +442,7 @@
       var n = chrono.filter(function (e) { return e.week === tp.week && inScope(e); }).length;
       return '<tr><td>' + tp.week + '</td><td><a href="#/t/' + tp.week + '">' + esc(L(tp.title)) + '</a></td><td>' + tp.from + "–" + tp.to + " · " + n + "</td></tr>";
     }).join("");
-    view.innerHTML = '<div class="home-grid"><div><h1>' + esc(t("homeTitle")) + '</h1><p class="lede">' + esc(t("homeLede")) + '</p>' + (C.overview ? '<p><a class="btn cta" href="#/overview">' + esc(t("overviewCta")) + ' ' + ICON.right + '</a></p>' : '') + '<h2>' + esc(t("howTitle")) + '</h2><ol class="how"><li>' + esc(t("how1")) + "</li><li>" + esc(t("how2")) + "</li><li>" + esc(t("how3")) + "</li><li>" + esc(t("how4")) + "</li><li>" + esc(t("how5")) + '</li></ol></div><div><h2 style="margin-top:6px">' + esc(t("topicsTitle")) + '</h2><table class="topic-table"><tbody>' + rows + '</tbody></table><p class="note" style="margin-top:14px">' + esc(S.depth === "genel" ? t("generalNote") : t("courseNote")) + "</p></div></div>";
+    view.innerHTML = '<div class="home-grid"><div><h1>' + esc(t("homeTitle")) + '</h1><p class="lede">' + esc(t("homeLede")) + '</p>' + (C.overview ? '<p><a class="btn cta" href="#/overview">' + esc(t("overviewCta")) + ' ' + ICON.right + '</a>' + (HAS3D ? ' <a class="btn" href="v2/">' + CUBE + '<span>' + esc(t("v2home")) + '</span></a>' : '') + '</p>' : '') + '<h2>' + esc(t("howTitle")) + '</h2><ol class="how"><li>' + esc(t("how1")) + "</li><li>" + esc(t("how2")) + "</li><li>" + esc(t("how3")) + "</li><li>" + esc(t("how4")) + "</li><li>" + esc(t("how5")) + '</li></ol></div><div><h2 style="margin-top:6px">' + esc(t("topicsTitle")) + '</h2><table class="topic-table"><tbody>' + rows + '</tbody></table><p class="note" style="margin-top:14px">' + esc(S.depth === "genel" ? t("generalNote") : t("courseNote")) + "</p></div></div>";
   }
 
   function vTopic(w) {
@@ -447,7 +450,7 @@
     crumb("<b>" + esc(t("week")) + " " + tp.week + "</b> · " + esc(L(tp.title)));
     var evs = chrono.filter(function (e) { return e.week === tp.week && inScope(e); });
     var dated = evs.filter(function (e) { return !e.concept; }), concepts = evs.filter(function (e) { return e.concept; });
-    view.innerHTML = '<div class="topic-head"><div><h1>' + esc(L(tp.title)) + '</h1><p class="meta"><b>' + esc(t("week")) + " " + tp.week + "</b><span>" + tp.from + "–" + tp.to + '</span></p><p class="lede">' + esc(L(tp.intro)) + '</p></div><div class="reading"><h3>' + esc(t("readingList")) + "</h3><p>" + esc(tp.reading) + "</p></div></div>" +
+    view.innerHTML = '<div class="topic-head"><div><h1>' + esc(L(tp.title)) + '</h1><p class="meta"><b>' + esc(t("week")) + " " + tp.week + "</b><span>" + tp.from + "–" + tp.to + '</span></p><p class="lede">' + esc(L(tp.intro)) + '</p>' + (HAS3D ? '<p><a class="btn" href="v2/#/h/' + tp.week + '/1">' + CUBE + "<span>" + esc(t("story3d")) + "</span></a></p>" : "") + '</div><div class="reading"><h3>' + esc(t("readingList")) + "</h3><p>" + esc(tp.reading) + "</p></div></div>" +
       (S.depth === "genel" && (tp.context || tp.story) ? '<div class="story">' + (tp.context ? '<div class="context"><h3>' + esc(t("periodContext")) + '</h3>' + paras(L(tp.context)) + '</div>' : '') + (tp.story ? '<h2>' + esc(t("periodStory")) + '</h2><div class="prose">' + markTerms(paras(L(tp.story)), [].concat.apply([], evs.map(function (e) { return e.terms || []; })), {}) + '</div>' : '') + '</div>' : '') +
       "<h2>" + esc(t("eventsIn")) + '</h2><ul class="ev-list">' + (dated.map(evRow).join("") || '<li class="empty">' + esc(t("noResults")) + "</li>") + "</ul>" +
       (concepts.length ? "<h2>" + esc(t("conceptsIn")) + '</h2><ul class="ev-list">' + concepts.map(evRow).join("") + "</ul>" : "");
@@ -473,8 +476,9 @@
     view.innerHTML = '<div class="ev-layout"><div class="ev-head"><h1>' + esc(L(e.title)) + '</h1><p class="date">' + esc(L(e.date_label) || yearLabel(e)) + (e.concept ? " · " + esc(t("concept")) : "") + "</p>" +
       (rg ? '<div class="reign-chip" style="background:' + rg[3] + '">' + esc(t("reignOf")) + ": " + esc(rg[0]) + "</div>" : "") +
       '<p class="meta">' + (tp ? '<a href="#/t/' + tp.week + '"><b>' + esc(t("week")) + " " + tp.week + "</b> · " + esc(L(tp.title)) + "</a>" : "") + "</p>" + threadChips(e) +
-      '<button class="btn read" type="button" id="readBtn" aria-pressed="' + !!S.read[e.id] + '">' + ICON.check + "<span>" + esc(S.read[e.id] ? t("isRead") : t("markRead")) + "</span></button></div>" +
+      '<button class="btn read" type="button" id="readBtn" aria-pressed="' + !!S.read[e.id] + '">' + ICON.check + "<span>" + esc(S.read[e.id] ? t("isRead") : t("markRead")) + "</span></button>" + (HAS3D ? ' <a class="btn" href="v2/#/e/' + e.id + '">' + CUBE + "<span>" + esc(t("see3d")) + "</span></a>" : "") + "</div>" +
       '<div class="prose">' + markTerms((gen && e.detail ? paras(L(e.detail)) : '<p>' + esc(L(e.summary)) + '</p>') + '<div class="why"><h3>' + esc(t("why")) + "</h3>" + paras(L(e.why)) + "</div>", e.terms, {}) +
+      (e.myth ? '<div class="myth"><h3>' + esc(t("myth")) + '</h3><p class="claim">' + esc(L(e.myth.claim)) + "</p><p>" + esc(L(e.myth.answer)) + "</p></div>" : "") +
       (L(e.consequence) ? "<h3>" + esc(t("consequence")) + "</h3>" + paras(L(e.consequence)) : "") +
       (L(e.exam_angle) ? '<div class="exam"><h3>' + esc(t("exam")) + "</h3>" + esc(L(e.exam_angle)) + "</div>" : "") +
       (gen ? terms + ((e.people || []).length ? "<h3>" + esc(t("people")) + "</h3><p>" + esc(e.people.join(", ")) + "</p>" : "") + ((e.sources || []).length ? '<p class="src">' + esc(t("sources")) + ": " + esc(srcLabels(e.sources).join(" · ")) + "</p>" : "") : terms) +

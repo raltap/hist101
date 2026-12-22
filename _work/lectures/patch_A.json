@@ -1,0 +1,904 @@
+{
+ "events": {
+  "concept-war-economy": {
+   "summary": {
+    "tr": "Klasik Osmanlı düzeninde büyük ordu, fetihle ve tarım vergisiyle beslenirdi. 1683'teki Viyana yenilgisinden ve 1699 Karlofça Antlaşması'ndan sonra seferler kazanç getirmez, para yutar oldu. Devlet nakit bulmak için vergi toplama hakkını özel kişilere satmaya başvurdu.",
+    "en": "In the classical Ottoman order a large army was fed by conquest and by taxes on farming. After the failure at Vienna (1683) and the Treaty of Karlowitz (1699), campaigns stopped paying and started to swallow money. To find cash the state sold the right to collect taxes to private people."
+   },
+   "why": {
+    "tr": "Devletin gelirinin büyük kısmı köylünün ürününden gelirdi. Ticaret ve madencilik gibi kaynaklar bunun yanında küçüktü. Ateşli silahlar yaygınlaşınca asker maaşla tutulmaya başladı: Yeniçeriler, sipahiler ve parayla toplanan milisler. Seferler artık kazanılsa bile ganimet masrafı karşılamıyordu. Peşin para için vergi gelirleri iltizama verildi. Bu, masrafı bugün karşıladı ama gelirin bir kısmını aracılara bıraktı. Rusya, Avusturya, Fransa ve İngiltere de benzer para sorunları yaşıyordu. Osmanlı'ya özgü olan, bu sorunları küçük bir merkez bürokrasisiyle ve güçlü ortaklarla pazarlık ederek çözmek zorunda kalmasıydı.",
+    "en": "Most state income came from what peasants grew. Trade and mining were small next to it. As firearms spread, soldiers had to be kept on pay: Janissaries, cavalry and hired militias. Even a victory now rarely brought enough booty to cover its cost. To get money in advance, tax revenues were farmed out. This paid today's bill but left part of the income with middlemen. Russia, Austria, France and Britain had similar money problems. What marked the Ottoman case was that it had to solve them with a small central bureaucracy, by bargaining with powerful partners."
+   },
+   "consequence": {
+    "tr": "Her reform aynı düğüme takıldı: orduyu yenilemek para, para yeni vergi, yeni vergi de huzursuzluk demekti.",
+    "en": "Every reform hit the same knot: a better army needed money, money meant new taxes, and new taxes meant unrest."
+   },
+   "myth": {
+    "claim": {
+     "tr": "Osmanlı, Avrupa ilerlerken tek başına ve kesintisiz biçimde geriledi.",
+     "en": "The Ottoman Empire declined alone and without pause while Europe moved ahead."
+    },
+    "answer": {
+     "tr": "18. yüzyılda vergi, asker harcaması, merkezin zayıflığı ve isyanlar Avrupa devletlerinin de sorunuydu. Bu yüzden tarihçiler bugün 'gerileme' kalıbını kuşkuyla karşılıyor. Yine de Osmanlı seçkinleri gerçekten gerilediklerine inanıyordu ve bu inanç politikayı yönlendirdi.",
+     "en": "In the 18th century taxation, military spending, weak central control and revolts troubled European states too. That is why historians now doubt the simple 'decline' story. Still, the Ottoman elite did believe they were in decline, and that belief shaped policy."
+    }
+   },
+   "detail": {
+    "tr": "Klasik Osmanlı düzeni kendi kendini besleyen bir çember gibiydi. Ordu sefere çıkar, alınan topraklar yeni vergi ve yeni tımar (geliri bir atlı askeri geçindiren toprak tahsisi) demek olurdu. Tımarlı sipahi o gelirle yaşar, karşılığında savaşa gelirdi. Temel basitti: köylü üretir ve vergi öder, devlet de ona adalet ve güvenlik sağlar.\n1683'te Viyana kuşatmasının başarısızlığı ve ardından gelen savaşlar bu çemberi kırdı. 1699 Karlofça Antlaşması'yla Macaristan'ın büyük bölümü elden çıktı. Ateşli silahlar çağında atlı sipahinin değeri düşmüş, maaşlı asker gereği artmıştı. Devlet Yeniçerilere ve sipahi birliklerine ulufe ödüyor, savaş çıkınca Balkanlardan, özellikle Arnavutlardan, ücretli milis topluyordu. Bunlar pahalıydı ve her zaman güvenilir değildi. Yani masraf büyürken onu karşılayacak toprak artık gelmiyordu.\nDevlet nakdi iltizamda buldu. Bir yerin ya da bir gelir kaynağının vergisini toplama hakkı açık artırmayla satılıyor, alan kişi devlete toplu para ödeyip sonraki yıllarda vergiyi kendi hesabına topluyordu. Bu bir tür iç borçlanmaydı. 1695'ten sonra hak, malikâne adıyla ömür boyu da verilmeye başlandı. Hazine rahatladı, ama gelirin ve yerel gücün önemli kısmı aracılara geçti.\nBu tablo ani bir çöküş değildi. 18. yüzyılda uzun barış yılları ve kazanılan savaşlar da vardı; Avrupa devletleri de benzer dertlerle boğuşuyordu. Ama 1768'de başlayan Rus savaşı birikmiş zayıflığı ortaya çıkardı. Ondan sonra reform düşünen herkes aynı kısır döngüyle karşılaştı. Orduyu yenilemek için para gerekiyordu. Para için vergi artırılınca halk ve ayan huzursuz oluyor, isyanlar çıkıyordu. İsyanı bastırmak için de yine daha iyi bir ordu gerekiyordu. Üstelik reformun kendisi de herkesten yeni fedakârlık istediği için, kimin ödeyeceği sorusu her seferinde siyasi bir kavgaya dönüşüyordu.",
+    "en": "The classical Ottoman order worked like a circle that fed itself. The army marched, and new lands meant new taxes and new timars (land grants whose revenue supported a cavalryman). The timar-holding cavalryman, the sipahi, lived on that revenue and in return came to war. The base was simple: the peasant produced and paid tax, and the state gave him justice and security.\nThe failed siege of Vienna in 1683 and the wars that followed broke the circle. By the Treaty of Karlowitz in 1699 most of Hungary was lost. In the age of firearms the mounted sipahi mattered less and the need for paid soldiers grew. The state paid wages to the Janissaries and the palace cavalry, and in wartime it hired militias from the Balkans, especially Albanians. These were expensive and not always reliable. So costs grew while the new land that used to cover them no longer came.\nThe state found cash in iltizam (tax farming). The right to collect the tax of a place or a source of revenue was sold at auction. The buyer paid the state a large sum and then collected the tax for himself in the following years. It was a kind of internal borrowing. After 1695 the right could also be granted for life, under the name malikâne. The treasury could breathe, but much of the income and of local power passed to middlemen.\nThis was not a sudden collapse. The 18th century also had long years of peace and some victories, and European states were struggling with similar troubles. But the Russian war that began in 1768 exposed the weakness that had built up. After it, everyone who thought about reform met the same vicious circle. A new army needed money. Raising taxes for it angered the people and the local notables, and revolts broke out. To put down revolts, the state again needed a better army. And because reform itself asked new sacrifices of everyone, the question of who would pay turned into a political fight each time."
+   },
+   "sources": [
+    "transcript 2024.10.08",
+    "transcript 2024.10.10",
+    "transcript 2024.10.15",
+    "general",
+    "lecture 2025-10-02",
+    "lecture 2025-11-11"
+   ]
+  },
+  "concept-ottoman-social-legal-order": {
+   "summary": {
+    "tr": "1800 dolaylarında imparatorlukta yaklaşık 30 milyon kişi yaşıyordu ve çoğu çiftçiydi. Devlet küçüktü: vergi alır, karşılığında adalet ve güvenlik sağlardı. Hukuk şeriat ile padişahın koyduğu kanuna dayanıyor, toplum da başlıca dine göre ayrılıyordu.",
+    "en": "Around 1800 about 30 million people lived in the empire, and most were farmers. The state was small: it took taxes and in return gave justice and security. Law rested on the sharia and on the sultan's own laws, and people were divided mainly by religion."
+   },
+   "why": {
+    "tr": "Reformu anlamak için devletin neleri yapmadığını bilmek gerekir. Zorunlu askerlik, herkese okul, devlet eliyle halk sağlığı yoktu. Hastane ve imaretlerin çoğu vakıftı. Merkezin bunları yapacak kadrosu da, taşrayı tek tek yönetecek gücü de yoktu; işi ayan, ulema, vakıflar ve tarikat ağlarıyla paylaşıyordu. Siyaset ve kültür gelenek üzerine kuruluydu, yenilik kolayca bidat (dine sonradan sokulan sapma) sayılabiliyordu. Bu yüzden vergiye, orduya ya da eşitliğe dokunan her adım aynı anda dine, yerel güce ve keseye dokunuyordu.",
+    "en": "To understand reform, we need to know what the state did not do. There was no compulsory military service, no schooling for all and no state-run public health. Most hospitals and soup kitchens were pious foundations (vakıf). The centre had neither the staff for such work nor the power to run each province itself; it shared the job with the ayan, the ulema, the foundations and Sufi networks. Politics and culture rested on tradition, and a novelty could easily be called bidat (a wrongful innovation in religion). So any step on taxes, the army or equality touched religion, local power and money at once."
+   },
+   "myth": {
+    "claim": {
+     "tr": "Osmanlı Devleti eskiden beri okulları ve hastaneleriyle halkına hizmet götüren bir devletti.",
+     "en": "The Ottoman state had always served its people with schools and hospitals."
+    },
+    "answer": {
+     "tr": "Bu kurumların çoğunu devlet değil, varlıklı kişilerin kurduğu vakıflar yürütürdü. Devletin eğitimi ve halk sağlığını kendi işi sayması 19. yüzyılda başladı.",
+     "en": "Most of these institutions were run not by the state but by pious foundations set up by wealthy people. The state began to treat education and public health as its own job in the 19th century."
+    }
+   },
+   "detail": {
+    "tr": "1800 dolaylarında imparatorlukta yaklaşık otuz milyon insan yaşıyordu: Müslümanlar, Rum Ortodokslar, Ermeniler, Yahudiler, Araplar, Kürtler, Türkler, Slavlar, Arnavutlar ve daha niceleri. Ayrım öncelikle dine göreydi. Büyük çoğunluk geçimini topraktan sağlıyordu. Toprağın çoğu miri (mülkiyeti devlete ait) sayılır, onu işleyen köylü vergisini öderdi.\nHukukun iki kaynağı vardı: şeriat ve kanun (padişahın kamu düzeni için koyduğu kurallar). Tek bir hukuk kitabı yoktu. Müslümanlar kadı mahkemesine giderdi. Gayrimüslimler aile ve cemaat işlerinde kendi kilise ve haham mahkemelerine, isterlerse kadıya başvurabilirdi; kendi mahkemeleri ceza veremezdi. Bu, bugünkü anlamda eşitlik değil, basamaklı bir hoşgörü ve cemaat özerkliğiydi. Bu yüzden aynı şehirde yaşayan iki komşu, evlilik ya da miras gibi bir konuda farklı mahkemelere başvurabilirdi.\nDevletin halktan beklentisi ve halka sunduğu şeyler sınırlıydı. Vergi ister, adalet dağıtır, asayişi sağlamaya çalışırdı. Gençleri toplayıp askere almaz, herkese eğitim vermez, salgınla mücadeleyi kendi görevi saymazdı. Taşrada eğitim ve yardım işlerinin büyük kısmını vakıflar, medreseler ve tekkeler yürütürdü. Vergiyi mültezimler (vergi toplama hakkını satın alanlar) toplar, düzeni ayan ve yerel güçler korurdu. Askerlik, ücretli profesyonel orduların ve parayla toplanan birliklerin işiydi.\nHalkın devlete bakışı da sandığımız gibi olmayabilir. Devleti Osmanlı hanedanından ayrı, Müslüman topluluğun devleti olarak düşünmek mümkündü; farklı bölgelerde bu devletin kime ait olduğu konusunda farklı anlayışlar vardı. İşte 19. yüzyılın büyük değişimi bu zeminde yaşandı: küçük ve aracılara dayanan devlet, bir iki kuşak içinde halkından asker, vergi ve itaat isteyen, karşılığında okul ve sağlık sunan bir devlete dönüştü. Bu yüzden 1826'dan sonra gelen zorunlu askerlik, sıradan bir Müslüman aile için alışılmadık ve ağır bir talepti.",
+    "en": "Around 1800 some thirty million people lived in the empire: Muslims, Greek Orthodox, Armenians, Jews, Arabs, Kurds, Turks, Slavs, Albanians and many more. The main line of division was religion. The great majority lived from the land. Most farmland counted as miri (owned by the state), and the peasant who worked it paid tax.\nLaw had two sources: the sharia and the kanun (rules the sultan made for public order). There was no single code. Muslims went to the court of the kadı (judge). In family and community matters non-Muslims could go to their own church or rabbinical courts, or to the kadı if they chose; their own courts could not punish. This was not equality in today's sense but a ranked tolerance with communal autonomy. So two neighbours in the same town might go to different courts over a marriage or an inheritance.\nWhat the state asked of people and what it gave them were both limited. It demanded tax, dispensed justice and tried to keep order. It did not call up young men as a rule, did not educate everyone and did not see fighting epidemics as its duty. In the provinces much of education and charity was run by foundations, medreses (religious colleges) and Sufi lodges. Tax farmers collected the revenue, and the ayan and local strongmen kept order. Soldiering was the business of salaried professional troops and hired bands.\nPeople's idea of the state may also surprise us. It was possible to think of it apart from the Ottoman dynasty, as the state of the Muslim community, and different regions had different ideas about whom it belonged to. The great change of the 19th century happened on this ground: a small state that worked through middlemen became, within a generation or two, a state that asked its people for soldiers, taxes and obedience, and offered schools and health care in return. That is why compulsory service after 1826 was an unfamiliar and heavy demand for an ordinary Muslim family."
+   },
+   "sources": [
+    "transcript 2024.10.15",
+    "general",
+    "lecture 2025-09-30",
+    "lecture 2025-10-02",
+    "lecture 2025-10-09"
+   ]
+  },
+  "1774-kucuk-kaynarca": {
+   "why": {
+    "tr": "Osmanlı ordusu Ruslardan kalabalıktı ama kötü donanmış, hazırlıksız ve disiplinsizdi. Rusya'nın da para ve vergi sorunları vardı; farkı yaratan askerinin daha düzenli olmasıydı. Kaybedilen Kırım sıradan bir toprak değildi: halkının çoğu Müslüman olan bir ülkeydi. Antlaşma onu 'bağımsız' yaptı, Rusya da 1783'te ilhak etti. Tazminat ve kayıplar, orduya ayrılacak parayı daha da azalttı. O güne dek 'gerileme' kitaplarda tartışılan bir fikirdi; şimdi herkesin gördüğü bir krize dönüştü. Aynı savaşla birlikte Osmanlı'nın geleceği Avrupa devletlerinin de meselesi oldu.",
+    "en": "The Ottoman army was larger than the Russian one but badly equipped, unready and poorly disciplined. Russia had money and tax problems too; what made the difference was a more orderly army. The loss of Crimea was not an ordinary loss: it was a land with a Muslim majority. The treaty made it 'independent', and Russia annexed it in 1783. The indemnity and the losses left even less money for the army. Until then 'decline' had been an idea argued about in books; now it was a crisis everyone could see. With the same war, the empire's future also became a matter for the European powers."
+   },
+   "consequence": {
+    "tr": "Devlet adamları ordu, vergi ve yönetim üzerine ıslahat önerileri yazmaya başladı. Kırım'ın kaybı ve Rus baskısı sonraki yüzyılın reformlarını belirleyen ana dert oldu.",
+    "en": "Statesmen began to write reform proposals on the army, taxes and government. The loss of Crimea and Russian pressure became the main worry that shaped the reforms of the next century."
+   },
+   "detail": {
+    "tr": "Küçük Kaynarca Antlaşması, 21 Temmuz 1774'te Tuna'nın güneyinde bir köyde imzalandı. 1768'de başlayan savaş altı yıl sürmüştü. Rus ordusu Tuna'yı geçmiş, Osmanlı ordusu dağılma noktasına gelmişti; sadrazamın barıştan başka çaresi yoktu. Sayıca üstün bir ordunun böyle yenilmesi, sorunun asker sayısında değil, düzende olduğunu gösteriyordu. Üstelik savaşı kazanan Rusya da zengin ya da sorunsuz bir devlet değildi; o da aynı yıllarda vergi ve ordu reformuyla uğraşıyordu.\nAntlaşmanın en ağır maddesi Kırım Hanlığı'nın bağımsızlığıydı. Kırım, Osmanlı'ya bağlı bir Müslüman ülkesiydi. Padişah yalnızca halife (Müslümanların dinî önderi) sıfatıyla tanınıyordu. Bu 'bağımsızlık' gerçekte Rusya'ya kapı açtı ve 1783'te Rusya Kırım'ı ilhak etti. Rusya ayrıca Azak, Kerç, Yenikale ve Kılburun gibi noktaları aldı; Rus ticaret gemileri Karadeniz'de dolaşma ve Boğazlardan geçme hakkı kazandı. Genellikle verilen rakamlara göre yaklaşık 7,5 milyon kuruşluk tazminat, devletin yıllık gelirinin önemli bir bölümüne denkti.\nUzun vadede en çok iş açan maddeler, Rusya'ya İstanbul'da bir Ortodoks kilisesi kurma ve Ortodoks tebaa lehine Babıâli'ye (Osmanlı hükümetine) başvurma imkânı veren hükümlerdi. Rusya sonraki yüzyılda bu maddeleri geniş yorumlayıp bütün Ortodoksların koruyucusu olduğunu ileri sürdü. Eflak ve Boğdan için de bazı ayrıcalıklar tanındı.\nOsmanlı seçkinleri için asıl sarsıntı, bu yenilginin artık talihsizlikle açıklanamamasıydı. Bürokratlar, paşalar ve padişahlar 'ne yapacağız?' sorusuna layihalar (rapor ve öneri metinleri) ile cevap aramaya başladı. Ruslarla savaş bununla bitmedi; 18. yüzyılın sonundan itibaren yapılan reformların büyük bölümü bu rakiple baş edebilmek içindi. Avrupa devletleri de 'Osmanlı'ya ne olacak?' sorusunu kendi güç dengelerinin parçası olarak sormaya başladı: Şark Meselesi. Sonraki yüz yılda Osmanlı seferlerinin büyük çoğunluğu Balkanlar'da ya da Kafkasya'da Rusya'ya karşı yapılacaktı.",
+    "en": "The Treaty of Küçük Kaynarca was signed on 21 July 1774 in a village south of the Danube. The war that began in 1768 had lasted six years. The Russian army had crossed the river and the Ottoman army was close to breaking up; the grand vizier had no choice but peace. That a larger army could be beaten like this showed that the problem was not the number of soldiers but the way they were organised. Russia, the winner, was not a rich or trouble-free state either; in the same years it too was struggling with tax and army reform.\nThe hardest clause made the Crimean Khanate independent. Crimea was a Muslim land tied to the Ottomans. The sultan was now recognised only as caliph (religious leader of Muslims). This 'independence' in fact opened the door to Russia, which annexed Crimea in 1783. Russia also took points such as Azov, Kerch, Yenikale and Kinburn, and Russian merchant ships won the right to sail the Black Sea and pass through the Straits. The indemnity, about 7.5 million kuruş by the figures usually given, equalled a large part of the state's yearly income.\nThe clauses that caused most trouble later let Russia build an Orthodox church in Istanbul and make representations to the Porte (the Ottoman government) for Orthodox subjects. In the next century Russia read them broadly and claimed to be the protector of all Orthodox Christians. Wallachia and Moldavia also received some privileges.\nFor the Ottoman elite the real shock was that this defeat could no longer be explained as bad luck. Bureaucrats, pashas and sultans began to answer the question 'what shall we do?' with layihas (written reports and proposals). War with Russia did not end here; much of the reform from the late 18th century on was meant to cope with this rival. European governments, too, began to ask 'what will happen to the Ottomans?' as part of their own balance of power: the Eastern Question. In the next hundred years the great majority of Ottoman campaigns would be fought against Russia, in the Balkans or the Caucasus."
+   },
+   "sources": [
+    "transcript 2024.10.15",
+    "transcript 2024.10.08",
+    "slides: 2nd week",
+    "lecture 2025-10-02",
+    "lecture 2025-10-07",
+    "lecture 2025-11-11"
+   ]
+  },
+  "concept-ayan-decentralization": {
+   "why": {
+    "tr": "Merkez bürokrasisi küçüktü; Cezayir'den Yemen'e uzanan toprakları tek tek yönetemezdi. Paralı savaşlar nakit istiyordu, devlet de vergi toplama hakkını satıyor, savaşta yerel güçlerden asker istiyordu. Vergi, silah ve nüfuz aynı ellerde birleşti. Sonuçta devlet, ortaklarla yürüyen bir şirket gibiydi: ayan, büyük ulema aileleri ve Yeniçeriler pay sahibiydi. Bu düzen yönetme yükünü hafifletiyordu ama değiştirmeyi zorlaştırıyordu, çünkü her yenilik bu ortaklarla pazarlık demekti.",
+    "en": "The central bureaucracy was small; it could not itself run lands stretching from Algeria to Yemen. Wars fought for pay demanded cash, so the state sold the right to collect taxes and asked local powers for troops in wartime. Tax, weapons and influence came together in the same hands. The state worked rather like a company with partners: the ayan, the great families of the ulema and the Janissaries all held shares. This lightened the burden of ruling but made change hard, because every novelty had to be bargained with these partners."
+   },
+   "myth": {
+    "claim": {
+     "tr": "Adem-i merkeziyet (merkezin zayıflaması) devletin dağıldığı, ayanın da hep isyancı olduğu anlamına gelir.",
+     "en": "Decentralization means the state was falling apart and the ayan were all rebels."
+    },
+    "answer": {
+     "tr": "Ayanın çoğu devletle iş yapıyor, vergi ve asker sağlıyordu. İmparatorluk tek merkezden değil, çok düğümlü bir ağla yönetiliyordu. Yine de bazı ayan neredeyse bağımsız davranacak kadar güçlendi.",
+     "en": "Most ayan did business with the state and supplied taxes and troops. The empire was run not from a single centre but through a network with many knots. Still, some ayan grew strong enough to act almost on their own."
+    }
+   },
+   "detail": {
+    "tr": "Lise kitaplarındaki 'merkez zayıfladı' cümlesinin arkasında somut bir yönetim biçimi vardır. Klasik düzende taşrayı merkezin atadığı görevliler yönetirdi: beylerbeyi, kadı ve tımarlı sipahi. 18. yüzyılda ise yanlarında yeni bir güç belirdi: ayan, yani bir kasaba ya da bölgenin varlıklı ve nüfuzlu aileleri. Çapanoğulları ya da Pazvandoğlu gibi adlar kendi bölgelerinde vergi topluyor, asker çıkarıyor, halk ile devlet arasında aracılık ediyordu.\nBu gücü büyüten paraydı. Devlet nakit için vergi haklarını iltizam ve ömür boyu malikâne olarak satıyor, savaşta da yerel güçlerden asker istiyordu. Mısır en uç örneklerdendi: merkez vali atıyor, Mısır'ı ayrıntısıyla yönetmiyor, yıllık belli bir ödemeyle yetiniyordu. Büyük aileler topraktan, ticaretten ve vergi ihalelerinden servet biriktirdi; bu servetle kendi silahlı adamlarını besleyebildiler.\nBu ilişki tek yönlü de değildi. Halk ve yerel eşraf İstanbul'a dilekçe yazıp beğenmediği ayanın değiştirilmesini isteyebiliyor ya da görevden alınanın geri gelmesini talep edebiliyordu. Yani taşrada siyaset canlıydı. Devlet, ayan, büyük ulema aileleri, Yeniçeriler ve esnaf sürekli pazarlık ediyordu. Tarihçi Ali Yaycıoğlu bu yüzden 'imparatorluğun ortakları'ndan söz eder. Merkez için bu düzenin bir yararı da vardı: büyük bir memur kadrosu beslemeden vergi ve asker toplayabiliyordu.\nAncak resmî dil bu ortaklığı kabul etmiyordu. Devlet ayanla iş yapıyor, ama kronikler onları çoğu zaman zorba ve meşru olmayan güçler diye anıyordu. 1808'de Sened-i İttifak bu fiilî ortaklığı yazıya dökmeyi denedi. II. Mahmud ise sonraki on yıllarda ters yöne gitti: büyük aileleri ve güçlü paşaları teker teker ortadan kaldırdı. Merkezileşme, vergiyi, askeri ve sadakati aracılardan geri almak demekti. Bu, ortaklar için büyük bir kayıp olacaktı.",
+    "en": "Behind the school-book sentence 'the centre grew weak' lies a concrete way of governing. In the classical order the provinces were run by officials appointed from the centre: the governor, the kadı and the timar-holding cavalry. In the 18th century a new power appeared beside them: the ayan, the rich and influential families of a town or region. Names such as the Çapanoğulları or Pazvandoğlu collected taxes, raised soldiers and acted as go-betweens between people and state in their own areas.\nMoney fed this power. For cash the state sold tax rights as iltizam and as lifetime malikâne, and in war it asked local powers for troops. Egypt was one of the clearest cases: the centre appointed a governor, did not manage Egypt in detail, and was content with a fixed yearly payment. Great families built wealth from land, trade and tax farms, and with it they could keep armed men of their own.\nThe relationship did not run one way. Townspeople and local notables could petition Istanbul to have an ayan they disliked replaced, or to have a removed one brought back. Provincial politics was alive. The state, the ayan, the great ulema families, the Janissaries and the craftsmen bargained constantly. This is why the historian Ali Yaycıoğlu speaks of the 'partners of the empire'. The system also had a use for the centre: it could get taxes and troops without keeping a large staff of officials.\nOfficial language, however, did not accept the partnership. The state did business with the ayan, yet chronicles usually called them oppressors and unlawful powers. In 1808 the Deed of Agreement tried to put the real partnership in writing. In the following decades Mahmud II went the opposite way and removed the great families and strong pashas one by one. Centralization meant taking back taxes, soldiers and loyalty from the middlemen. For the partners this would be a great loss."
+   },
+   "sources": [
+    "transcript 2024.10.15",
+    "transcript 2024.10.22",
+    "slides: 2nd week",
+    "lecture 2025-10-02",
+    "lecture 2025-10-07",
+    "lecture 2025-11-11"
+   ]
+  },
+  "1789-selim-iii": {
+   "why": {
+    "tr": "Kaynarca yenilgisinden beri reform konuşuluyordu; Halil Hamid Paşa gibi sadrazamlar 1780'lerde bazı adımlar atmıştı, ama bunlar dağınık ve geçiciydi. Ortada kıyamet havasında bir karamsarlık ve devleti canlandıracak bir müceddid (yenileyici) beklentisi vardı. Selim genç yaşta, kendini bu yenileyici olarak gören bir padişah olarak savaşın ortasında tahta çıktı. Bu kez programın arkasında bizzat padişah vardı. Yine de parayı, askeri ve kamuoyunu aynı anda kazanması gerekiyordu.",
+    "en": "Reform had been discussed since the defeat of 1774; grand viziers such as Halil Hamid Pasha took some steps in the 1780s, but these were scattered and short-lived. There was a mood of doom and a hope for a müceddid (renewer) who would revive the state. Selim came to the throne young, in the middle of a war, and saw himself as that renewer. This time the sultan himself stood behind the programme. Even so, he had to win money, soldiers and public opinion all at once."
+   },
+   "detail": {
+    "tr": "III. Selim 1789'da amcası I. Abdülhamid'in ölümü üzerine tahta çıktı. Devlet Rusya ve Avusturya ile aynı anda savaşıyordu. Umutsuzluk o kadar yaygındı ki, daha babası III. Mustafa dünyanın yıkılmakta olduğundan yakınan bir şiir yazmıştı. Yeniçeriler huzursuzdu: önceki padişaha gönderilen bir Yeniçeri mektubu vezirleri dinsizlikle suçluyor ve barış istiyordu. Eski ordu siyasette din dilini silah olarak kullanabiliyordu.\nSelim şehzadeliğinden beri reformla ilgiliydi, Fransa kralı XVI. Louis ile yazışmıştı. Tahta çıkınca önde gelen devlet adamlarından, kalemiye memurlarından ve ulemadan layiha (reform raporu) istedi. Gelen yirmiden fazla metin şaşırtıcı ölçüde kısa ve somuttu: kimi orduyu, kimi maliyeyi, kimi ilmiye ve yargı düzenini değiştirmeyi öneriyordu. Ortak teşhis, ordunun dağınık, hazinenin zayıf, rakiplerin ise ileride olduğuydu. Savaşlar 1792 Yaş Antlaşması'yla bitince Selim harekete geçti.\nProgramın adı Nizam-ı Cedid, yani Yeni Düzen oldu. Amaç yalnızca yeni bir birlik kurmak değil, askerî disiplin örneğinden yola çıkarak daha düzenli ve merkeze daha itaatli bir toplum oluşturmaktı. Önündeki engel ise büyüktü: Yeniçeri Ocağı'nı kaldıramazdı, çünkü onu dağıtacak başka bir güç yoktu. Bu yüzden yanına küçük, deneme niteliğinde yeni bir birlik kurdu. Asıl ağırlık orduya verildi, çünkü diğer her şey güvenliğe bağlı görünüyordu.\nProgramın zayıf noktaları baştan belliydi. Yeni ordu para, para da vergi demekti. Yenilik kolayca bidat (geleneğe aykırı sapma) diye suçlanabiliyordu. Selim halkı ikna etmeye çalıştı, ama başaramadı; kendi yazılarında tebaasının sözünü neden dinlemediğinden yakınır. Başarısızlığı sonraki padişaha yol gösterdi: eski kurum ancak yenisi yeterince güçlendiğinde ve toplum hazırlandığında yıkılabilirdi. Bir ordunun içinden ayrı bir ordu çıkarmak, eskisine 'sıran gelecek' demekti.",
+    "en": "Selim III came to the throne in 1789 when his uncle Abdülhamid I died. The state was at war with Russia and Austria at once. Gloom ran so deep that his father, Mustafa III, had already written a poem lamenting that the world was falling apart. The Janissaries were restless: a Janissary letter to the previous sultan accused the viziers of being unbelievers and demanded peace. The old army could use the language of religion as a political weapon.\nSelim had been interested in reform as a prince and had corresponded with King Louis XVI of France. Once on the throne he asked leading statesmen, scribes and ulema for layihas (reform reports). The twenty or more texts that came in were strikingly short and concrete: some proposed changing the army, some the finances, some the religious and judicial hierarchy. Their shared diagnosis was that the army was disorderly, the treasury weak and the rivals ahead. When the wars ended with the Treaty of Jassy in 1792, Selim acted.\nThe programme was called Nizam-ı Cedid, the New Order. The aim was not only a new unit but, taking military discipline as the model, a more orderly society that was more obedient to the centre. The obstacle was huge: he could not abolish the Janissary corps, because there was no other force able to disband it. So he set up a small, experimental new unit beside it. The main weight fell on the army, because everything else seemed to depend on security.\nThe weak points were visible from the start. A new army meant money, and money meant taxes. A novelty could easily be attacked as bidat (a wrongful break with tradition). Selim tried to persuade his people but did not succeed; in his own notes he complains that his subjects do not listen to him. His failure showed the next sultan the way: the old institution could be destroyed only when the new one was strong enough and society had been prepared. Raising a separate army alongside the old one told the old one that its turn would come."
+   },
+   "sources": [
+    "transcript 2024.10.10",
+    "transcript 2024.10.17",
+    "slides: 2nd week",
+    "lecture 2025-10-07",
+    "lecture 2025-11-11"
+   ]
+  },
+  "1793-nizam-i-cedid": {
+   "why": {
+    "tr": "Program iki yerden tıkandı: para ve ikna. İrad-ı Cedid adlı ayrı bir hazine kuruldu, ama yeni hazine yeni gelir yaratmaz; para vergileri artırarak ve gelir paylarını satarak bulundu. Pahalılaşmayı ve ekmek sıkıntısını yaşayan İstanbul halkı bunun bedelini hissetti. Reformcular eleştirenleri cahil diye küçümsedi, başkent ikiye bölündü. Fransız tarzı üniforma ve talim de 'gâvura benzeme' suçlamasını kolaylaştırdı. Küçük bir reformcu kadro, geniş bir hoşnutsuz kitleyle karşı karşıya kaldı.",
+    "en": "The programme got stuck in two places: money and persuasion. A separate treasury, İrad-ı Cedid, was set up, but a new treasury does not create new income; the money came from higher taxes and from selling shares in state revenues. The people of Istanbul, already suffering high prices and poor bread, felt the cost. Reformers looked down on critics as ignorant, and the capital split in two. French-style uniforms and drill made the charge of 'copying the infidels' easy. A small group of reformers faced a large mass of discontent."
+   },
+   "myth": {
+    "claim": {
+     "tr": "Nizam-ı Cedid yalnızca cahil ve bağnaz Yeniçeriler yeniliğe karşı olduğu için çöktü.",
+     "en": "The Nizam-ı Cedid fell only because ignorant, fanatical Janissaries hated anything new."
+    },
+    "answer": {
+     "tr": "Yeniçerilerin hepsi aynı düşünmüyordu, bazıları reformu destekledi. Karşıtlığın arkasında vergi yükü, kaybedilecek ayrıcalıklar, meşruiyet kuşkusu ve reformcuların eleştiriyi küçümsemesi de vardı.",
+     "en": "The Janissaries did not all think alike, and some supported the reform. Behind the opposition were also the tax burden, privileges at risk, doubts about legitimacy and the reformers' scorn for criticism."
+    }
+   },
+   "detail": {
+    "tr": "Nizam-ı Cedid 'Yeni Düzen' demekti ve askerî, malî, idarî önlemleri kapsıyordu. En görünür yüzü, 1793 dolaylarında İstanbul'da Levent Çiftliği'nde kurulan Avrupa tarzı piyade birlikleriydi. Yabancı uzmanların yardımıyla talim gören bu askerler düzenli maaş alıyordu. Birkaç binle başlayan mevcut zamanla on binin üzerine çıktı. Mühendislik okulları genişletildi, topçu ve donanma yeniden düzenlendi.\nEn büyük sorun paraydı. Askerî reform bir devletin en pahalı işidir: askeri beslemek, giydirmek, silahlandırmak gerekir. İrad-ı Cedid hazinesine bazı vergiler, tütün ve ipek gibi mallardan alınan resimler ve boşalan tımarların gelirleri bağlandı. Köylünün yükü ağırlaştı. Devlet, gelirlerden pay satarak (esham) içeriden borçlanmayı da sürdürdü. Bunlar yaratıcı çözümlerdi ama yetmedi. Üstelik İstanbul'un iaşesi, yani beş yüz bini çok aşan bir şehrin tahılını bulmak, kronik bir dertti; Selim yenebilecek ekmek bulunamadığından yakınıyordu. Yeni bir hazinenin adı değiştirilebilirdi, ama doldurulacağı kaynak yine aynı köylü ve aynı şehirliydi.\nİkinci sorun meşruiyetti. Üniforma ve talim Avrupa ordularından alınmıştı. Bir layiha yazarı, Yeniçerilere Fransız tarzı kıyafet giydirilirken bunun Fransız işi olduğunun söylenmemesini bile öğütlemişti. Geleneğin değerli sayıldığı bir toplumda 'yeni' kelimesi başlı başına kuşku çekiyordu. 1798'de Fransa Mısır'a saldırınca Fransız örneği daha da tartışmalı oldu; yine de yeni birliklerden bir bölük 1799'da Akkâ'da Cezzar Ahmed Paşa'nın yanında başarıyla savaştı.\nHükümet politikasını anlatmaya, halkı ikna etmeye çalıştı; bu bir Osmanlı padişahı için alışılmadık bir çabaydı. Ama kutuplaşma derinleşti. 1807'deki Kabakçı isyanında Nizam-ı Cedid dağıtıldı. Fikir ise yaşadı: yaklaşık yirmi yıl sonra II. Mahmud aynı hedefe başka bir yoldan yürüdü. Eleştirenleri cahil saymak da onları ikna etmeye yaramadı.",
+    "en": "Nizam-ı Cedid meant 'New Order' and covered military, financial and administrative measures. Its most visible face was the European-style infantry set up around 1793 at the Levent farm in Istanbul. Trained with the help of foreign experts, these soldiers received regular pay. Starting with a few thousand, they grew to more than ten thousand. The engineering schools were expanded, and the artillery and the navy reorganised.\nThe biggest problem was money. Military reform is the most expensive thing a state can do: soldiers must be fed, clothed and armed. Certain taxes, dues on goods such as tobacco and silk, and the revenue of vacated timars were assigned to the İrad-ı Cedid treasury. The peasants' burden grew heavier. The state also went on borrowing at home by selling shares in revenues (esham). These were inventive answers, but they were not enough. Besides, feeding Istanbul, finding grain for a city of well over half a million, was a chronic worry; Selim complained that edible bread could not be found. A treasury could be given a new name, but it was still filled by the same peasants and townspeople.\nThe second problem was legitimacy. The uniforms and drill came from European armies. One reform writer even advised that when the Janissaries were put into French-style dress, nobody should tell them it was French. In a society that valued tradition, the word 'new' itself raised suspicion. When France attacked Egypt in 1798, the French model became still more disputed; yet a unit of the new troops fought well beside Cezzar Ahmed Pasha at Acre in 1799.\nThe government tried to explain its policy and convince the people, an unusual effort for an Ottoman sultan. But the split grew deeper. In the Kabakçı revolt of 1807 the Nizam-ı Cedid was dissolved. The idea survived: some twenty years later Mahmud II walked to the same goal by another road. Treating critics as ignorant did nothing to persuade them."
+   },
+   "sources": [
+    "transcript 2024.10.10",
+    "transcript 2024.10.17",
+    "transcript 2024.10.22",
+    "slides: 2nd week",
+    "lecture 2025-10-07",
+    "lecture 2025-11-11"
+   ]
+  },
+  "concept-tecdid-reform-language": {
+   "why": {
+    "tr": "Gelenekle meşrulaşan bir toplumda 'ben yeni bir şey yapıyorum' demek, karşıtlara hazır bir silah vermekti: bidat. Reformcu, yaptığını bozulanı onarmak olarak anlatmak zorundaydı. İslam düşüncesindeki müceddid (dini ve düzeni yenileyen kişi) beklentisi buna uygun bir dil sunuyordu. Selim bu dili kullandı ama programının adı ve Avrupa'ya benzeyen görüntüsü sözünü zayıflattı. II. Mahmud dersi aldı: yeni ordusuna Muhammed'in adını verdi. Topal (2021) gibi tarihçiler bu dilin Tanzimat'ta da sürdüğünü, Gülhane'nin Batılılaşmadan çok dinî bir canlanış olarak okunabileceğini savunur; bu tartışmalı bir yorumdur.",
+    "en": "In a society where things were justified by tradition, saying 'I am doing something new' handed opponents a ready weapon: bidat (wrongful innovation). A reformer had to present his work as repairing what had decayed. The Islamic idea of a müceddid (one who renews religion and order) offered a suitable language. Selim used it, but the name of his programme and its European look weakened his words. Mahmud II learned the lesson and gave his new army the name of Muhammad. Historians such as Topal (2021) argue that this language continued into the Tanzimat and that Gülhane can be read as religious revival more than Westernization; this is a debated reading."
+   },
+   "myth": {
+    "claim": {
+     "tr": "Osmanlı reformu baştan beri Batı'yı taklit etme projesiydi.",
+     "en": "Ottoman reform was from the start a project of copying the West."
+    },
+    "answer": {
+     "tr": "18. yüzyılda alınanlar çoğunlukla topçuluk gibi askerî tekniklerdi ve aynı yolu rakip Rusya da izliyordu. Reformcular yaptıklarını eski düzeni canlandırmak olarak düşünüyor ve anlatıyordu. Karşıtları ise 'gâvura benzemek' suçlamasını kullanıyordu.",
+     "en": "In the 18th century what was borrowed was mostly military technique, such as gunnery, and the rival, Russia, was doing the same. Reformers thought of and presented their work as reviving order. It was their opponents who used the charge of copying the infidel."
+    }
+   },
+   "sources": [
+    "slides: 2nd week",
+    "slides: 3rd week",
+    "transcript 2024.10.22",
+    "transcript 2024.10.24",
+    "lecture 2025-10-02",
+    "lecture 2025-10-07"
+   ],
+   "detail": {
+    "tr": "Osmanlı reformcuları yaptıklarını 'Avrupa'yı taklit' diye adlandırmadı. Anahtar kavram tecdid, yani yenilemeydi: yeni bir şey icat etmek değil, bozulmuş düzeni sağlam hâline döndürmek. 18. yüzyılın ikinci yarısında bu yalnız devlet katının dili de değildi. Arabistan'dan Hindistan'a kadar Müslüman dünyada toplumu yozlaşmadan kurtarmayı amaçlayan dinî canlanış hareketleri yayılıyordu. Başkentte de devleti ayağa kaldıracak bir müceddid bekleniyordu. Bu beklenti yenilik isteyene bir kapı açıyor, ama yeniliği din diliyle anlatma şartı koyuyordu.\nSorun şuydu: onarım ile icat arasındaki çizgiyi kim çizecek? III. Selim programına 'Nizam-ı Cedid', Yeni Düzen dedi. Karşıtları yeni askerin Fransız tarzı kıyafet ve talimine bakıp bunun gâvura benzemek olduğunu söyledi. Bir geleneği bozmakla suçlanan reform, baştan meşruiyet kaybediyordu. Reform layihaları da bu kaygıyı gösterir: öneri sahipleri yeniliğin nasıl anlatılacağını, hatta kimi ayrıntıların söylenmemesini tartışır. Üstelik tartışma yalnız giysiden ibaret değildi; kimin vergi ödeyeceği ve kimin ayrıcalık kaybedeceği de aynı dille konuşuluyordu.\nII. Mahmud 1826'da bu dersi uyguladı. 'Cedid' kelimesinden kaçınıldı; yeni orduya Asakir-i Mansure-i Muhammediye, yani 'Muhammed'in Zafer Kazanmış Askerleri' adı verildi. Böylece ona karşı çıkmak dine karşı çıkmak gibi görünecekti. Aynı üslup başka alanlarda da sürdü: eğitim fermanları din öğretiminin ihmal edildiğinden yakındı, Tanzimat Fermanı da kendini şeriata ve eski kanunlara bağlılığa dönüş olarak sundu.\nBu yüzden kaynakları okurken dile dikkat etmek gerekir. 'Eski düzene dönüyoruz' diyen bir padişah gerçekte çok yeni bir şey yapıyor olabilir. Öte yandan bu dili yalnızca bir kılıf saymak da eksik kalır: dönemin insanlarının dünya görüşü kendi zamanlarının kavramlarıyla sınırlıydı ve çoğu, din ile devletin canlanmasını gerçekten birlikte düşünüyordu.",
+    "en": "Ottoman reformers did not call what they did 'imitating Europe'. The key idea was tecdid, renewal: not inventing something new but bringing a decayed order back to health. In the second half of the 18th century this was not only the language of the state. From Arabia to India, religious revival movements that aimed to rescue society from decay were spreading through the Muslim world. In the capital, too, people hoped for a müceddid who would put the state back on its feet. This hope opened a door for those who wanted change, on condition that change was explained in the language of religion.\nThe problem was this: who draws the line between repair and invention? Selim III called his programme 'Nizam-ı Cedid', the New Order. Opponents looked at the new soldiers' French-style dress and drill and said this was copying the infidel. A reform accused of breaking tradition lost legitimacy from the start. The reform reports show the same worry: their authors discuss how the novelty should be explained, and even which details should be left unsaid. Nor was the quarrel only about clothes; who would pay taxes and who would lose privileges were argued in the same language.\nMahmud II applied the lesson in 1826. The word 'cedid' was avoided; the new army was named Asakir-i Mansure-i Muhammediye, the 'Victorious Soldiers of Muhammad'. Opposing it would now look like opposing religion. The same style continued elsewhere: decrees on education complained that religious teaching had been neglected, and the Tanzimat Edict presented itself as a return to the sharia and the old laws.\nSo when we read the sources we must watch the language. A sultan who says 'we are returning to the old order' may in fact be doing something very new. Yet to treat this language as a mere disguise would also miss something: people's view of the world was bounded by the ideas of their own time, and many of them really did think of the revival of religion and of the state together."
+   }
+  },
+  "1798-napoleon-egypt": {
+   "why": {
+    "tr": "Fransa uzun süredir Osmanlı'nın Avrupa'daki en yakın dostuydu; Devrim sonrası yükselen Napolyon ise İngiltere'nin Hindistan yolunu tehdit etmek istiyordu ve Mısır'ı Memlûk beylerinden 'kurtarma' bahanesiyle işgal etti. İstanbul hazırlığı zamanında yapamadı; Mısır'ı tek başına savunacak gücü yoktu ve İngiltere ile eski düşmanı Rusya'ya yaslandı. İşgal Selim'in hükümetine güveni sarstı, Fransız tarzı orduyu daha kuşkulu gösterdi. Ayrıca Mehmed Ali'ye yükseleceği boşluğu açtı.",
+    "en": "France had long been the Ottomans' closest friend in Europe; but Napoleon, rising after the Revolution, wanted to threaten Britain's road to India and invaded Egypt on the pretext of freeing it from the Mamluk beys. Istanbul could not prepare in time; it could not defend Egypt alone and leaned on Britain and on its old enemy Russia. The invasion shook confidence in Selim's government and made a French-style army look more suspect. It also opened the gap in which Mehmed Ali would rise."
+   },
+   "myth": {
+    "claim": {
+     "tr": "Orta Doğu'da modernlik 1798'de Napolyon'un gelmesiyle başladı; öncesinde her şey durgundu.",
+     "en": "Modernity in the Middle East began with Napoleon in 1798; before that nothing moved."
+    },
+    "answer": {
+     "tr": "İşgal Mısır'da eski düzeni gerçekten sarstı ve Arap tarihyazımında sık sık başlangıç sayılır. Ama 18. yüzyılda Osmanlı'da reform tartışmaları, askerî okullar ve güçlü toplumsal hareketler zaten vardı.",
+     "en": "The invasion really did shake the old order in Egypt, and Arab history writing often treats it as a beginning. But in the 18th century the Ottoman world already had reform debates, military schools and strong social movements."
+    }
+   },
+   "detail": {
+    "tr": "Temmuz 1798'de Napolyon Bonapart komutasındaki büyük bir Fransız ordusu İskenderiye'ye çıktı ve kısa sürede Kahire'yi aldı. Osmanlılar için bu beklenmedik bir darbeydi: Fransa dost sayılıyordu, Mısır ise imparatorluğun en zengin eyaletlerindendi ve İstanbul'u besleyen kaynaklar arasındaydı. Devlet Fransız niyetinden haberdar olmuş ama zamanında önlem alamamıştı. Yüzyıllardır süren dostluğa güvenen İstanbul böyle bir saldırıyı beklemiyordu.\nNapolyon yanında yalnız asker değil, bir bilim insanı ve sanatçı ekibi de getirdi. Bu ekip Mısır'ın anıtlarını, ekonomisini, dilini ve toplumunu kayda geçirdi. Böylece sefer, askerî olduğu kadar 'Doğu'yu Avrupa'nın gözüyle tanımlama girişimiydi ve 19. yüzyılın oryantalist yazınını besledi. Bu kayıtlar ise sonradan Avrupa'da büyük ciltler halinde yayımlandı.\nOsmanlı hükümeti Fransa'ya savaş açtı, İngiltere ve Rusya ile ittifak yaptı. Ağustos 1798'de İngiliz amirali Nelson Ebu Kîr'de Fransız donanmasını yok etti. 1799'da Napolyon'un Suriye yürüyüşü Akkâ'da Cezzar Ahmed Paşa'nın savunması ve İngiliz deniz desteği karşısında durdu; savunmada Selim'in yeni askerleri de vardı. Napolyon Fransa'ya döndü, geride kalan ordu 1801'de İngiliz ve Osmanlı kuvvetleri karşısında Mısır'ı boşalttı. İttifak, Osmanlı'nın güvenliğinin artık Avrupa'daki güç dengesine bağlandığını gösteriyordu; dün savaşılan devlet bugün yardıma çağrılabiliyordu.\nSonuç, askerî zaferden büyüktü. Rusya karşısındaki yenilgilerin üstüne, şimdi de en değerli eyaletlerden biri ancak başkalarının yardımıyla kurtarılabilmişti; bu, Osmanlı seçkinlerinin özgüvenine ağır bir darbe oldu. Mısır'da ise Memlûklerle yürüyen yüzyıllık düzen bozuldu. Oluşan boşlukta Osmanlı birliğiyle gelen Kavalalı Mehmed Ali yükseldi ve 1805'te vali oldu. Fransız saldırısı dolaylı yoldan II. Mahmud'un en büyük rakibini yaratmıştı.",
+    "en": "In July 1798 a large French army under Napoleon Bonaparte landed at Alexandria and soon took Cairo. For the Ottomans it was an unexpected blow: France was counted a friend, and Egypt was one of the richest provinces and one of the sources that fed Istanbul. The government had learned of French intentions but could not act in time. Trusting a friendship centuries old, Istanbul had not expected such an attack.\nNapoleon brought not only soldiers but a team of scholars and artists. They recorded Egypt's monuments, economy, language and society. So the expedition was also an attempt to define 'the East' through European eyes, and it fed the Orientalist writing of the 19th century. These records were later published in Europe in large volumes.\nThe Ottoman government declared war on France and allied with Britain and Russia. In August 1798 the British admiral Nelson destroyed the French fleet at Aboukir. In 1799 Napoleon's march into Syria stopped at Acre, held by Cezzar Ahmed Pasha with British naval support; some of Selim's new soldiers were among the defenders. Napoleon returned to France, and the army he left behind quit Egypt in 1801 before British and Ottoman forces. The alliance showed that Ottoman security was now tied to the European balance of power; yesterday's enemy could be today's helper.\nThe effect was larger than a military episode. On top of the defeats by Russia, one of the most valuable provinces had now been saved only with others' help; this was a heavy blow to the confidence of the Ottoman elite. In Egypt, an order centuries old that had worked with the Mamluks was broken. In the empty space Mehmed Ali of Kavala, who had come with the Ottoman force, rose and became governor in 1805. The French attack had indirectly created Mahmud II's greatest rival."
+   },
+   "sources": [
+    "slides: 2nd week",
+    "transcript 2024.10.17",
+    "general",
+    "lecture 2025-10-07",
+    "lecture 2025-11-11"
+   ]
+  },
+  "1807-kabakci-revolt": {
+   "why": {
+    "tr": "İsyanı üniforma başlattı ama yalnız üniforma değildi. Vergiler artmış, İstanbul pahalılıktan yorulmuş, yeni ordu Yeniçerilerin gelirini ve yerini tehdit eder olmuştu. Hükümet halkı reformun gerekli olduğuna inandıramamıştı. Bu yüzden küçük bir grup ayaklanınca başkent onları durdurmadı. Ocağı dağıtabilecek tek güç Nizam-ı Cedid'di ve padişah onu isyana karşı kararlılıkla kullanmadı. Selim'in dayandığı kadro çok dardı.",
+    "en": "A uniform started the revolt, but it was not only about uniforms. Taxes had risen, Istanbul was worn out by high prices, and the new army now threatened the Janissaries' income and place. The government had failed to convince people that reform was needed. So when a small group rose, the capital did not stop them. The only force that could have broken the corps was the Nizam-ı Cedid, and the sultan did not use it firmly against the revolt. The circle Selim relied on was very narrow."
+   },
+   "detail": {
+    "tr": "Mayıs 1807'de Boğaz kalelerinde görevli yamaklar (yardımcı askerler) Avrupa tarzı üniforma giymeyi reddetti. Kabakçı Mustafa adlı bir yamağın önderliğinde silahlanıp İstanbul'a yürüdüler. Başkentteki Yeniçeriler, esnafın ve ulemanın bir bölümü onlara katıldı. İsyan şaşırtıcı bir kolaylıkla ilerledi.\nBunun nedeni yıllardır biriken hoşnutsuzluktu. Yeni vergiler halka yük olmuştu. Yeniçeriler yeni ordunun kendilerini gereksiz kılacağını görüyordu. Askerî mühendislik okulları, ayrı hazine ve Avrupalı uzmanlar, konumunu korumak isteyen herkese kuşkulu görünüyordu. 'Gâvura benzeme' suçlaması reformun meşruiyetini aşındırmıştı. Reformcuların eleştirileri küçümsemesi de kutuplaşmayı artırmıştı. Üstelik o sırada Rusya ile savaş sürüyordu ve ordunun bir bölümü ile sadrazam başkentten uzaktaydı. Yıllardır kıt ve pahalı ekmekle yaşayan başkentliler için yeni düzen, somut bir fayda değil yeni bir yük demekti. Yani itirazın dili dinî, ama arkasındaki kaygıların bir kısmı gayet dünyevîydi.\nSelim geri adım attı. Nizam-ı Cedid'in kaldırıldığını ilan etti, ama bu onu kurtarmaya yetmedi. Şeyhülislam hal (tahttan indirme) fetvası verdi. Selim sarayda gözetim altına alındı, IV. Mustafa tahta çıkarıldı, reform yanlısı devlet adamlarından birçoğu öldürüldü. Halk, yeni düzeni savunmak için harekete geçmedi. Böylece on beş yıla yakın bir emek birkaç gün içinde dağıldı.\nOlayın dersi açıktı. Silahlı bir zümreyi karşısına alan reformun dayanağı küçük bir bürokrat grubu ve henüz zayıf bir birlik olursa yaşayamazdı. Sarayda Selim'le birlikte genç şehzade Mahmud da vardı; amcazadesinin deneyiminden ders almış olması muhtemeldir. Yirmi yıla yakın bir süre sonra Ocağı kaldırırken önce sadık bir güç hazırlayacak, ulemayı yanına çekecek ve adımını din diliyle anlatacaktı. 1807 bu yüzden 1826'nın provası sayılabilir.",
+    "en": "In May 1807 the yamaks (auxiliary troops) in the Bosphorus forts refused to wear European-style uniforms. Led by a yamak called Kabakçı Mustafa, they took up arms and marched on Istanbul. Janissaries in the capital, and part of the craftsmen and ulema, joined them. The revolt advanced with surprising ease.\nThe reason was discontent that had built up for years. New taxes weighed on people. The Janissaries saw that the new army would make them unnecessary. The engineering schools, the separate treasury and the European experts looked suspicious to everyone who wanted to keep their position. The charge of 'copying the infidel' had worn away the reform's legitimacy. The reformers' scorn for criticism had deepened the split. War with Russia was also going on, and part of the army and the grand vizier were away from the capital. To townspeople who had lived for years with scarce and costly bread, the new order meant no visible benefit, only a new burden. So the language of protest was religious, but some of the worries behind it were very worldly.\nSelim gave way. He announced the end of the Nizam-ı Cedid, but it was not enough to save him. The chief mufti issued a fatwa for his deposition. Selim was placed under watch in the palace, Mustafa IV was put on the throne, and many reforming statesmen were killed. The people did not move to defend the new order. So the work of some fifteen years came apart within days.\nThe lesson was clear. A reform that challenges an armed body cannot live if it rests only on a small group of bureaucrats and a unit still weak. In the palace with Selim was the young prince Mahmud, who very likely learned from his cousin's experience. Nearly twenty years later, when he abolished the corps, he first prepared a loyal force, won over the ulema and explained his step in the language of religion. In this sense 1807 was a rehearsal for 1826."
+   },
+   "sources": [
+    "transcript 2024.10.17",
+    "transcript 2024.10.22",
+    "slides: 2nd week",
+    "lecture 2025-10-07",
+    "lecture 2025-11-11"
+   ]
+  },
+  "1808-mahmud-ii-accession": {
+   "why": {
+    "tr": "Reform yanlıları 1807'den sonra Rusçuk'ta Alemdar Mustafa Paşa'nın çevresinde toplandı: ellerinde bir taşra ordusu vardı ve Selim'i geri getirmek istiyorlardı. IV. Mustafa tahtını korumanın yolunu hanedanda kendisinden başka erkek bırakmamakta gördü ve Selim ile Mahmud'un öldürülmesini emretti. Selim öldürüldü, Mahmud kurtuldu. Başka aday kalmadığı için tahta o geçti. Gücünü ise kendi ordusuna değil bir ayanın desteğine borçluydu; bu yüzden hem uzlaşmak hem beklemek zorundaydı.",
+    "en": "After 1807 the supporters of reform gathered in Rusçuk around Alemdar Mustafa Pasha: they had a provincial army and wanted to restore Selim. Mustafa IV saw that he could keep his throne if no other male of the dynasty remained, and he ordered Selim and Mahmud killed. Selim died; Mahmud escaped. With no other candidate left, he became sultan. But he owed his power to an ayan's support, not to an army of his own, so he had both to compromise and to wait."
+   },
+   "detail": {
+    "tr": "IV. Mustafa tahta çıktıktan sonra reform yanlıları ve bazı ayan, Rusçuk (bugünkü Ruse, Bulgaristan) ayanı Alemdar Mustafa Paşa'nın çevresinde birleşti. 'Rusçuk Yâranı' diye anılan bu grubun amacı III. Selim'i geri getirmekti. Kaynaklarda Alemdar, Bayraktar Mustafa Paşa adıyla da geçer; ikisi aynı kişidir.\nTemmuz 1808'de Alemdar ordusuyla İstanbul'da saraya dayandı. IV. Mustafa'nın hesabı soğukkanlıydı: hanedanın hayatta kalan tek erkeği kendisi olursa kimse onu indiremezdi, çünkü yerine geçirilecek biri kalmazdı. Selim ile genç şehzade Mahmud'un öldürülmesini emretti. Selim boğduruldu ve cesedi Alemdar'a teslim edildi. Mahmud ise son anda kaçırılıp kurtarıldı. Selim ile Mahmud o sıralarda sarayda birlikte gözetim altında yaşamıştı.\nAlemdar IV. Mustafa'yı tahttan indirdi, Mahmud'u padişah yaptı ve kendisi sadrazam oldu. Ardından ayanı İstanbul'a çağırdı, Sened-i İttifak imzalandı ve Sekban-ı Cedid adıyla yeni bir askerî birlik kurmaya girişti. Ancak Alemdar'ın asıl gücü taşradaki ordusuydu ve bu ordunun büyük kısmı bir süre sonra başkentten ayrıldı. Padişah değişmişti, ama başkentteki güç dengesi değişmemişti.\nKasım 1808'de Yeniçeriler yeniden ayaklandı. Kuşatılan Alemdar teslim olmayı reddetti ve barut deposunu ateşleyerek kendisiyle birlikte pek çok Yeniçeriyi havaya uçurdu. Mahmud, IV. Mustafa'yı öldürterek hanedanın tek erkeği olarak kaldı ve Yeniçerilerle uzlaşmak zorunda kaldı. Elinde ne güvenilir bir ordu ne de güçlü bir destek vardı. Hızlı davranan reformcu Selim'in ve öfkeli bir ocakla yüz yüze kalan Alemdar'ın sonunu görmüştü. On sekiz yıl sürecek sabırlı hazırlık böyle başladı. Reformu sürdürmek için önce hayatta kalmak, sonra kendi adamlarını yetiştirmek gerekiyordu. Bu yüzden ilk yıllarında adımlarını küçük ve sessiz tuttu.",
+    "en": "After Mustafa IV took the throne, supporters of reform and some ayan came together around Alemdar Mustafa Pasha, the ayan of Rusçuk (today Ruse in Bulgaria). The aim of this group, known as the Rusçuk friends, was to restore Selim III. Sources also call Alemdar 'Bayraktar' Mustafa Pasha; it is the same man.\nIn July 1808 Alemdar brought his army to the palace in Istanbul. Mustafa IV calculated coldly: if he were the only male of the dynasty left alive, nobody could remove him, because there would be no one to put in his place. He ordered the death of Selim and of the young prince Mahmud. Selim was strangled and his body handed to Alemdar. Mahmud was hurried away and saved at the last moment. Selim and Mahmud had been living together under watch in the palace.\nAlemdar deposed Mustafa IV, made Mahmud sultan and became grand vizier himself. He then called the ayan to Istanbul, the Deed of Agreement was signed, and he set about forming a new force called Sekban-ı Cedid. But Alemdar's real strength was his provincial army, and much of it soon left the capital. The sultan had changed, but the balance of force in the capital had not.\nIn November 1808 the Janissaries rose again. Besieged, Alemdar refused to surrender and set off a powder store, blowing up himself and many Janissaries. Mahmud had Mustafa IV killed, remained the only male of the dynasty, and had to come to terms with the Janissaries. He had neither a reliable army nor strong backing. He had seen the end of Selim, a reformer who moved fast, and of Alemdar, left face to face with an angry corps. So began a patient preparation that lasted eighteen years. To carry reform further he first had to survive and then to raise men of his own. So in his first years he kept his steps small and quiet."
+   },
+   "sources": [
+    "transcript 2024.10.17",
+    "transcript 2024.10.22",
+    "transcript 2024.10.24",
+    "slides: 2nd week",
+    "lecture 2025-10-07",
+    "lecture 2025-11-11"
+   ]
+  },
+  "1808-sened-i-ittifak": {
+   "why": {
+    "tr": "1807-1808 darbeleri merkezi iyice zayıflatmıştı: tahta kimin çıkacağına bile taşradan gelen bir ordu karar veriyordu. Alemdar kendisi de bir ayandı ve reformu yürütmek için diğer ayanın askerine ve parasına ihtiyacı vardı. Anlaşma karşılıklıydı: ayan devlete ve hanedana kefil olacak, asker ve vergi konusunda destek verecek; devlet de onların bölgelerindeki konumunu tanıyacaktı. Ayanın gücü fiilen biliniyordu ama resmen hiç onaylanmamıştı. İmparatorluğun en güçlüleri ise buna gerek duymadı.",
+    "en": "The coups of 1807-1808 had left the centre very weak: an army from the provinces was even deciding who would sit on the throne. Alemdar was himself an ayan, and to carry out reform he needed the soldiers and money of the others. The bargain was mutual: the ayan would stand surety for state and dynasty and help with troops and taxes; the state would recognise their position in their regions. Their power had long been known in practice but never officially approved. The strongest men of the empire saw no need for it."
+   },
+   "myth": {
+    "claim": {
+     "tr": "Sened-i İttifak, halka haklar tanıyan 'Osmanlı Magna Carta'sıdır.",
+     "en": "The Deed of Agreement was an 'Ottoman Magna Carta' that gave rights to the people."
+    },
+    "answer": {
+     "tr": "Belge esas olarak merkez ile ayan arasında bir pazarlıktır; halkın temsil edildiği bir meclis ya da genel haklar getirmez. Üstelik birkaç ay içinde fiilen rafa kalktı. Yine de padişahın yetkisini yazıyla sınırlaması bakımından önemlidir.",
+     "en": "The document is above all a bargain between the centre and the ayan; it created no assembly of the people and no general rights. Within a few months it was in effect shelved. It still matters because it limited the sultan's authority in writing."
+    }
+   },
+   "detail": {
+    "tr": "Sadrazam olan Alemdar Mustafa Paşa imparatorluğun ayanını İstanbul'a çağırdı. 1808 sonbaharında imzalanan Sened-i İttifak (İttifak Belgesi), gelen ayan ile devletin ileri gelenleri arasında bir anlaşmaydı. Ayan padişahın otoritesini ve sadrazamın yetkisini tanıyor, devlete ve hanedana destek olacağına, asker ve vergi işlerinde yardım edeceğine söz veriyordu. Devlet de ayanın kendi bölgesindeki konumunu koruyacak, onlara keyfî davranmayacaktı. Ayanın birçoğu başkente gelmeye çekindi, gelenler de kendi askerleriyle geldi.\nBelgeyi olağanüstü yapan şey, o güne kadar fiilen işleyen ortaklığı resmîleştirmeye kalkmasıydı. 18. yüzyıl boyunca devlet ayanla iş yapmış, ama resmî metinler onların otoritesini meşru saymamıştı. Şimdi padişahın devleti, taşra güçlerini yazılı olarak muhatap alıyordu. Bu yüzden belge bir güç itirafı gibidir: merkez, taşradaki ortakları olmadan yönetemediğini yazıya döküyordu.\nAnlaşmanın sınırları da hemen ortaya çıktı. II. Mahmud yetkisini paylaşmak istemiyordu; belge ona baskıyla kabul ettirilmişti. Ayanın da hepsi istekli değildi: yalnızca birkaçı imzaladı. Mısır'da Mehmed Ali Paşa, Yanya'da Ali Paşa gibi en güçlüler bunun dışında kaldı; güçlerinin bir kısmını bağlamak için nedenleri yoktu. Kasım 1808'deki Yeniçeri ayaklanmasında Alemdar ölünce anlaşma sahibini kaybetti ve sessizce rafa kaldırıldı. Belge, hükümetin kim değişirse değişsin yürürlükte kalacağını umuyordu, ama onu koruyacak bağımsız bir güç yoktu.\nSened uzun süre yalnızca kroniklerden, özellikle Cevdet Paşa'nın aktardıklarından biliniyordu; arşivdeki asıl nüsha ancak 1990'ların sonunda Ali Akyıldız tarafından yayımlandı. Belgenin kısa ömrü, devletin gücünü paylaşmaya ne kadar isteksiz olduğunu gösterir. Mahmud sonraki yıllarda tam tersini yaptı ve ayanın gücünü kırdı. Ama ortaya koyduğu soru, yani padişahın gücünü kimin denetleyeceği, yüzyıl boyunca geri dönecekti.",
+    "en": "As grand vizier, Alemdar Mustafa Pasha called the empire's ayan to Istanbul. The Sened-i İttifak (Deed of Agreement), signed in the autumn of 1808, was an agreement between the ayan who came and the leading men of the state. The ayan recognised the sultan's authority and the grand vizier's powers, and promised to support state and dynasty and to help with troops and taxes. The state would in turn protect their position in their regions and not treat them arbitrarily. Many ayan were wary of coming to the capital, and those who came brought their own armed men.\nWhat made the document extraordinary was that it tried to make official a partnership that until then had only worked in practice. Through the 18th century the state had done business with the ayan, but official texts had not treated their authority as lawful. Now the sultan's state was addressing provincial powers in writing. So the document reads like an admission: the centre was putting in writing that it could not rule without its partners in the provinces.\nThe limits of the agreement showed at once. Mahmud II did not wish to share his authority; the document had been pressed on him. Not all the ayan were willing either: only a few signed. The strongest, such as Mehmed Ali Pasha in Egypt and Ali Pasha in Ioannina, stayed outside; they had no reason to tie down part of their power. When Alemdar died in the Janissary revolt of November 1808, the agreement lost its sponsor and was quietly put aside. The document hoped to stay in force whoever governed, but there was no independent power to protect it.\nFor a long time the Deed was known mainly through chronicles, especially what Cevdet Pasha reported; the original copy in the archives was published by Ali Akyıldız only in the late 1990s. The short life of the document shows how unwilling the state was to share its power. In the following years Mahmud did the opposite and broke the power of the ayan. But the question it raised, who would check the sultan's power, would return throughout the century."
+   },
+   "sources": [
+    "transcript 2024.10.22",
+    "slides: 2nd week",
+    "general",
+    "lecture 2025-10-07",
+    "lecture 2025-11-11"
+   ]
+  },
+  "1811-mehmed-ali-egypt": {
+   "why": {
+    "tr": "Fransız işgali Mısır'daki eski düzeni yıkmış, Mehmed Ali bu boşlukta yükselmişti. İstanbul'daki reformcunun yapamadığını yapabildi, çünkü önünde Yeniçeri gibi köklü bir engel bırakmadı: 1811'de Memlûk beylerini, sonra birlikte geldiği Arnavut subaylarından rakip gördüklerini tasfiye etti. Siyasi gücü tek elde toplayınca halkı büyük ölçekte seferber edebildi: toprağı ölçtü, iltizamı kaldırdı, tekel kurdu, köylüyü kanal kazmaya ve askere gönderdi. Para orduyu, ordu da iktidarı besledi. Bedeli köylü ödedi.",
+    "en": "The French invasion had wrecked the old order in Egypt, and Mehmed Ali rose in the empty space. He could do what a reformer in Istanbul could not, because he left no rooted obstacle like the Janissaries: in 1811 he destroyed the Mamluk beys, then removed those he saw as rivals among the Albanian officers he had come with. With political power in one hand he could mobilise people on a large scale: he surveyed the land, ended tax farming, set up monopolies and sent peasants to dig canals and to serve as soldiers. Money fed the army and the army fed his power. The peasants paid the price."
+   },
+   "detail": {
+    "tr": "Kavala doğumlu Arnavut kökenli subay Mehmed Ali, 1801'de Fransızlara karşı gönderilen Osmanlı kuvvetiyle Mısır'a geldi ve 1805'te valiliği elde etti. İlk işi ortaklık tanımayan bir iktidar kurmaktı. 1811'de Memlûk (Mısır'ın eski askerî seçkinleri) beylerini Kahire Kalesi'ndeki bir törene davet edip yüzlercesini öldürttü. Ardından yanındaki rakip Arnavut subaylarını da tasfiye etti.\nSonra geliri büyüttü. Toprak ölçümü yaptırdı, ekili alanı genişletti, pamuğa ağırlık verdi. İskenderiye'yi Nil'e bağlayan Mahmudiye Kanalı'nda (1817-20) yaklaşık 300.000 köylü çalıştırıldı. İltizamı kaldırdı ve tekel düzeni kurdu: çiftçi ürününün önemli kısmını devlete satmak zorundaydı, ihracatın kârı devlete kalıyordu. Mısır'ın gelirinin birkaç katına çıktığı hesaplanır. Yeni gelir doğrudan merkeze aktığı için, İstanbul'un aracılara bıraktığı pay Mısır'da valinin kasasına giriyordu.\nOrdu için önce Sudan'dan getirilen köleleri denedi; çoğu ölünce Mısırlı köylüleri zorla askere aldı. On yıl kadar içinde yüz binden fazla kişilik bir ordu oluştu. Hizmet çok uzundu, kimi zaman ömür boyu. İnsanlar askere alınmamak için kendilerini sakatlıyor, aileler askere götürülenlerin peşinden gidiyordu. Bu ölçekte bir seferberlik ne eski Mısır yönetimlerinin ne de Osmanlı'nın yapabildiği bir şeydi. Askerlik, köylü için evinden koparılmak demekti.\nMehmed Ali hâlâ padişahın valisiydi ve padişah ona muhtaçtı. Arabistan'da Vehhabilere karşı seferi Mehmed Ali'nin kuvvetleri yürüttü, Mora'daki Rum isyanında da yardıma o çağrıldı. İstanbul bu başarıyı hayranlık ve korkuyla izledi; II. Mahmud'un birçok adımı birkaç yıl önce Mısır'da atılmıştı. İki reform programı yarış hâline geldi ve 1831'de güçlü vali efendisine karşı savaşa girdi. Üstelik bu başarı, padişahın kendi topraklarında neler yapılabileceğini de göstermiş oluyordu.",
+    "en": "Mehmed Ali, an officer of Albanian origin born in Kavala, came to Egypt in 1801 with the Ottoman force sent against the French and won the governorship in 1805. His first task was to build a power that accepted no partners. In 1811 he invited the Mamluk beys (Egypt's old military elite) to a ceremony in the Cairo Citadel and had hundreds of them killed. He then removed the rival Albanian officers around him as well.\nNext he raised revenue. He had the land surveyed, widened the cultivated area and put weight on cotton. About 300,000 peasants worked on the Mahmudiye Canal (1817-20), which linked Alexandria to the Nile. He ended tax farming and set up monopolies: farmers had to sell much of their crop to the state, and the profit from exports went to the state. Egypt's revenue is estimated to have grown several times over. Because the new income flowed straight to the centre of power, the share that Istanbul left to middlemen went into the governor's chest in Egypt.\nFor the army he first tried slaves brought from Sudan; when many of them died, he forced Egyptian peasants into service. Within about ten years there was an army of more than a hundred thousand. Service was very long, sometimes for life. People maimed themselves to avoid it, and families followed the men who were taken away. Neither earlier governments of Egypt nor the Ottomans had been able to mobilise people on this scale. For a peasant, service meant being torn from home.\nMehmed Ali was still the sultan's governor, and the sultan needed him. His forces fought the campaign against the Wahhabis in Arabia, and he was called in again against the Greek revolt in the Morea. Istanbul watched his success with admiration and fear; many of Mahmud II's steps had been taken in Egypt a few years earlier. The two reform programmes became a race, and in 1831 the strong governor went to war against his master. His success also showed what could be done on the sultan's own lands."
+   },
+   "sources": [
+    "transcript 2024.10.17",
+    "transcript 2024.10.22",
+    "transcript 2024.10.24",
+    "slides: 2nd week",
+    "lecture 2025-10-09",
+    "lecture 2025-11-11"
+   ]
+  },
+  "1821-greek-revolt": {
+   "summary": {
+    "tr": "1821'de Eflak-Boğdan'da ve Mora'da Rum isyanı patlak verdi ve uzun bir savaşa dönüştü. Osmanlı ordusu tek başına bastıramadı, Mehmed Ali'den yardım istedi. Sonunda Avrupa devletleri araya girdi ve Yunanistan bağımsız oldu.",
+    "en": "In 1821 a Greek revolt broke out in the Danubian principalities and the Morea and grew into a long war. The Ottoman army could not put it down alone and asked Mehmed Ali for help. In the end the European powers stepped in and Greece became independent."
+   },
+   "why": {
+    "tr": "Zamanlama rastlantı değildi. Mahmud'un Yanya'daki Ali Paşa'ya açtığı savaş bölgedeki dengeyi bozdu ve Osmanlı kuvvetlerini oraya bağladı. Gizli Filiki Eteria cemiyeti, Rum tüccarların serveti ve Devrim'den gelen fikirler de hazır bekliyordu. İsyanı bu kadar ağır yapan, Rumların imparatorluğun en kalabalık gayrimüslim topluluklarından olması ve Müslümanlarla iç içe yaşamasıydı: yaşanan şey bir iç savaş gibiydi. Yeniçerilerin başarısızlığı ise ordunun hâlini herkese gösterdi.",
+    "en": "The timing was no accident. Mahmud's war on Ali Pasha of Ioannina upset the balance in the region and tied Ottoman forces down there. The secret society Filiki Eteria, the wealth of Greek merchants and ideas coming from the Revolution were also ready. What made the revolt so heavy was that the Greeks were among the largest non-Muslim groups and lived side by side with Muslims: it was like a civil war. The Janissaries' failure showed everyone the state of the army."
+   },
+   "myth": {
+    "claim": {
+     "tr": "1821'de bütün Rumlar tek bir millet olarak Osmanlı'ya karşı ayaklandı.",
+     "en": "In 1821 all Greeks rose against the Ottomans as one nation."
+    },
+    "answer": {
+     "tr": "Rumların önemli bir kısmı isyana katılmadı; birçok Fenerli devlet hizmetinde sadık kaldı. Dönemin Osmanlıları olayı da bugünkü anlamda bir 'ulusal bağımsızlık savaşı' olarak değil, tebaanın isyanı olarak görüyordu.",
+     "en": "A large part of the Greek population did not join; many Phanariots stayed loyal in state service. Ottomans of the time also did not see it as a 'war of national independence' in today's sense but as a rebellion of subjects."
+    }
+   },
+   "detail": {
+    "tr": "İsyanı 1814'te Odesa'da kurulan gizli Filiki Eteria (Dostluk Cemiyeti) hazırlamıştı. Mart 1821'de Rus ordusunda subay olan Aleksandros İpsilantis Eflak ve Boğdan'da harekete geçti; aynı günlerde Mora'da da ayaklanma başladı. Kuzeydeki hareket çabuk bastırıldı, ama Mora'daki savaş yıllarca sürdü. Cemiyet, Osmanlı'nın Ali Paşa ile uğraştığı anı fırsat bildi.\nOrtam Mahmud'un merkezileşme savaşıyla hazırlanmıştı. Devlet 1820'den beri Yanya'daki güçlü ayan Ali Paşa'yla savaşıyordu; bu çatışma bölgeyi altüst etmiş ve isyancılara fırsat vermişti. Rumlar imparatorluğun her yanında yaşayan, Müslümanlarla aynı kasabaları paylaşan büyük bir topluluktu. Ayrılmaları, uzak bir eyaletin kaybından çok bir iç savaş demekti. Fener'in seçkin Rum aileleri bir yüzyılı aşkın süredir tercümanlık ve diplomasi yapıyor, çoğu sadık kalıyordu; yine de güven çöktü. Patrik V. Grigorios İstanbul'da idam edildi, şiddet her iki tarafta yayıldı.\nBaşkentte asıl soru şuydu: Çoğu köylü olan isyancıları neden yenemiyoruz? Bazı devlet adamları cevabı İbn Haldun'dan gelen bir düşüncede aradı: Müslümanlar rahata ve lükse alışmış, savaşçı niteliğini yitirmişti. Padişah, Müslümanların silah taşımasını, ata binmesini, gösterişli giyimi bırakıp sade yaşamasını isteyen buyruklar çıkardı. Bu, krizin derinliğini gösterir. Tartışma böylece askerî bir sorundan bir toplum sorununa dönüşmüştü.\nÇağrı işe yaramadı. Mahmud rakibi Mehmed Ali'ye başvurdu; oğlu İbrahim Paşa 1825'te yeni tarz ordusuyla Mora'ya çıktı ve isyanı büyük ölçüde bastırdı. Fakat Avrupa'da Rumlara sempati (filhellenizm) güçlüydü. 1827'de Navarin'de Avrupa donanmaları Osmanlı-Mısır donanmasını yaktı ve sonuçta Yunanistan bağımsız oldu. Geriye iki sonuç kaldı: yeni bir ordu artık ertelenemezdi ve gayrimüslimlerle ne yapılacağı sorusu yüzyıl boyunca gündemden düşmeyecekti.",
+    "en": "The revolt had been prepared by the secret Filiki Eteria (Society of Friends), founded in Odessa in 1814. In March 1821 Alexander Ypsilantis, an officer in the Russian army, moved into Wallachia and Moldavia; at about the same time a rising began in the Morea. The northern movement was crushed quickly, but the war in the Morea lasted for years. The society saw its chance while the Ottomans were busy with Ali Pasha.\nThe ground had been prepared by Mahmud's war of centralization. Since 1820 the state had been fighting Ali Pasha, the powerful ayan of Ioannina; the conflict threw the region into turmoil and gave the rebels their chance. The Greeks were a large community living all over the empire and sharing the same towns with Muslims. Their breaking away meant something like a civil war, more than the loss of a distant province. The elite Greek families of the Fener district had served as interpreters and diplomats for over a century, and most stayed loyal; trust collapsed all the same. Patriarch Gregory V was hanged in Istanbul, and violence spread on both sides.\nIn the capital the great question was: why can we not beat rebels who are mostly peasants? Some statesmen looked for the answer in an idea going back to Ibn Khaldun: Muslims had grown used to comfort and luxury and lost their warlike qualities. The sultan issued orders telling Muslims to carry arms, to ride, to give up showy dress and to live simply. This shows how deep the crisis was. A military problem had thus turned into a question about society itself.\nThe call did not work. Mahmud turned to his rival Mehmed Ali, whose son İbrahim Pasha landed in the Morea in 1825 with a new-style army and largely put down the revolt. But sympathy for the Greeks (philhellenism) was strong in Europe. At Navarino in 1827 European fleets burned the Ottoman-Egyptian fleet, and in the end Greece became independent. Two results remained: a new army could no longer be put off, and the question of what to do about non-Muslims would stay on the agenda for the rest of the century."
+   },
+   "sources": [
+    "slides: 2nd week",
+    "slides: 3rd week",
+    "transcript 2024.10.17",
+    "general",
+    "lecture 2025-10-09",
+    "lecture 2025-11-11"
+   ]
+  }
+ },
+ "new_events": [
+  {
+   "id": "1653-decline-debate",
+   "year": 1653,
+   "end": 1774,
+   "date_label": {
+    "tr": "17.-18. yüzyıl",
+    "en": "17th-18th centuries"
+   },
+   "title": {
+    "tr": "Gerileme tartışması: devlet yaşlanıyor mu?",
+    "en": "The decline debate: is the state growing old?"
+   },
+   "week": 1,
+   "threads": [
+    "center",
+    "money",
+    "army"
+   ],
+   "importance": 2,
+   "summary": {
+    "tr": "17. yüzyılın ortasından itibaren Osmanlı yazarları, İbn Haldun'un devletlerin doğup büyüyüp yaşlandığı düşüncesini kendi devletlerine uyguladı. 18. yüzyılda seçkinler imparatorluğun gerileme çağında olduğuna inanıyordu ve reform raporları bu kaygıyla yazıldı.",
+    "en": "From the mid-17th century Ottoman writers applied to their own state Ibn Khaldun's idea that states are born, mature and grow old. In the 18th century the elite believed the empire was in its age of decline, and reform reports were written out of this worry."
+   },
+   "why": {
+    "tr": "Seferler artık kazanç getirmiyor, hazine sıkışıyor, taşrada düzen bozuluyordu; yazarların bu dertleri açıklayacak bir modele ihtiyacı vardı. İbn Haldun bunu sunuyordu. Kâtip Çelebi devletin duraklama yaşında olduğunu, gidişin tersine çevrilemese de iyi tedbirlerle yavaşlatılabileceğini yazdı. Naima tarihinin girişinde aynı şemayı kullandı. Benzer kaygılar o sırada İspanya ve Fransa gibi ülkelerde de dile getiriliyordu.",
+    "en": "Campaigns no longer paid, the treasury was squeezed and order was weakening in the provinces; writers needed a model to explain these troubles. Ibn Khaldun offered one. Kâtip Çelebi wrote that the state was at the age of standstill and that the course could not be reversed but could be slowed by good measures. Naima used the same scheme in the introduction to his history. Similar worries were voiced at the time in countries such as Spain and France."
+   },
+   "consequence": {
+    "tr": "Reform, devletin ömrünü uzatacak bir tedavi olarak düşünüldü ve 1774'ten sonra acil bir iş hâline geldi.",
+    "en": "Reform was thought of as a cure that would lengthen the state's life, and after 1774 it became urgent."
+   },
+   "detail": {
+    "tr": "On dördüncü yüzyılda Kuzey Afrikalı düşünür İbn Haldun, Mukaddime adlı eserinde tarihin bir düzeni olduğunu savunmuştu: devletler güçlü bir dayanışmayla kurulur, olgunlaşır, rahata alışır ve çözülür. Osmanlılar bu eseri özellikle 17. yüzyılda ilgiyle okumaya başladı. Model çekiciydi, çünkü dağınık dertleri tek bir hikâyede topluyor ve ne yapılması gerektiğini sormaya izin veriyordu.\nBu fikri Osmanlı tartışmasına yerleştirenlerin başında, tarihten coğrafyaya pek çok alanda yazan Kâtip Çelebi gelir. 1653 dolaylarında yazdığı kısa risalede devleti insan bedenine benzetti: büyüme, olgunluk ve gerileme yaşları vardır. Ona göre devlet duraklama yaşındaydı. Yaşlanma önlenemezdi, ama doğru bir tedaviyle ömür uzatılabilirdi. 18. yüzyılın başında tarihçi Naima da Osmanlı tarihini anlatırken bu aşamalar şemasını kullandı. Gerilemeyi anlatan kelime inhitat idi; bu kelime sonraki yüzyılda Müslüman dünyanın başka yerlerinde de anahtar kavram olacaktı. Bu benzetmede devlet adamı bir hekim gibidir: hastalığı tanımalı ve doğru ilacı zamanında vermelidir.\nBöylece 18. yüzyılda, özellikle ikinci yarıda, padişaha vergi, yönetim ve ordu üzerine ayrıntılı layihalar ve risaleler sunuldu. 1768-1774 savaşı bu kaygıyı krize çevirdi. III. Mustafa dünyanın yıkılmakta olduğundan yakınan bir şiir yazmıştı; bu karamsarlık saray çevresinde yaygındı. Öneriler çoğu zaman eski düzenin sağlam kurallarına dönmeyi istiyordu, giderek yeni yöntemlere de kapı açtı.\nBugünün tarihçileri ise 'gerileme' kalıbına mesafeli yaklaşır. Vergi, asker harcaması, merkezin zayıflığı ve isyanlar o yüzyılda Avusturya, Rusya, Fransa ve İngiltere'nin de sorunlarıydı; üstelik imparatorluk bu dönemde uyum sağlamaya devam etti. Burada iki şeyi ayırmak gerekir. Biri, tarihçinin bugün yaptığı değerlendirmedir. Öteki, dönemin insanlarının inandığı şeydir. Gerileme doğru bir teşhis olsun olmasın, ona inanılması gerçek sonuçlar doğurdu. Bu yüzden 'Osmanlı geriledi mi?' sorusu ile 'Osmanlılar neden gerilediklerini düşündü?' sorusu ayrı ayrı sorulmalıdır.",
+    "en": "In the 14th century the North African thinker Ibn Khaldun argued in his Muqaddima that history has a pattern: states are founded on strong solidarity, mature, grow used to comfort and dissolve. Ottomans began to read the work with keen interest especially in the 17th century. The model was attractive because it gathered scattered troubles into one story and allowed people to ask what should be done.\nOne of the main people who brought the idea into Ottoman debate was Kâtip Çelebi, who wrote on many subjects from history to geography. In a short treatise of about 1653 he compared the state to a human body with ages of growth, maturity and decline. In his view the state was at the age of standstill. Ageing could not be prevented, but the right treatment could lengthen life. In the early 18th century the historian Naima also used this scheme of stages in telling Ottoman history. The word for decline was inhitat; in the next century it would become a key idea elsewhere in the Muslim world too. In this image the statesman is like a physician: he must recognise the illness and give the right medicine in time.\nSo in the 18th century, above all in its second half, detailed reports and treatises on taxes, government and the army were presented to the sultan. The war of 1768-1774 turned the worry into a crisis. Mustafa III wrote a poem lamenting that the world was falling apart; such gloom was common around the palace. The proposals often asked for a return to the sound rules of the old order, and by degrees they also opened the door to new methods.\nHistorians today keep their distance from the 'decline' formula. Taxes, military spending, weak central control and revolts were also problems of Austria, Russia, France and Britain in that century, and the empire went on adapting. We must keep two things apart. One is the historian's judgement today. The other is what people at the time believed. Whether or not decline was the right diagnosis, the belief in it had real effects. So 'did the Ottomans decline?' and 'why did the Ottomans think they were declining?' should be asked separately."
+   },
+   "caused_by": [
+    "concept-war-economy"
+   ],
+   "led_to": [
+    "1789-selim-iii",
+    "concept-tecdid-reform-language"
+   ],
+   "link_notes": {
+    "concept-war-economy": {
+     "tr": "Para ve ordu sorunları gerileme teşhisini besledi.",
+     "en": "Money and army troubles fed the diagnosis of decline."
+    },
+    "1789-selim-iii": {
+     "tr": "Selim'in istediği layihalar bu uzun tartışmanın devamıydı.",
+     "en": "The reports Selim asked for continued this long debate."
+    },
+    "concept-tecdid-reform-language": {
+     "tr": "Gerilemeye karşı çare, yenileme (tecdid) olarak adlandırıldı.",
+     "en": "The cure for decline was named renewal (tecdid)."
+    }
+   },
+   "terms": [
+    {
+     "term": "inhitat",
+     "en": "decline; the old age of a state",
+     "tr": "gerileme; devletin yaşlılık çağı"
+    },
+    {
+     "term": "risale",
+     "en": "short treatise",
+     "tr": "kısa inceleme kitabı"
+    }
+   ],
+   "people": [
+    "Ibn Khaldun",
+    "Kâtip Çelebi",
+    "Naima",
+    "Mustafa III"
+   ],
+   "exam_angle": {
+    "tr": "Tarihçiler 'gerileme' kalıbını bugün neden sorguluyor ve dönemin Osmanlıları buna neden inanıyordu?",
+    "en": "Why do historians question the 'decline' formula today, and why did Ottomans of the time believe in it?"
+   },
+   "image_query": "Katip Celebi portrait manuscript",
+   "sources": [
+    "lecture 2025-10-02",
+    "lecture 2025-11-11",
+    "general"
+   ],
+   "place": {
+    "name": {
+     "tr": "İstanbul",
+     "en": "Istanbul"
+    },
+    "lat": 41.01,
+    "lon": 28.98
+   }
+  },
+  {
+   "id": "1750-revival-movements",
+   "year": 1750,
+   "end": 1830,
+   "date_label": {
+    "tr": "18. yüzyıl ortasından 19. yüzyıla",
+    "en": "Mid-18th to 19th century"
+   },
+   "title": {
+    "tr": "Dinî canlanış hareketleri: Vehhabiler ve Nakşibendî ağları",
+    "en": "Religious revival: the Wahhabis and Naqshbandi networks"
+   },
+   "week": 1,
+   "threads": [
+    "faith",
+    "society",
+    "center"
+   ],
+   "importance": 2,
+   "summary": {
+    "tr": "18. yüzyılda Müslüman dünyanın birçok yerinde toplumu yozlaşmadan kurtarmayı amaçlayan hareketler doğdu. Arabistan'daki Vehhabiler Osmanlı'ya meydan okudu; Nakşibendî-Müceddidî ve Halidî şeyhleri ise medrese ve tekkelerle geniş ağlar kurdu.",
+    "en": "In the 18th century movements that aimed to rescue society from decay arose in many parts of the Muslim world. The Wahhabis in Arabia challenged the Ottomans; Naqshbandi-Mujaddidi and Khalidi sheikhs built wide networks of colleges and lodges."
+   },
+   "why": {
+    "tr": "Gerileme duygusu yalnız İstanbul bürokratlarına özgü değildi. Taşrada devletin eğitim ve toplum üzerinde doğrudan denetimi yoktu; bu boşluğu büyük ölçüde medreseler, vakıflar ve tarikatlar dolduruyordu. Rus yayılması da Kafkasya ve Orta Asya Müslümanlarını yardıma muhtaç bırakıyor, İstanbul ise çoğu zaman asker gönderemiyordu. Bu koşullarda dinî önderler eğitim, ekonomi ve direnişi kendileri örgütledi.",
+    "en": "The sense of decay was not limited to bureaucrats in Istanbul. In the provinces the state had no direct control over education and society; medreses, foundations and Sufi orders largely filled the space. Russian expansion also left Muslims of the Caucasus and Central Asia in need of help, while Istanbul usually could not send soldiers. In these conditions religious leaders organised education, economic life and resistance themselves."
+   },
+   "consequence": {
+    "tr": "Reform baskısı yalnız yukarıdan değil aşağıdan da geldi; din, hem meşruiyetin hem muhalefetin dili oldu.",
+    "en": "Pressure for reform came from below as well as from above; religion became the language of both legitimacy and opposition."
+   },
+   "detail": {
+    "tr": "Osmanlı tarihini yalnız saraydan okursak büyük bir hareketliliği kaçırırız. 18. yüzyılda Hindistan'dan Kuzey Afrika'ya uzanan alanda dinî canlanış hareketleri yayıldı. Ortak dertleri, toplumsal ve ahlakî çözülme dedikleri şeye karşı insanları eğitim, örnek davranış ve örgütlenmeyle yeniden ayağa kaldırmaktı. Bunlar tek bir merkezden yönetilen bir hareket değildi; her bölgenin önderi, sorunu ve yöntemi farklıydı.\nBunların en çatışmacı olanı, Arabistan'ın Necid bölgesinde Muhammed bin Abdülvehhab'ın başlattığı harekettir. Peygamber dönemine dönüşü savunuyor, türbe ziyareti gibi uygulamaları bidat sayıp reddediyordu. Suudi ailesiyle ittifak kuran hareket 19. yüzyılın başında Mekke ve Medine'yi ele geçirdi. Bu, hac yollarının koruyucusu olduğunu söyleyen padişah için ağır bir meydan okumaydı; isyanı Mehmed Ali'nin kuvvetleri bastırdı.\nBir başka büyük damar tasavvuftan geliyordu. 17. yüzyılda Hindistan'da Ahmed Sirhindî'nin (İmam Rabbanî) yenilediği Nakşibendî-Müceddidî yolu Buhara, Kâbil, Dağıstan, Irak ve Suriye'ye yayıldı. 19. yüzyılın başında Mevlana Halid-i Bağdadî bunun Halidiyye kolunu kurdu; kol Anadolu'ya kadar uzandı. Bu şeyhler gittikleri yerde medrese ve tekke açtı, taşrada devletin yapmadığı eğitim işini üstlendi. Ağları birbirine bağlayan şey, yollarda dolaşan öğrenciler, şeyhler ve kitaplardı; İstanbul'un sorunlarla boğuştuğu yıllarda Hindistan'dan Anadolu'ya fikirler akıyordu.\nBazı yerlerde bu ağlar silahlı direnişe de öncülük etti. Kafkasya'da Nakşibendî geleneğinden gelen İmam Şamil, Ruslara karşı yaklaşık yirmi beş yıl mücadele etti. Osmanlı'nın yardım gücü sınırlıyken bu örgütlenme Müslüman toplulukları harekete geçirdi. Sufi ve ihyacı hareketler devlet üzerinde de baskı kurdu: yenilenme isteği yalnız seçkinlerin raporlarında değil, toplumun içinde de vardı. Sonraki yüzyılda devlet eğitimi ve vakıfları kendi denetimine alırken işte bu ağlarla karşı karşıya gelecekti.",
+    "en": "If we read Ottoman history only from the palace we miss a great deal of movement. In the 18th century religious revival movements spread across a zone from India to North Africa. Their shared concern was to lift people again, through education, good conduct and organisation, against what they saw as social and moral decay. They were not one movement run from one centre; each region had its own leaders, troubles and methods.\nThe most confrontational was the movement begun by Muhammad ibn Abd al-Wahhab in the Najd region of Arabia. It called for a return to the time of the Prophet and rejected practices such as visiting tombs as bidat (wrongful innovation). Allied with the Saud family, it seized Mecca and Medina in the early 19th century. This was a serious challenge to a sultan who called himself protector of the pilgrimage; Mehmed Ali's forces put it down.\nAnother great current came from Sufism. The Naqshbandi-Mujaddidi path, renewed in 17th-century India by Ahmad Sirhindi (Imam Rabbani), spread to Bukhara, Kabul, Daghestan, Iraq and Syria. In the early 19th century Mawlana Khalid al-Baghdadi founded its Khalidi branch, which reached into Anatolia. These sheikhs opened colleges and lodges wherever they went and took on the work of education that the state did not do in the provinces. What tied the networks together were travelling students, sheikhs and books; while Istanbul wrestled with its problems, ideas flowed from India to Anatolia.\nIn some places the networks also led armed resistance. In the Caucasus, Imam Shamil, who came from the Naqshbandi tradition, fought the Russians for about twenty-five years. While the Ottomans' power to help was limited, this organisation moved Muslim communities to act. Sufi and revivalist movements also put pressure on the state: the wish for renewal was found not only in the reports of the elite but inside society. When the state took education and the foundations under its control in the next century, it would have to face exactly these networks."
+   },
+   "caused_by": [
+    "concept-ottoman-social-legal-order"
+   ],
+   "led_to": [
+    "concept-tecdid-reform-language",
+    "1811-mehmed-ali-egypt"
+   ],
+   "link_notes": {
+    "concept-ottoman-social-legal-order": {
+     "tr": "Devletin taşrada sınırlı olan varlığı bu ağlara alan açtı.",
+     "en": "The state's limited presence in the provinces gave these networks room."
+    },
+    "concept-tecdid-reform-language": {
+     "tr": "Yenileme fikri devlet reformunun da dili oldu.",
+     "en": "The idea of renewal also became the language of state reform."
+    },
+    "1811-mehmed-ali-egypt": {
+     "tr": "Vehhabilere karşı sefer Mehmed Ali'ye verildi ve onun gücünü gösterdi.",
+     "en": "The campaign against the Wahhabis was given to Mehmed Ali and displayed his strength."
+    }
+   },
+   "terms": [
+    {
+     "term": "bidat",
+     "en": "a wrongful innovation in religion",
+     "tr": "dine sonradan sokulan, sapma sayılan yenilik"
+    },
+    {
+     "term": "tekke",
+     "en": "Sufi lodge",
+     "tr": "tarikat merkezi (dergâh)"
+    }
+   ],
+   "people": [
+    "Muhammad ibn Abd al-Wahhab",
+    "Ahmad Sirhindi",
+    "Mawlana Khalid al-Baghdadi",
+    "Imam Shamil"
+   ],
+   "exam_angle": {
+    "tr": "18. yüzyıl dinî canlanış hareketleri, reformun yalnız devletten gelmediğini nasıl gösterir?",
+    "en": "How do the revival movements of the 18th century show that reform did not come only from the state?"
+   },
+   "image_query": "Imam Shamil portrait",
+   "sources": [
+    "lecture 2025-10-02",
+    "general"
+   ],
+   "place": {
+    "name": {
+     "tr": "Bağdat",
+     "en": "Baghdad"
+    },
+    "lat": 33.31,
+    "lon": 44.37
+   }
+  },
+  {
+   "id": "1812-ayan-campaign",
+   "year": 1812,
+   "end": 1822,
+   "date_label": {
+    "tr": "1810'lardan 1822'ye",
+    "en": "1810s to 1822"
+   },
+   "title": {
+    "tr": "II. Mahmud ayanın gücünü kırıyor",
+    "en": "Mahmud II breaks the power of the ayan"
+   },
+   "week": 2,
+   "threads": [
+    "center",
+    "army",
+    "money"
+   ],
+   "importance": 3,
+   "summary": {
+    "tr": "II. Mahmud, Sened-i İttifak'ı rafa kaldırdıktan sonra Anadolu ve Balkanlar'daki büyük ayanı yaklaşık on yıl süren bir çabayla teker teker ortadan kaldırdı. Kimini orduyla bastırdı, kiminin ölümünü bekleyip yerine kendi adamını atadı, kimi de boyun eğdi.",
+    "en": "After shelving the Deed of Agreement, Mahmud II removed the great ayan of Anatolia and the Balkans one by one over about ten years. Some he crushed with troops, in other cases he waited for their death and appointed his own man, and some gave in."
+   },
+   "why": {
+    "tr": "Padişah iktidarı paylaşmak istemiyordu ve 1808 ona ayanın tahtı bile belirleyebildiğini göstermişti. 1812'de Rus savaşı bitince eli serbestleşti. Ayan tek bir cephe değildi; her aileyle ayrı hesaplaşılabiliyor, biri diğerine karşı kullanılabiliyordu. Vergi gelirini ve asker toplama gücünü geri almadan yeni bir ordu kurmak da mümkün görünmüyordu.",
+    "en": "The sultan did not want to share power, and 1808 had shown him that the ayan could even decide who held the throne. When the Russian war ended in 1812, his hands were freer. The ayan were not a single front; each family could be dealt with separately and one used against another. Nor did it seem possible to build a new army without taking back tax income and the power to raise soldiers."
+   },
+   "consequence": {
+    "tr": "Merkez güçlendi ve 'imparatorluğun ortakları'ndan biri büyük ölçüde sahneden çekildi; ama Yanya'da açılan savaş Rum isyanına zemin hazırladı.",
+    "en": "The centre grew stronger and one of the 'partners of the empire' largely left the stage; but the war at Ioannina helped open the way to the Greek revolt."
+   },
+   "detail": {
+    "tr": "1808'de II. Mahmud ayanla anlaşma imzalamak zorunda kalmıştı. Sonraki yıllarda bunun tam tersini yaptı. Kabaca 1810'lardan 1820'lerin başına uzanan sessiz ama kararlı bir kampanyayla Anadolu ve Balkanlar'daki özerk güçleri birer birer etkisizleştirdi.\nYöntem duruma göre değişiyordu. Bazı ayanın üzerine doğrudan asker gönderildi. Bazılarında devlet bekledi: aile reisi ölünce görevleri ve gelirleri oğluna bırakmadı, mallarının önemli kısmına el koydu, yerine İstanbul'dan görevli atadı. Anadolu'nun büyük hanedanlarından Çapanoğulları ve Karaosmanoğulları bu yolla güç kaybetti. Bir bölüm ayan da sonucu görüp boyun eğdi. Devlet rakip aileleri birbirine karşı kullandı. Bir kişinin malına devletin el koymasına müsadere denirdi; bu araç hem hazineyi dolduruyor hem rakip aileyi güçsüz bırakıyordu.\nBu kampanyanın en çetin halkası Yanyalı (Tepedelenli) Ali Paşa idi. Arnavut kökenli bu güç sahibi, bugünkü Yunanistan'ın ve Arnavutluk'un büyük bölümünü neredeyse bağımsız bir hükümdar gibi yönetiyordu. 1820'de merkez ona savaş açtı; Ali Paşa 1822'ye kadar direndi ve sonunda öldürüldü. Bu sırada Osmanlı kuvvetleri Epir'e bağlanmış, bölgedeki düzen dağılmıştı. 1821'de başlayan Rum isyanı tam bu boşlukta büyüdü. Bir zamanlar devletin ortağı olan adam artık isyancı ilan ediliyordu.\nBunlar olurken İstanbul başka bir felaketle de sarsılıyordu: 1812'de başlayan veba salgını nüfusu kırıyordu. Mahmud yine de merkezileşmeyi sürdürdü. Mısır'da Mehmed Ali benzer işi kanlı biçimde ve daha hızlı yapmıştı. İkisinin mantığı aynıydı: vergi, asker ve sadakat aracılardan alınıp tek merkeze bağlanmalıydı. Ayan büyük ölçüde susturulduktan sonra sırada başkentteki en güçlü ortak, Yeniçeri Ocağı vardı. Bunun bedeli de vardı: yerel aileler gidince taşrada düzeni kimin ve neyle sağlayacağı sorusu merkezin omzuna bindi.",
+    "en": "In 1808 Mahmud II had been forced to sign an agreement with the ayan. In the following years he did the exact opposite. In a quiet but determined campaign stretching roughly from the 1810s to the early 1820s, he neutralised the autonomous powers of Anatolia and the Balkans one after another.\nThe method depended on the case. Against some ayan troops were sent directly. With others the state waited: when the head of a family died, it did not pass his posts and revenues to the son, seized much of his property and sent an official from Istanbul. Great Anatolian houses such as the Çapanoğulları and the Karaosmanoğulları lost power in this way. Some ayan saw what was coming and submitted. The state also used rival families against each other. Seizure of a person's property by the state was called müsadere; the tool filled the treasury and weakened a rival family at once.\nThe hardest link in this campaign was Ali Pasha of Ioannina (Tepedelenli). This Albanian strongman ruled much of what is now Greece and Albania almost like an independent prince. In 1820 the centre went to war against him; he held out until 1822 and was finally killed. Meanwhile Ottoman forces were tied down in Epirus and order in the region had broken up. The Greek revolt that began in 1821 grew in exactly this gap. A man once a partner of the state was now declared a rebel.\nAt the same time Istanbul was shaken by another disaster: a plague that began in 1812 was destroying its population. Mahmud still pressed on with centralization. In Egypt Mehmed Ali had done similar work more bloodily and faster. The logic of both was the same: taxes, soldiers and loyalty had to be taken from middlemen and tied to one centre. With the ayan largely silenced, the next in line was the strongest partner in the capital, the Janissary corps. There was a price too: with the local families gone, the question of who would keep order in the provinces, and by what means, fell on the centre."
+   },
+   "caused_by": [
+    "1808-sened-i-ittifak",
+    "concept-ayan-decentralization"
+   ],
+   "led_to": [
+    "1821-greek-revolt",
+    "1826-auspicious-incident"
+   ],
+   "link_notes": {
+    "1808-sened-i-ittifak": {
+     "tr": "Mahmud, zorla kabul ettiği ortaklığı tersine çevirdi.",
+     "en": "Mahmud reversed the partnership he had been forced to accept."
+    },
+    "concept-ayan-decentralization": {
+     "tr": "Hedef, taşrada vergi ve asker gücünü elinde tutan ailelerdi.",
+     "en": "The target was the families who held tax and military power in the provinces."
+    },
+    "1821-greek-revolt": {
+     "tr": "Ali Paşa'yla savaş isyana fırsat yarattı.",
+     "en": "The war with Ali Pasha created the rebels' opening."
+    },
+    "1826-auspicious-incident": {
+     "tr": "Taşra ortakları zayıflayınca sıra Ocağa geldi.",
+     "en": "Once the provincial partners were weakened, the corps was next."
+    }
+   },
+   "terms": [
+    {
+     "term": "müsadere",
+     "en": "seizure of a person's property by the state",
+     "tr": "bir kişinin malına devletin el koyması"
+    }
+   ],
+   "people": [
+    "Mahmud II",
+    "Ali Pasha of Ioannina"
+   ],
+   "exam_angle": {
+    "tr": "II. Mahmud Sened-i İttifak'tan ayanın tasfiyesine nasıl geçti ve bunun Rum isyanıyla ilişkisi nedir?",
+    "en": "How did Mahmud II move from the Deed of Agreement to removing the ayan, and how is this linked to the Greek revolt?"
+   },
+   "image_query": "Ali Pasha of Ioannina painting",
+   "sources": [
+    "lecture 2025-10-09",
+    "lecture 2025-11-11",
+    "slides: 2nd week",
+    "general"
+   ],
+   "place": {
+    "name": {
+     "tr": "Yanya",
+     "en": "Ioannina"
+    },
+    "lat": 39.66,
+    "lon": 20.85
+   }
+  }
+ ],
+ "topics": {
+  "1": {
+   "intro": {
+    "tr": "Hikâyenin başladığı yer. Devlet küçük, ortakları güçlü; para tarım vergisinden geliyor ve seferler artık kazandırmıyor. Seçkinler zaten 'geriliyoruz' diyordu; 1768-1774 Rus savaşı bu kaygıyı krize çevirdi. Sonraki her reform aynı soruya cevap arar: bu imparatorluk nasıl ayakta kalır?",
+    "en": "Where the story starts. A small state with strong partners; money comes from taxing farmers and campaigns no longer pay. The elite were already saying 'we are declining', and the Russian war of 1768-1774 turned that worry into a crisis. Every later reform answers the same question: how can this empire survive?"
+   },
+   "context": {
+    "tr": "1760'ların sonunda Osmanlı, uzun bir barıştan sonra hâlâ çok büyük bir imparatorluktu. Tahtta III. Mustafa vardı. Devlet, vergi alan ve karşılığında adalet ile güvenlik sunan küçük bir merkezden ibaretti; taşrayı ayan, mültezimler, ulema, vakıflar ve tarikat ağlarıyla birlikte yönetiyordu. Ordu kâğıt üstünde büyüktü, ama tımar düzeni çözülmüş, Yeniçeri Ocağı savaşa hazır olmaktan çıkmıştı. Halkın çoğu köylüydü. Başkentte seçkinler İbn Haldun'un diliyle devletin yaşlandığını konuşuyordu. Arabistan'dan Kafkasya'ya dinî canlanış hareketleri yayılıyordu. Dışarıda ise Rusya Karadeniz kıyılarına ve Balkanlar'daki Ortodoks nüfusa gözünü dikmişti.",
+    "en": "In the late 1760s, after a long peace, the Ottoman Empire was still very large. Mustafa III was on the throne. The state was a small centre that took taxes and offered justice and security in return; it ran the provinces together with the ayan, tax farmers, ulema, foundations and Sufi networks. The army looked big on paper, but the timar system had dissolved and the Janissary corps was no longer ready for war. Most people were peasants. In the capital the elite spoke, in Ibn Khaldun's language, of an ageing state. From Arabia to the Caucasus, religious revival movements were spreading. Abroad, Russia had its eye on the Black Sea coast and the Orthodox people of the Balkans."
+   },
+   "story": {
+    "tr": "19. yüzyılın Osmanlı'sı, 18. yüzyılınkine o kadar az benzer ki önce eskisini tanımak gerekir. Eski devlet küçüktü. Halkının çoğu çiftçiydi; devlet onlardan vergi alır, karşılığında adalet ve güvenlik sunardı. Herkesi askere çağırmaz, herkese okul açmaz, salgınla uğraşmayı kendi işi saymazdı. Geniş topraklar ortaklarla yönetilirdi: vergi haklarını satın alanlar, taşranın güçlü aileleri (ayan), ulema, Yeniçeriler, vakıflar ve tarikatlar.\nBu düzenin zayıf noktası paraydı. 1683'teki Viyana yenilgisi ve 1699 Karlofça Antlaşması'ndan sonra seferler kazandırmaz oldu, ateşli silahlı maaşlı ordu ise pahalandıkça pahalandı. Hazine nakit için vergi toplama hakkını iltizam ve malikâne olarak sattı. Para geldi, ama yerel güç de aracılara geçti.\nSeçkinler bunu görüyordu. Kâtip Çelebi ve Naima, İbn Haldun'a dayanarak devletin de insan gibi yaşlandığını yazdı. Bugün tarihçiler bu 'gerileme' kalıbına kuşkuyla bakar, çünkü benzer dertler Rusya'da, Avusturya'da, Fransa'da da vardı. Ama Osmanlılar buna inanıyordu ve reform raporlarını bu inançla yazıyordu. Canlanma isteği yalnız saraydan gelmiyordu: Vehhabilerden Nakşibendî ağlarına, taşrada da yenilenme hareketleri büyüyordu.\n1768'de Rusya ile savaş çıktı. Osmanlı ordusu daha kalabalıktı, ama hazırlıksız ve dağınıktı. Tuna'da yenildi; 1770'te Rus donanması Akdeniz'e dolaşıp Osmanlı filosunu Çeşme'de yaktı. Şoktan çıkan ilk ders, cesaretin yetmediği, bilgi gerektiğiydi. Baron de Tott gibi uzmanların yardımıyla top döküm işleri yenilendi, 1773'te bir deniz mühendishanesi açıldı.\n1774'te Küçük Kaynarca imzalandı. Müslüman nüfuslu Kırım 'bağımsız' oldu ve 1783'te Rusya'ya katıldı; tazminat hazineyi zorladı; Rusya Ortodoks tebaa adına başvuru hakkı kazandı ve bunu sonradan geniş yorumladı. Artık Osmanlı'nın geleceği Avrupa'nın da meselesiydi. İçeride ise soru şuydu: eski yöntemler sorunsa yerine ne konacak? Her cevap orduya, ordu paraya, para da halka ve ortaklara dayanıyordu. III. Selim bu düğümün ortasında tahta çıkacaktı.",
+    "en": "The Ottoman state of the 19th century looks so unlike that of the 18th that we must first meet the old one. The old state was small. Most of its people were farmers; it took taxes from them and offered justice and security in return. It did not call everyone to arms, did not open schools for all and did not see fighting epidemics as its job. The wide lands were run with partners: buyers of tax rights, powerful provincial families (ayan), the ulema, the Janissaries, pious foundations and Sufi orders.\nThe weak point of this order was money. After the defeat at Vienna in 1683 and the Treaty of Karlowitz in 1699 campaigns stopped paying, while a salaried army with firearms grew ever more costly. For cash the treasury sold the right to collect taxes as iltizam and malikâne. Money came in, but local power passed to middlemen.\nThe elite saw this. Drawing on Ibn Khaldun, Kâtip Çelebi and Naima wrote that a state grows old like a person. Historians today doubt the 'decline' formula, because Russia, Austria and France had similar troubles. But the Ottomans believed it and wrote their reform reports out of that belief. The wish for renewal did not come only from the palace: from the Wahhabis to the Naqshbandi networks, movements of revival were growing in the provinces.\nWar with Russia broke out in 1768. The Ottoman army was larger but unready and disorderly. It was beaten on the Danube, and in 1770 a Russian fleet sailed round into the Mediterranean and burned the Ottoman fleet at Çeşme. The first lesson from the shock was that courage was not enough; knowledge was needed. With the help of experts such as Baron de Tott the cannon works were renewed, and in 1773 a naval engineering school opened.\nIn 1774 the Treaty of Küçük Kaynarca was signed. Crimea, with its Muslim majority, was made 'independent' and joined to Russia in 1783; the indemnity strained the treasury; Russia gained a right to make representations for Orthodox subjects, which it later read broadly. The empire's future was now Europe's concern too. At home the question was: if the old methods are the problem, what replaces them? Every answer depended on the army, the army on money, and money on the people and the partners. Selim III would come to the throne in the middle of this knot."
+   }
+  },
+  "2": {
+   "intro": {
+    "tr": "III. Selim yeni bir ordu kurmaya çalışır ve tahtını kaybeder. Alemdar ile ayan merkezle Sened-i İttifak'ı imzalar. II. Mahmud bekler, sonra ayanın gücünü kırar; Mısır'da Mehmed Ali ve Mora'daki isyan onu sıkıştırır. Bu yılların dersi reformun sırasıdır: önce para ve sadık güç, sonra rakipleri kaldıracak iktidar.",
+    "en": "Selim III tries to build a new army and loses his throne. Alemdar and the ayan sign the Deed of Agreement with the centre. Mahmud II waits, then breaks the power of the ayan, while Mehmed Ali in Egypt and a revolt in the Morea press him. The lesson of these years is the order of reform: first money and a loyal force, then the power to remove rivals."
+   },
+   "context": {
+    "tr": "III. Selim 1789'da tahta çıktığında devlet Rusya ve Avusturya ile aynı anda savaşıyordu. Küçük Kaynarca'nın izleri tazeydi, hazine boştu. Taşrada ayan neredeyse bağımsız davranıyor, vergi ve asker onların elinden geçiyordu. İstanbul'da Yeniçeriler şehir ekonomisine ve esnafa karışmıştı; ulema yenilikleri dinî ölçülerle tartıyordu. Beş yüz bini çok aşan başkentin ekmeğini bulmak bile zaman zaman dert oluyordu. Avrupa'da aynı yıl başlayan Devrim monarşileri sarsıyordu. Gelenek değerli, yenilik kuşkuluydu; bu yüzden her reformun ne yaptığı kadar nasıl anlatıldığı da önemliydi.",
+    "en": "When Selim III came to the throne in 1789, the state was at war with Russia and Austria at once. The scars of Küçük Kaynarca were fresh and the treasury empty. In the provinces the ayan acted almost on their own, and taxes and troops passed through their hands. In Istanbul the Janissaries were woven into the city's economy and crafts, and the ulema weighed novelties by religious standards. Even finding bread for a capital of well over half a million was at times a problem. In Europe the Revolution, which began that year, was shaking the monarchies. Tradition was valued and novelty suspected, so for every reform, how it was explained mattered as much as what it did."
+   },
+   "story": {
+    "tr": "Selim tahta geçtiğinde kendini, herkesin beklediği müceddid, yani devleti yenileyecek kişi olarak görüyordu. Devlet adamlarından layiha istedi; kısa ve somut raporlar aynı yeri gösteriyordu: ordu, maliye, yönetim. 1792'de savaşlar bitince Nizam-ı Cedid, Yeni Düzen başladı. Yeniçerileri kaldıracak gücü yoktu, onların yanına Avrupa tarzı yeni bir birlik kurdu. Mühendislik okullarını genişletti, 1793'ten başlayarak Avrupa başkentlerinde daimî elçilikler açtı.\nSorun hemen para oldu. İrad-ı Cedid adlı yeni hazine kendi başına gelir yaratmıyordu; yük vergi olarak halka bindi. İkinci sorun meşruiyetti: Fransız tarzı üniforma ve talim 'gâvura benzemek' diye eleştirildi. Hükümet halkı ikna etmeye uğraştı ama başaramadı. 1798'de Napolyon Mısır'ı işgal edince hem güven sarsıldı hem Fransız örneği daha da tartışmalı oldu. Sırbistan'da ise yerel Yeniçerilerin zulmüne karşı başlayan ayaklanma özerklik savaşına dönüştü.\n1807'de Boğaz yamakları yeni üniformayı reddetti, Yeniçeriler, esnaf ve ulemanın bir bölümü onlara katıldı. Selim tahttan indirildi. Rusçuk ayanı Alemdar Mustafa Paşa onu kurtarmak için yürüdü; IV. Mustafa, hanedanda tek erkek kalmak için Selim'i ve Mahmud'u öldürtmek istedi. Selim öldü, Mahmud kurtuldu ve tahta çıktı. Alemdar ayanı çağırdı ve Sened-i İttifak imzalandı: ayan devlete destek verecek, devlet onların konumunu tanıyacaktı. Birkaç ay sonra Yeniçeriler ayaklandı, Alemdar öldü, Sened rafa kalktı.\nMahmud bu kez sabırlı davrandı. 1812'de Rus savaşı biterken büyük bir veba salgını İstanbul'u kasıp kavurmaya başladı. Bu yıllarda padişah ayanı teker teker etkisizleştirdi. Mısır'da Mehmed Ali ise aynı merkezileşmeyi daha sert ve daha hızlı yürütüp güçlü bir ordu kurdu. 1820'de Yanya'daki Ali Paşa'yla başlayan savaş bölgeyi karıştırdı ve 1821'de Rum isyanı patladı. Yeniçeriler bastıramayınca Mahmud rakibi Mehmed Ali'den yardım istemek zorunda kaldı. Artık tartışılan şey reformun gerekip gerekmediği değil, nasıl yapılacağıydı. Sıradaki hedef Yeniçeri Ocağı'ydı.",
+    "en": "When Selim took the throne he saw himself as the müceddid everyone was waiting for, the one who would renew the state. He asked statesmen for reform reports; short and concrete, they pointed the same way: army, finance, government. When the wars ended in 1792, the Nizam-ı Cedid, the New Order, began. He lacked the force to abolish the Janissaries, so he set up a new European-style unit beside them. He expanded the engineering schools and from 1793 opened permanent embassies in European capitals.\nThe trouble was at once money. The new treasury, İrad-ı Cedid, did not create income by itself; the burden fell on the people as taxes. The second trouble was legitimacy: French-style uniforms and drill were attacked as copying the infidels. The government tried to persuade people and failed. When Napoleon invaded Egypt in 1798, confidence was shaken and the French model became still more disputed. In Serbia a rising against the cruelty of local Janissaries turned into a war for self-rule.\nIn 1807 the yamaks of the Bosphorus refused the new uniform, and Janissaries, craftsmen and part of the ulema joined them. Selim was deposed. Alemdar Mustafa Pasha, the ayan of Rusçuk, marched to rescue him; Mustafa IV tried to have Selim and Mahmud killed so that he would be the only male of the dynasty. Selim died, Mahmud escaped and took the throne. Alemdar called the ayan, and the Deed of Agreement was signed: the ayan would support the state, and the state would recognise their position. A few months later the Janissaries rose, Alemdar died and the Deed was shelved.\nThis time Mahmud was patient. In 1812, as the Russian war ended, a great plague began to ravage Istanbul. In these years the sultan neutralised the ayan one by one. In Egypt Mehmed Ali carried out the same centralization more harshly and faster, and built a strong army. In 1820 war with Ali Pasha of Ioannina threw the region into turmoil, and in 1821 the Greek revolt broke out. When the Janissaries could not put it down, Mahmud had to ask his rival Mehmed Ali for help. The question was no longer whether reform was needed but how to carry it out. The next target was the Janissary corps."
+   }
+  }
+ },
+ "overview": {
+  "story": {
+   "tr": "1768'de Osmanlı Devleti hâlâ dünyanın en büyük imparatorluklarından biriydi. Toprakları Macaristan sınırından Basra Körfezi'ne, Kırım'dan Cezayir'e uzanıyordu. Ama bu devlet, bugün 'devlet' deyince aklımıza gelen şeye pek benzemiyordu. Onu anlamak için nasıl çalıştığına ve 17. ve 18. yüzyıllarda nasıl sessizce değiştiğine bakmak gerekir.\nTemel alışveriş basitti. Halkın büyük çoğunluğu çiftçiydi ve vergi öderdi; devlet de karşılığında adalet ve güvenlik sunardı. Padişahın hizmetinde olan ve vergi vermeyen yöneticilere askerî (kul), vergi ödeyen üreticilere reaya denirdi. Vezirler, askerler ve kadılar birinci gruptandı. Günlük işleri sadrazam yürütür, hukukun dinî tarafında ulema (din ve hukuk bilginleri) ve başlarında şeyhülislam söz sahibi olurdu. Hukuk, şeriat ile padişahın koyduğu kanuna dayanırdı. Rum Ortodokslar, Ermeniler ve Yahudiler gibi gayrimüslim cemaatler aile ve cemaat işlerini kendi din önderleriyle yürütür, cizye (baş vergisi) öderdi. Bu eşitlik değil, basamaklı bir hoşgörüydü.\nDevletin yapmadığı şeyler de önemlidir. Zorunlu askerlik, herkese açık devlet okulu, devlet eliyle halk sağlığı yoktu. Okulların, hastanelerin ve imaretlerin çoğunu vakıflar yürütürdü. Merkez bürokrasisi küçüktü.\nTaşrada eskiden ordu ve vergi düzeninin temeli tımardı: sipahi denen atlı asker bir toprağın gelirini toplar, karşılığında savaşa gelirdi. Ateşli silahlar yaygınlaşınca bu süvarinin değeri düştü ve devlet nakde muhtaç kaldı. Cevap iltizam oldu: vergi toplama hakkı açık artırmayla satıldı, 1695'ten sonra malikâne adıyla ömür boyu da verildi. Böylece varlıklı aileler, yani ayan, yerel güç hâline geldi. Başkentte Yeniçeriler de zamanla evlenen, esnaflık yapan ve ayrıcalıklarını koruyan bir zümreye dönüştü. İmparatorluk artık tek merkezden değil, çok düğümlü bir ağla yönetiliyordu: padişah en yüksek otoriteydi, ama ayan, ulema aileleri ve Yeniçeriler yönetimin ortaklarıydı.\nDışarıda denge değişmişti. 1683'te Viyana alınamadı, 1699'da Karlofça ile Macaristan'ın büyük bölümü Avusturya'ya bırakıldı. Rusya kuzeyden baskıyı artırdı. 1739 Belgrad Antlaşması'ndan sonraki uzun barış sakin bir dönem getirdi, ama orduyu yenileme işini de erteletti. Yazarlar yine de rahat değildi: İbn Haldun'un diliyle devletin yaşlandığını, gerileme çağına girdiğini tartışıyorlardı. Bu dertlerin çoğu o yıllarda Avrupa devletlerinde de vardı. Müslüman dünyanın birçok yerinde de dinî canlanış hareketleri yayılıyordu.\nDurgun bir dünya da değildi bu. İstanbul, pek çok dilin konuşulduğu, mal ve haber akan dev bir şehirdi. Sonraki yüzyılın değişimlerini yalnızca Avrupa'dan gelip dışarıdan dayatılmış saymak yanıltır; Osmanlılar aynı sorunları başkalarıyla aynı anda yaşıyor ve kendi cevaplarını arıyordu.\n1768'de başlayan Rus savaşı bu birikimin üzerine geldi. Osmanlı ordusu Tuna'da ve denizde yenildi; 1774'te Küçük Kaynarca imzalandı. Daha önce yenilgiler talihsizlikle açıklanabiliyordu; bu kez sorun yöntemlerdeydi. Askerî okullar, yeni birlikler, yeni vergiler ve taşrayı yeniden ele alma çabası bu fark edişle başlar. Aynı anda Avrupa devletleri Osmanlı'nın geleceğini kendi meselesi saymaya başladı: Şark Meselesi. Bu sitenin ele aldığı 1768-1923 dönemi, içerideki merkezileşme ihtiyacı ile dışarıdan gelen baskının birbirini nasıl biçimlendirdiğinin hikâyesidir.",
+   "en": "In 1768 the Ottoman Empire was still one of the largest states in the world. Its lands ran from the Hungarian frontier to the Persian Gulf and from Crimea to Algiers. But this state did not much resemble what we picture today when we say 'state'. To understand it we must see how it worked, and how it quietly changed in the 17th and 18th centuries.\nThe basic exchange was simple. The great majority were farmers who paid tax, and the state offered justice and security in return. Those in the sultan's service, who paid no regular taxes, were called askeri (or kul, the sultan's servants); the tax-paying producers were the reaya. Viziers, soldiers and judges belonged to the first group. The grand vizier handled daily government, while the religious side of law belonged to the ulema (scholars of religion and law), headed by the şeyhülislam. Law rested on the sharia and on the kanun made by the sultan. Non-Muslim communities such as the Greek Orthodox, Armenians and Jews ran family and community matters under their own religious leaders and paid the cizye (poll tax). This was not equality but a ranked tolerance.\nWhat the state did not do also matters. There was no compulsory military service, no state school open to all and no state-run public health. Most schools, hospitals and soup kitchens were run by pious foundations. The central bureaucracy was small.\nIn the provinces the old base of army and taxation was the timar: a cavalryman called a sipahi collected the revenue of a piece of land and in return went to war. As firearms spread, this cavalry lost value and the state needed cash. The answer was iltizam (tax farming): the right to collect a tax was auctioned, and after 1695 it could also be granted for life as malikâne. So wealthy families, the ayan, became local powers. In the capital the Janissaries, too, turned over time into a body that married, took up trades and guarded its privileges. The empire was now run less from one centre than through a network with many knots: the sultan was the highest authority, but the ayan, ulema families and Janissaries were partners in rule.\nThe balance abroad had shifted. Vienna was not taken in 1683, and at Karlowitz in 1699 most of Hungary went to Austria. Russia pressed harder from the north. The long peace after the Treaty of Belgrade in 1739 brought calm, but it also let army reform be put off. Writers were still uneasy: in Ibn Khaldun's language they debated whether the state had grown old and entered its age of decline. Many of these troubles were shared by European states. In many parts of the Muslim world religious revival movements were spreading.\nNor was this a motionless world. Istanbul was a huge city of many languages, full of moving goods and news. It misleads to see the changes of the next century as simply imported from Europe and imposed from outside; the Ottomans met the same problems at the same time as others and looked for answers of their own.\nThe Russian war that began in 1768 fell on top of all this. The Ottoman army was beaten on the Danube and at sea, and in 1774 the Treaty of Küçük Kaynarca was signed. Earlier defeats could be explained as bad luck; this time the problem lay in the methods. Military schools, new troops, new taxes and the effort to take back the provinces begin with this realization. At the same moment European governments began to treat the empire's future as their own business: the Eastern Question. The period from 1768 to 1923 that this site follows is the story of how the internal need for centralization and pressure from outside shaped each other."
+  }
+ },
+ "tours": {
+  "1": [
+   {
+    "event": "concept-ottoman-social-legal-order",
+    "tr": "Üç kıtaya yayılan bir imparatorluk nasıl olur da tek bir savaşla sarsılır? Önce yapısına bakalım: çiftçi vergi verir, küçük bir devlet de adalet ve güvenlik sağlar. Geri kalan işleri vakıflar, ayan ve ulemayla paylaşır.",
+    "en": "How can an empire spread over three continents be shaken by a single war? First look at how it was built: farmers pay tax, and a small state gives justice and security. It shares the rest of the work with foundations, ayan and ulema."
+   },
+   {
+    "event": "concept-war-economy",
+    "tr": "Bu düzen para istiyordu. Fetih kazandırmaz olunca ve ateşli silahlı maaşlı asker pahalanınca hazine sıkıştı. Çare, vergi toplama hakkını peşin parayla satmaktı. Bugünü kurtaran bu çare, geliri ve gücü aracılara aktardı.",
+    "en": "This order needed money. When conquest stopped paying and salaried soldiers with firearms grew costly, the treasury was squeezed. The remedy was to sell the right to collect taxes for cash up front. It saved the day but moved income and power to middlemen."
+   },
+   {
+    "event": "1653-decline-debate",
+    "tr": "Aracılar güçlenip hazine boşalınca yazarlar sordu: devlet yaşlanıyor mu? İbn Haldun'dan yola çıkarak 'gerileme' dediler. Benzer dertler Avrupa'da da vardı, ama bu inanç reform isteğini besledi.",
+    "en": "As middlemen grew stronger and the treasury emptier, writers asked: is the state growing old? Following Ibn Khaldun they called it decline. Europe had similar troubles, but this belief fed the wish for reform."
+   },
+   {
+    "event": "1750-revival-movements",
+    "tr": "Çözülme kaygısı yalnız sarayda değildi. Devletin uzanamadığı taşrada Vehhabiler meydan okuyor, Nakşibendî ağları medrese ve tekke kuruyordu. Yani yenilenme baskısı aşağıdan da geliyordu; üstelik Rusya güneye ilerliyordu.",
+    "en": "Worry about decay was not only in the palace. In provinces the state barely reached, the Wahhabis rebelled and Naqshbandi networks built colleges and lodges. Pressure for renewal came from below too, while Russia was pushing south."
+   },
+   {
+    "event": "1770-cesme",
+    "tr": "1768'de Rusya ile savaş bu yorgun yapıyı sınadı. Kalabalık ama hazırlıksız ordu karada geriledi; 1770'te donanma Çeşme'de yandı. Düşman imparatorluğun kendi sularındaysa, sorun artık cesaretle açıklanamazdı.",
+    "en": "In 1768 war with Russia tested this tired structure. A large but unready army fell back on land, and in 1770 the fleet burned at Çeşme. With the enemy in the empire's own waters, the problem could no longer be explained by courage."
+   },
+   {
+    "event": "1773-military-schools",
+    "tr": "Cevap bilgi arayışı oldu. Top ve gemi matematik istiyordu, bu yüzden 1773'te bir deniz mühendishanesi açıldı. Modern eğitim bir toplum projesi olarak değil, acil bir ordu ihtiyacı olarak doğdu. Ama savaşı kurtarmaya yetmedi.",
+    "en": "The answer was a search for knowledge. Guns and ships needed mathematics, so a naval engineering school opened in 1773. Modern education was born as an urgent army need, not as a plan for society. But it came too late to save the war."
+   },
+   {
+    "event": "1774-kucuk-kaynarca",
+    "tr": "1774'te barış kaçınılmazdı. Kırım koptu, tazminat hazineyi ezdi, Rusya Ortodoks tebaa için söz söyleme kapısı buldu. Artık herkes reform konuşuyordu. Soru, bunu kimin, hangi parayla ve hangi orduyla yapacağıydı.",
+    "en": "In 1774 peace could not be avoided. Crimea broke away, the indemnity crushed the treasury, and Russia found a door to speak for Orthodox subjects. Now everyone talked of reform. The question was who would do it, with what money and which army."
+   }
+  ],
+  "2": [
+   {
+    "event": "1789-selim-iii",
+    "tr": "Reform gerektiğini herkes söylüyorsa neden yapmak bu kadar zordu? 1789'da III. Selim savaşın ortasında tahta çıktı, kendini yenileyici olarak gördü ve devlet adamlarından rapor istedi. Raporlar orduyu işaret ediyordu.",
+    "en": "If everyone agreed reform was needed, why was it so hard? In 1789 Selim III came to the throne in the middle of a war, saw himself as the renewer and asked statesmen for reports. The reports pointed to the army."
+   },
+   {
+    "event": "1793-nizam-i-cedid",
+    "tr": "Selim Yeniçerileri kaldıramadığı için yanlarına yeni bir ordu kurdu. Ordu para, para da vergi demekti. Avrupa tarzı üniforma ise 'gâvura benzeme' suçlamasını getirdi. Hükümet halkı ikna edemedi.",
+    "en": "Unable to abolish the Janissaries, Selim built a new army beside them. An army meant money, and money meant taxes. The European-style uniform brought the charge of copying the infidel. The government could not win people over."
+   },
+   {
+    "event": "1798-napoleon-egypt",
+    "tr": "Tam bu sırada dost sayılan Fransa Mısır'ı işgal etti. Osmanlı eyaletini ancak İngiltere ve Rusya'nın yardımıyla geri alabildi. Güven sarsıldı, Fransız örneğine kuşku arttı; Mısır'da ise Mehmed Ali'ye yol açıldı.",
+    "en": "Just then France, counted a friend, invaded Egypt. The Ottomans recovered their province only with British and Russian help. Confidence fell, doubts about the French model grew, and in Egypt the way opened for Mehmed Ali."
+   },
+   {
+    "event": "1807-kabakci-revolt",
+    "tr": "Biriken vergi öfkesi ve meşruiyet kuşkusu 1807'de patladı. Yamaklar yeni üniformayı reddetti, Yeniçeriler katıldı, başkent seyretti. Selim tahttan indirildi. Reformcuların tek umudu taşradaki güçlü bir ayandı.",
+    "en": "Anger over taxes and doubts about legitimacy burst out in 1807. The yamaks refused the new uniform, the Janissaries joined, and the capital stood by. Selim was deposed. The reformers' only hope was a powerful ayan in the provinces."
+   },
+   {
+    "event": "1808-mahmud-ii-accession",
+    "tr": "Alemdar Mustafa Paşa ordusuyla İstanbul'a yürüdü. IV. Mustafa rakipsiz kalmak için Selim'i ve Mahmud'u öldürtmek istedi; Mahmud kurtuldu. Tahta bir ayanın desteğiyle çıktığı için ayanla pazarlık kaçınılmazdı.",
+    "en": "Alemdar Mustafa Pasha marched on Istanbul. To be left without rivals, Mustafa IV ordered Selim and Mahmud killed; Mahmud escaped. Since he reached the throne with an ayan's support, bargaining with the ayan could not be avoided."
+   },
+   {
+    "event": "1808-sened-i-ittifak",
+    "tr": "Sened-i İttifak'la ayan devlete destek sözü verdi, devlet de konumlarını tanıdı. Ama padişah gücünü paylaşmak istemiyordu. Alemdar birkaç ay içinde Yeniçeri isyanında ölünce anlaşma sahipsiz kaldı ve Mahmud beklemeye geçti.",
+    "en": "In the Deed of Agreement the ayan promised support and the state recognised their position. But the sultan did not want to share power. When Alemdar died in a Janissary revolt within months, the deal lost its sponsor and Mahmud began to wait."
+   },
+   {
+    "event": "1812-ayan-campaign",
+    "tr": "Rus savaşı 1812'de bitince Mahmud harekete geçti. Ayanı orduyla, mirasa el koyarak ya da birbirine düşürerek teker teker susturdu. En çetini Yanya'daki Ali Paşa'ydı; ona açılan savaş bölgeyi altüst etti.",
+    "en": "When the Russian war ended in 1812, Mahmud moved. He silenced the ayan one by one with troops, by seizing inheritances or by setting them against each other. The hardest was Ali Pasha of Ioannina, and the war on him shook the region."
+   },
+   {
+    "event": "1821-greek-revolt",
+    "tr": "Bu karışıklıkta 1821'de Rum isyanı patladı. Yeniçeriler bastıramadı; Mahmud, Mısır'da güçlü bir ordu kurmuş olan rakibi Mehmed Ali'den yardım istemek zorunda kaldı. Aradaki fark gözler önündeydi.",
+    "en": "In this turmoil the Greek revolt broke out in 1821. The Janissaries could not crush it, and Mahmud had to ask help from his rival Mehmed Ali, who had built a strong army in Egypt. The difference between them was plain to see."
+   },
+   {
+    "event": "1811-mehmed-ali-egypt",
+    "tr": "Mehmed Ali rakiplerini önceden yok etmiş, sonra vergiyi, pamuğu ve köylü askeri tek elde toplamıştı. Mahmud için ders açıktı: yeni ordu istiyorsa eskisini kaldırmalıydı. Bir sonraki durak 1826 ve Yeniçeri Ocağı.",
+    "en": "Mehmed Ali had first destroyed his rivals, then gathered taxes, cotton and peasant soldiers into one hand. For Mahmud the lesson was clear: to have a new army he had to remove the old one. The next stop is 1826 and the Janissary corps."
+   }
+  ]
+ },
+ "decisions": [
+  {
+   "id": "selim-1793",
+   "event": "1793-nizam-i-cedid",
+   "year": 1792,
+   "who": {
+    "tr": "III. Selim",
+    "en": "Selim III"
+   },
+   "title": {
+    "tr": "Yeni ordu nasıl kurulacak?",
+    "en": "How to build a new army?"
+   },
+   "scene": {
+    "tr": "Sen III. Selim'sin. Savaş yeni bitti; raporlar aynı şeyi söylüyor: bu orduyla bir savaş daha kazanılamaz. Hazine zayıf. Yeniçeriler silahlı, başkentin içinde ve esnafla iç içe. Onları dağıtabilecek başka bir gücün yok. Ulema her yeniliği dinî ölçüyle tartıyor, halk yeni vergiden bıkkın. Nereden başlayacaksın?",
+    "en": "You are Selim III. A war has just ended, and the reports all say the same: with this army you cannot win another. The treasury is weak. The Janissaries are armed, inside the capital and tied to its craftsmen. You have no other force that could disband them. The ulema weigh every novelty by religion, and people are tired of new taxes. Where do you begin?"
+   },
+   "options": [
+    {
+     "label": {
+      "tr": "Ocağı hemen kaldır, sıfırdan ordu kur",
+      "en": "Abolish the corps now and start from zero"
+     },
+     "result": {
+      "tr": "Bunu zorla yaptıracak bir ordun yoktu. Ocak ayaklanır, esnaf ve ulemanın bir bölümü büyük olasılıkla yanında dururdu. Yeni askerler yetişene kadar Rusya'ya karşı sınır da savunmasız kalırdı.",
+      "en": "You had no army to enforce it. The corps would likely have risen, probably with craftsmen and part of the ulema beside it. Until new soldiers were trained, the frontier against Russia would also have been left open."
+     },
+     "history": false
+    },
+    {
+     "label": {
+      "tr": "Yanına ayrı bir birlik ve ayrı bir hazine kur",
+      "en": "Build a separate unit and a separate treasury beside it"
+     },
+     "result": {
+      "tr": "Selim bunu yaptı. Yeni birlik büyüdü ve Akkâ'da işe yaradı. Ama parası yeni vergilerden geliyordu ve eski ocak rakibini gözünün önünde büyürken izledi. 1807'de ikisi birlikte yaşayamadı.",
+      "en": "This is what Selim did. The new unit grew and proved useful at Acre. But its money came from new taxes, and the old corps watched its rival grow before its eyes. In 1807 the two could not live together."
+     },
+     "history": true
+    },
+    {
+     "label": {
+      "tr": "Yeni birlik kurma, Ocağı içeriden düzelt",
+      "en": "Create no new unit; reform the corps from within"
+     },
+     "result": {
+      "tr": "Yoklama, talim ve maaş kayıtlarını düzeltmek daha az gürültü çıkarırdı. Ama maaş ve ayrıcalıktan yararlananlar direnirdi; önceki sadrazamların benzer denemeleri kalıcı olmamıştı. Savaş gücü büyük olasılıkla pek değişmezdi.",
+      "en": "Fixing rolls, drill and pay records would have made less noise. But those who lived off pay and privilege would have resisted, and similar attempts by earlier grand viziers had not lasted. Fighting strength would probably have changed little."
+     },
+     "history": false
+    }
+   ],
+   "lesson": {
+    "tr": "Eski kurumu yıkacak gücün yoksa yanına yenisini kurarsın; ama ikisi de aynı keseye ve aynı şehre bağlıysa çatışma ertelenir, ortadan kalkmaz.",
+    "en": "Without the force to destroy the old institution you build a new one beside it; but if both depend on the same purse and city, the clash is postponed, not removed."
+   }
+  },
+  {
+   "id": "alemdar-1808",
+   "event": "1808-sened-i-ittifak",
+   "year": 1808,
+   "who": {
+    "tr": "Alemdar Mustafa Paşa",
+    "en": "Alemdar Mustafa Pasha"
+   },
+   "title": {
+    "tr": "Başkent elinde: şimdi ne yapacaksın?",
+    "en": "The capital is yours: what now?"
+   },
+   "scene": {
+    "tr": "Sen Rusçuk ayanı Alemdar Mustafa Paşa'sın, artık sadrazamsın. Selim öldü, tahtta genç Mahmud var. Ordun başkentte ama sonsuza kadar kalamaz; toprakların ve Tuna cephesi seni bekliyor. Yeniçeriler öfkeli. Hazine boş. Taşrada her güçlü ailenin kendi askeri var. Reformu nasıl ayakta tutacaksın?",
+    "en": "You are Alemdar Mustafa Pasha, ayan of Rusçuk and now grand vizier. Selim is dead and young Mahmud is on the throne. Your army is in the capital but cannot stay for ever; your lands and the Danube front are waiting. The Janissaries are angry. The treasury is empty. In the provinces every strong family has its own troops. How will you keep reform alive?"
+   },
+   "options": [
+    {
+     "label": {
+      "tr": "Ayanı çağır, ittifak imzala, yeni birlik kur",
+      "en": "Call the ayan, sign a pact, form a new unit"
+     },
+     "result": {
+      "tr": "Alemdar bunu yaptı. Belge imzalandı ve Sekban-ı Cedid kuruldu. Ama yalnızca birkaç ayan imzaladı, en güçlüler dışarıda kaldı ve paşanın kuvvetleri azalınca Yeniçeriler Kasım'da saldırdı.",
+      "en": "This is what Alemdar did. The document was signed and the Sekban-ı Cedid formed. But only a few ayan signed, the strongest stayed outside, and when the pasha's forces thinned the Janissaries struck in November."
+     },
+     "history": true
+    },
+    {
+     "label": {
+      "tr": "Ordun buradayken Yeniçeri Ocağı'na saldır",
+      "en": "Attack the Janissary corps while your army is here"
+     },
+     "result": {
+      "tr": "Taşra ordun bir şehir savaşına hazır değildi. Ulema ve halk desteği hazırlanmamıştı; büyük olasılıkla başkent Ocağın yanında toplanırdı. Yeni padişah da daha ilk aylarında Selim'in yazgısıyla yüzleşebilirdi.",
+      "en": "Your provincial army was not prepared for fighting inside a city. Support from the ulema and people had not been arranged; the capital would likely have rallied to the corps. The new sultan might have met Selim's fate within months."
+     },
+     "history": false
+    },
+    {
+     "label": {
+      "tr": "Reformu ertele, Ocakla uzlaş ve gücünü koru",
+      "en": "Postpone reform, settle with the corps and keep your strength"
+     },
+     "result": {
+      "tr": "Kısa vadede daha güvenli görünürdü, ama seni bunca yoldan İstanbul'a getiren reform çevresi dağılabilirdi. Yeniçeriler Selim'i geri getirmek için yürüyen bir paşaya güvenmeyebilirdi. Merkez eski zayıflığında kalırdı.",
+      "en": "It might have looked safer, but the reform circle that brought you to Istanbul could have broken up. The Janissaries might not have trusted a pasha who had marched to restore Selim. The centre would have stayed as weak as before."
+     },
+     "history": false
+    }
+   ],
+   "lesson": {
+    "tr": "Ödünç güçle yapılan reform, o güç başkentten ayrıldığında savunmasız kalır.",
+    "en": "Reform carried by borrowed force is exposed once that force leaves the capital."
+   }
+  },
+  {
+   "id": "mahmud-1824",
+   "event": "1821-greek-revolt",
+   "year": 1824,
+   "who": {
+    "tr": "II. Mahmud",
+    "en": "Mahmud II"
+   },
+   "title": {
+    "tr": "İsyan üç yıldır sürüyor",
+    "en": "The revolt is three years old"
+   },
+   "scene": {
+    "tr": "Sen II. Mahmud'sun. Mora'daki isyan üç yıldır bitmiyor; Yeniçeriler ve başıbozuk birlikler sonuç alamıyor. Mısır valin Mehmed Ali'nin talimli ordusu ve donanması var, ama o zaten fazla güçlü ve karşılıksız hizmet etmez. Avrupa kamuoyu Rumlardan yana, Rusya fırsat kolluyor. Ne yapacaksın?",
+    "en": "You are Mahmud II. The revolt in the Morea has lasted three years, and Janissaries and irregular troops achieve little. Your governor of Egypt, Mehmed Ali, has a drilled army and a fleet, but he is already too strong and will not serve for nothing. European opinion favours the Greeks and Russia watches for a chance. What do you do?"
+   },
+   "options": [
+    {
+     "label": {
+      "tr": "Mehmed Ali'den yardım iste, karşılığını vaat et",
+      "en": "Ask Mehmed Ali for help and promise him a reward"
+     },
+     "result": {
+      "tr": "Mahmud bunu yaptı. İbrahim Paşa 1825'te Mora'ya çıktı ve isyanı büyük ölçüde bastırdı. Ama 1827'de Avrupa donanmaları Navarin'de filoyu yaktı; Mehmed Ali de hizmetinin karşılığını daha sonra silahla istedi.",
+      "en": "This is what Mahmud did. İbrahim Pasha landed in the Morea in 1825 and largely put down the revolt. But in 1827 European fleets burned the navy at Navarino, and Mehmed Ali later demanded his reward by force of arms."
+     },
+     "history": true
+    },
+    {
+     "label": {
+      "tr": "Yalnız kendi kuvvetlerinle savaşı sürdür",
+      "en": "Carry on the war with your own forces alone"
+     },
+     "result": {
+      "tr": "Rakibine borçlanmazdın. Ama dağlık bölgede Yeniçeriler ve başıbozuklar yıllardır sonuç alamamıştı ve donanma zayıftı. Büyük olasılıkla savaş uzar, masraf artar, dış müdahale için zaman kalırdı.",
+      "en": "You would owe your rival nothing. But Janissaries and irregulars had failed for years in mountain country, and the navy was weak. The war would likely have dragged on, raised costs and left time for foreign intervention."
+     },
+     "history": false
+    },
+    {
+     "label": {
+      "tr": "Rumlara özerklik vererek pazarlık et",
+      "en": "Bargain by granting the Greeks self-rule"
+     },
+     "result": {
+      "tr": "Sırbistan ve Eflak-Boğdan örnekleri böyle bir formülü düşünülebilir kılıyordu. Ama savaş bir din ve saltanat meselesine dönmüştü; ulema ve kamuoyu bunu teslimiyet sayabilirdi, isyancıların da razı olacağı belirsizdi.",
+      "en": "Serbia and Wallachia-Moldavia made such a formula conceivable. But the war had become a matter of religion and sovereignty; the ulema and public might have seen surrender, and it was far from sure the rebels would accept."
+     },
+     "history": false
+    }
+   ],
+   "lesson": {
+    "tr": "Kendi ordusu olmayan bir merkez, yardım aldığı güce bağımlı hâle gelir.",
+    "en": "A centre without an army of its own becomes dependent on whoever helps it."
+   }
+  }
+ ]
+}
