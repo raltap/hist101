@@ -5,7 +5,6 @@ A study site for the HIST 101 syllabus, covering 1768 to 1923.
 - **Timeline:** the home page is a timeline that you can zoom and hide. Click an event and arrows show what led to it and what it led to.
 - **Event pages:** each event explains "Why then?", what it changed, and how it can come up in the exam.
 - **Topics:** the left-hand menu lists the syllabus topics (weeks). It also links to the Sultans and Threads infographics and a page with all events.
-- **3D version (`v2/`):** the same content as a space-time model of the empire. The map lies flat and time rises; each territory is as tall as the years it stayed Ottoman. Four modes: explore, story, dig (find the causes) and decide.
 - **Languages:** TR/EN switch.
 - **Scope switch:** *Course scope* shows only the core events for the exam. *General* adds context events and extra detail.
 
@@ -29,7 +28,7 @@ To change content, edit `_work/events_all.json` or `_work/make_data.py`, then ru
 python _work/make_data.py
 ```
 
-The 3D version is built from `_work/v2src/` (three.js, bundled with esbuild):
+The 3D version (`v2/`) is kept in the repository but not linked from the site for now (`HAS3D` in `js/app.js`). It is built from `_work/v2src/` (three.js, bundled with esbuild):
 
 ```
 cd _work/v2src

@@ -409,7 +409,7 @@
     return html;
   }
   /* the 3D version (v2/) covers term 1 */
-  var HAS3D = C.span[0] === 1768, CUBE = '<svg viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9zM4 7.5l8 4.5 8-4.5M12 12v9"/></svg>';
+  var HAS3D = false, /* v2 is hidden for now; to show its links again: C.span[0] === 1768 */ CUBE = '<svg viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9zM4 7.5l8 4.5 8-4.5M12 12v9"/></svg>';
   /* turn raw source notes ("transcript 2024.10.08", "slides 12b", "general") into readable labels */
   function srcLabels(list) {
     var tr = S.lang === "tr", MON = tr ? ["Oca","Şub","Mar","Nis","May","Haz","Tem","Ağu","Eyl","Eki","Kas","Ara"] : ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
