@@ -82,7 +82,7 @@
     var q = (location.search.match(/[?&]c=([\w-]+)/) || [])[1], last = null;
     try { last = JSON.parse(localStorage.getItem("hist.course")); } catch (e) {}
     var id = window.HIST_COURSES.indexOf(q) >= 0 ? q : (window.HIST_COURSES.indexOf(last) >= 0 ? last : "hist101");
-    document.write('<script src="data/' + id + '.js?v=16"><\/script>');
+    document.write('<script src="data/' + id + '.js?v=17"><\/script>');
   })();
 </script>
 <script src="js/app.js?v=17"></script>
