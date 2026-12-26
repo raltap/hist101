@@ -1,7 +1,7 @@
 /* HIST 101 chronology site. Plain JS, no build step; works from file:// and GitHub Pages. */
 (function () {
   "use strict";
-  // course: ?c=hist102 in the URL, else the last one opened, else HIST 101
+  // course: ?c= in the URL, else the last one opened, else HIST 101
   var CID = (function () {
     var q = (location.search.match(/[?&]c=([\w-]+)/) || [])[1];
     var last = null; try { last = JSON.parse(localStorage.getItem("hist.course")); } catch (e) {}

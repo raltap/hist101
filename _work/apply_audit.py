@@ -1,4 +1,4 @@
-# Overlay audit/patch_*.json onto a built course dict (used by make_data.py and make_data102.py).
+# Overlay audit/patch_*.json onto a built course dict (used by make_data.py).
 import json, os, glob
 HERE = os.path.dirname(os.path.abspath(__file__))
 def merge_field(old, new):
