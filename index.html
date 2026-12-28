@@ -6,6 +6,7 @@
 <title>Modern Türkiye Tarihi · HIST 101 · Kronoloji</title>
 <meta name="description" content="HIST 101 History of Modern Turkey: 1768–1923 kronolojisi, olaylar arası neden-sonuç bağlantıları, TR/EN.">
 <link rel="stylesheet" href="css/style.css?v=16">
+<link rel="stylesheet" href="css/anlatim.css?v=1">
 </head>
 <body>
 <a class="skip" href="#view">İçeriğe geç</a>
@@ -20,6 +21,11 @@
       <input id="search" type="search" autocomplete="off" data-i18n-ph="searchPh">
     </label>
     <nav>
+      <div id="lecNav" hidden>
+        <h2 class="rail-label"></h2>
+        <ul class="view-list"></ul>
+        <ol class="lec-list" id="lecList"></ol>
+      </div>
       <h2 class="rail-label" data-i18n="topics"></h2>
       <ol class="topic-list" id="topicList"></ol>
       <h2 class="rail-label" data-i18n="views"></h2>
@@ -81,6 +87,8 @@
     document.write('<script src="data/' + id + '.js?v=18"><\/script>');
   })();
 </script>
-<script src="js/app.js?v=18"></script>
+<script src="data/anlatim.js?v=1"></script>
+<script src="js/ses.js?v=1"></script>
+<script src="js/app.js?v=19"></script>
 </body>
 </html>

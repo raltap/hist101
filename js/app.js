@@ -362,6 +362,7 @@
       li.innerHTML = '<a href="#/t/' + tp.week + '"' + (cur ? ' aria-current="page"' : "") + '><span class="wk">' + tp.week + '</span><span>' + esc(L(tp.title)) + '</span><span class="cnt">' + done + "/" + evs.length + "</span></a>";
       ol.appendChild(li);
     });
+    if (AU) AU.rail(route);
     document.querySelectorAll(".view-list a").forEach(function (a) {
       if (a.getAttribute("data-route") === route.name) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
     });
@@ -369,6 +370,7 @@
 
   /* ---------- views ---------- */
   var view = $("view");
+  var AU = null; // sesli anlatım (js/ses.js); boot bölümünde kurulur, dosyası yüklenmezse null kalır
   function threadChips(e) {
     return '<div class="chips">' + (e.threads || []).map(function (k) { var th = C.threads[k]; if (!th) return ""; return '<a class="chip" href="#/threads" style="color:' + th.c + '"><i></i><span style="color:var(--ink)">' + esc(L(th)) + "</span></a>"; }).join("") + "</div>";
   }
@@ -377,7 +379,8 @@
     return '<li class="' + (S.read[e.id] ? "is-read " : "") + (e.concept ? "concept" : "") + '"><a href="#/e/' + e.id + '"><span class="y">' + esc(yearLabel(e)) + '</span><span><span class="t">' + esc(L(e.title)) + '</span><span class="s">' + esc(firstSentence(L(e.summary))) + "</span></span>" + sq(e) + "</a></li>";
   }
   function firstSentence(s) { var m = s.match(/^.*?[.!?](\s|$)/); return m ? m[0].trim() : s; }
-  function paras(s) { return String(s || "").split(/\n+/).map(function (p) { return "<p>" + esc(p) + "</p>"; }).join(""); }
+  /* m: sesli anlatımın paragraf işareti (data-m="c0", "c1"…); yoksa düz paragraf */
+  function paras(s, m) { return String(s || "").split(/\n+/).map(function (p, i) { return (m ? '<p data-m="' + m + i + '">' : "<p>") + esc(p) + "</p>"; }).join(""); }
   /* key terms: bold the first mention of each term on a page, with its definition as a tooltip */
   function termKey(s) { return String(s).replace(/\s*\([^)]*\)\s*/g, " ").trim(); }
   function defOf(k) { return S.lang === "tr" ? (k.tr || k.en) : (k.en || k.tr); }
@@ -442,7 +445,7 @@
       var n = chrono.filter(function (e) { return e.week === tp.week && inScope(e); }).length;
       return '<tr><td>' + tp.week + '</td><td><a href="#/t/' + tp.week + '">' + esc(L(tp.title)) + '</a></td><td>' + tp.from + "–" + tp.to + " · " + n + "</td></tr>";
     }).join("");
-    view.innerHTML = '<div class="home-grid"><div><h1>' + esc(t("homeTitle")) + '</h1><p class="lede">' + esc(t("homeLede")) + '</p>' + (C.overview ? '<p><a class="btn cta" href="#/overview">' + esc(t("overviewCta")) + ' ' + ICON.right + '</a>' + (HAS3D ? ' <a class="btn" href="v2/">' + CUBE + '<span>' + esc(t("v2home")) + '</span></a>' : '') + '</p>' : '') + '<h2>' + esc(t("howTitle")) + '</h2><ol class="how"><li>' + esc(t("how1")) + "</li><li>" + esc(t("how2")) + "</li><li>" + esc(t("how3")) + "</li><li>" + esc(t("how4")) + "</li><li>" + esc(t("how5")) + '</li></ol></div><div><h2 style="margin-top:6px">' + esc(t("topicsTitle")) + '</h2><table class="topic-table"><tbody>' + rows + '</tbody></table><p class="note" style="margin-top:14px">' + esc(S.depth === "genel" ? t("generalNote") : t("courseNote")) + "</p></div></div>";
+    view.innerHTML = '<div class="home-grid"><div><h1>' + esc(t("homeTitle")) + '</h1><p class="lede">' + esc(t("homeLede")) + '</p>' + (C.overview ? '<p><a class="btn cta" href="#/overview">' + esc(t("overviewCta")) + ' ' + ICON.right + '</a>' + (HAS3D ? ' <a class="btn" href="v2/">' + CUBE + '<span>' + esc(t("v2home")) + '</span></a>' : '') + (AU ? AU.home() : '') + '</p>' : '') + '<h2>' + esc(t("howTitle")) + '</h2><ol class="how"><li>' + esc(t("how1")) + "</li><li>" + esc(t("how2")) + "</li><li>" + esc(t("how3")) + "</li><li>" + esc(t("how4")) + "</li><li>" + esc(t("how5")) + '</li></ol></div><div><h2 style="margin-top:6px">' + esc(t("topicsTitle")) + '</h2><table class="topic-table"><tbody>' + rows + '</tbody></table><p class="note" style="margin-top:14px">' + esc(S.depth === "genel" ? t("generalNote") : t("courseNote")) + "</p></div></div>";
   }
 
   function vTopic(w) {
@@ -450,8 +453,8 @@
     crumb("<b>" + esc(t("week")) + " " + tp.week + "</b> · " + esc(L(tp.title)));
     var evs = chrono.filter(function (e) { return e.week === tp.week && inScope(e); });
     var dated = evs.filter(function (e) { return !e.concept; }), concepts = evs.filter(function (e) { return e.concept; });
-    view.innerHTML = '<div class="topic-head"><div><h1>' + esc(L(tp.title)) + '</h1><p class="meta"><b>' + esc(t("week")) + " " + tp.week + "</b><span>" + tp.from + "–" + tp.to + '</span></p><p class="lede">' + esc(L(tp.intro)) + '</p>' + (HAS3D ? '<p><a class="btn" href="v2/#/h/' + tp.week + '/1">' + CUBE + "<span>" + esc(t("story3d")) + "</span></a></p>" : "") + '</div><div class="reading"><h3>' + esc(t("readingList")) + "</h3><p>" + esc(tp.reading) + "</p></div></div>" +
-      (S.depth === "genel" && (tp.context || tp.story) ? '<div class="story">' + (tp.context ? '<div class="context"><h3>' + esc(t("periodContext")) + '</h3>' + paras(L(tp.context)) + '</div>' : '') + (tp.story ? '<h2>' + esc(t("periodStory")) + '</h2><div class="prose">' + markTerms(paras(L(tp.story)), [].concat.apply([], evs.map(function (e) { return e.terms || []; })), {}) + '</div>' : '') + '</div>' : '') +
+    view.innerHTML = '<div class="topic-head"><div><h1>' + esc(L(tp.title)) + '</h1><p class="meta"><b>' + esc(t("week")) + " " + tp.week + "</b><span>" + tp.from + "–" + tp.to + '</span></p><p class="lede" data-m="i0">' + esc(L(tp.intro)) + '</p>' + (AU ? AU.btn("T" + tp.week) : "") + (HAS3D ? '<p><a class="btn" href="v2/#/h/' + tp.week + '/1">' + CUBE + "<span>" + esc(t("story3d")) + "</span></a></p>" : "") + '</div><div class="reading"><h3>' + esc(t("readingList")) + "</h3><p>" + esc(tp.reading) + "</p></div></div>" +
+      (S.depth === "genel" && (tp.context || tp.story) ? '<div class="story">' + (tp.context ? '<div class="context"><h3>' + esc(t("periodContext")) + '</h3>' + paras(L(tp.context), "c") + '</div>' : '') + (tp.story ? '<h2>' + esc(t("periodStory")) + '</h2><div class="prose">' + markTerms(paras(L(tp.story), "s"), [].concat.apply([], evs.map(function (e) { return e.terms || []; })), {}) + '</div>' : '') + '</div>' : '') +
       "<h2>" + esc(t("eventsIn")) + '</h2><ul class="ev-list">' + (dated.map(evRow).join("") || '<li class="empty">' + esc(t("noResults")) + "</li>") + "</ul>" +
       (concepts.length ? "<h2>" + esc(t("conceptsIn")) + '</h2><ul class="ev-list">' + concepts.map(evRow).join("") + "</ul>" : "");
   }
@@ -565,7 +568,7 @@
   function vOverview() {
     var o = C.overview; if (!o) return vMissing();
     crumb("<b>" + esc(L(o.title)) + "</b>");
-    view.innerHTML = '<article class="overview"><h1>' + esc(L(o.title)) + '</h1><p class="meta"><span>' + (o.year || C.span[0]) + '</span></p><div class="prose">' + paras(L(o.story)) + '</div><p><a class="btn" href="#/t/1"><span>' + esc(t("week")) + ' 1 · ' + esc(L(C.topics[0].title)) + '</span>' + ICON.right + '</a></p></article>';
+    view.innerHTML = '<article class="overview"><h1>' + esc(L(o.title)) + '</h1><p class="meta"><span>' + (o.year || C.span[0]) + '</span></p>' + (AU ? AU.btn("T0") : "") + '<div class="prose">' + paras(L(o.story), "s") + '</div><p><a class="btn" href="#/t/1"><span>' + esc(t("week")) + ' 1 · ' + esc(L(C.topics[0].title)) + '</span>' + ICON.right + '</a></p></article>';
   }
   function vMissing() { crumb(""); view.innerHTML = "<h1>" + esc(t("notFound")) + '</h1><p><a class="btn" href="#/">' + esc(t("chronology")) + "</a></p>"; }
 
@@ -575,22 +578,25 @@
     if (!h) return { name: "home" };
     if (p[0] === "t") return { name: "topic", arg: p[1] };
     if (p[0] === "e") return { name: "event", arg: decodeURIComponent(p[1] || "") };
+    if (AU && p[0] === "anlatim") return { name: "lecture", arg: p[1] };
     if (p[0] === "sultans" || p[0] === "threads" || p[0] === "all" || p[0] === "overview" || p[0] === "glossary") return { name: p[0] };
     return { name: "missing" };
   }
   var lastRoute = null;
   function route(fromNav) {
+    if (AU) AU.before();
     var r = parse(), prevSel = S.sel, prevWeek = S.week;
     S.sel = r.name === "event" ? r.arg : null;
     view.className = "view w-" + r.name;
     S.week = r.name === "topic" ? +r.arg : (r.name === "event" && byId[r.arg] ? null : null);
     if (r.name === "home") vHome(); else if (r.name === "topic") vTopic(r.arg); else if (r.name === "event") vEvent(r.arg);
-    else if (r.name === "sultans") vSultans(); else if (r.name === "threads") vThreads(); else if (r.name === "all") vAll(); else if (r.name === "overview") vOverview(); else if (r.name === "glossary") vGlossary(); else vMissing();
+    else if (r.name === "sultans") vSultans(); else if (r.name === "threads") vThreads(); else if (r.name === "all") vAll(); else if (r.name === "overview") vOverview(); else if (r.name === "glossary") vGlossary(); else if (r.name === "lecture") AU.lecture(); else vMissing();
     renderRail(r);
     if (r.name === "topic" && topicOf(+r.arg)) { var tp = topicOf(+r.arg); showSpan(tp.from - 2, tp.to + 2, true); }
     else { renderTimeline(); if (S.sel && byId[S.sel]) revealYear(byId[S.sel].year); }
     if (fromNav && lastRoute && !keepScroll) { window.scrollTo({ top: 0 }); view.focus({ preventScroll: true }); }
     keepScroll = false;
+    if (AU) AU.after(r, fromNav || !lastRoute);
     lastRoute = r; closeRail();
   }
 
@@ -612,6 +618,7 @@
   });
   document.querySelectorAll("[data-depth]").forEach(function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-depth") === S.depth)); });
     applyCollapse();
+    if (AU) AU.i18n();
   }
   document.querySelectorAll("[data-lang]").forEach(function (b) { b.onclick = function () { S.lang = b.getAttribute("data-lang"); store.set("lang", S.lang); applyI18n(); renderThreadKeys(); route(false); }; });
   document.querySelectorAll("[data-depth]").forEach(function (b) { b.onclick = function () { S.depth = b.getAttribute("data-depth"); store.set("depth2", S.depth); applyI18n(); route(false); }; });
@@ -636,6 +643,9 @@
   window.addEventListener("hashchange", function () { route(true); });
 
   /* ---------- boot ---------- */
+  try {
+    if (window.HistAudio && window.LECTURE && window.LECTURE[CID]) AU = window.HistAudio({ D: window.LECTURE[CID], S: S, C: C, L: L, esc: esc, store: store, view: view, crumb: crumb, topicOf: topicOf, paras: paras, markTerms: markTerms, closeRail: closeRail });
+  } catch (e) { AU = null; }
   applyI18n(); renderThreadKeys();
   S.ppy = fitPPY(C.span[0], C.span[1]);
   route(false);
